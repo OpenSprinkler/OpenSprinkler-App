@@ -2201,7 +2201,7 @@ OSApp.Programs.makeAllPrograms = function() {
 				<h3>
 					<a ${( i > 0 ? "" : "style='visibility:hidden' " )} class='hidden ui-btn ui-btn-icon-notext ui-icon-arrow-u ui-btn-corner-all move-up'></a>
 					<a class='ui-btn ui-btn-corner-all program-copy'>${OSApp.Language._( "copy" )}</a>
-					${canRun ? `<a class='ui-btn ui-btn-icon-notext ui-icon-play ui-btn-corner-all program-run' role='button' title='${runLabel}' aria-label='${runLabel}'>${runLabel}</a>` : ""}
+					${canRun ? `<button type='button' data-role='none' class='ui-btn ui-btn-icon-notext ui-icon-play ui-btn-corner-all program-run' title='${runLabel}' aria-label='${runLabel}'>${runLabel}</button>` : ""}
 					<span class='program-name'>${name}</span>
 				</h3>
 			</fieldset>`;
@@ -3641,11 +3641,12 @@ OSApp.Programs.openRunProgramDialog = function (pid, stationsDurations, uwt, isR
 	// Compute effective watering level and sensor adjustment factors
 	var jpaData = OSApp.currentSession.controller.jpaData;
 	var prog = pid != null ? OSApp.currentSession.controller.programs.pd[ pid ] : null;
-	var effectiveWL, weatherPercent;
+	var effectiveWL, weatherPercent, weatherFromFirmware = false;
 
 	if ( OSApp.Supported.sensors() && jpaData && pid != null && jpaData[ pid ] ) {
 		weatherPercent = Math.round( jpaData[ pid ].wa * 100 );
 		effectiveWL = weatherPercent;
+		weatherFromFirmware = true;
 	} else if ( prog ) {
 		var wto = OSApp.currentSession.controller.settings.wto;
 		var wls = OSApp.currentSession.controller.settings.wls;
@@ -3699,6 +3700,7 @@ OSApp.Programs.openRunProgramDialog = function (pid, stationsDurations, uwt, isR
 
 	// Store factors so the run handler doesn't need to recompute
 	$popup.data( "weatherPercent", weatherPercent );
+	$popup.data( "weatherFromFirmware", weatherFromFirmware );
 	$popup.data( "saFactor", saFactor );
 	$popup.data( "saUnavailable", saFactor !== null && !!sensorAdjustmentAvailability.unavailable );
 
@@ -3841,7 +3843,12 @@ OSApp.Programs.runProgram = function( id ) {
 		var hasActive = ( OSApp.StationQueue.isActive() !== -1 );
 		var qo = (supportsQO && hasActive) ? ($("input[name='rp-qo']:checked").val() || "2") : "2";
 
-		if ( OSApp.Programs.canUseManualProgramStart( { includeRepeats: includeRepeats, applySensor: applySensor } ) ) {
+		if ( OSApp.Programs.canUseManualProgramStart( {
+			includeRepeats: includeRepeats,
+			applySensor: applySensor,
+			applyWeather: applyWeather,
+			weatherFromFirmware: !!$rpPopup.data( "weatherFromFirmware" )
+		} ) ) {
 			OSApp.Programs.submitManualProgramStart( id, applyWeather, applySensor && !$rpPopup.data( "saUnavailable" ), qo );
 			return;
 		}
@@ -3872,11 +3879,18 @@ OSApp.Programs.runProgram = function( id ) {
 };
 
 // Starting a program with /mp lets the controller announce it as a program start (MQTT, email, IFTTT).
-// /mp takes queue options from 2.2.1(4) and sensor adjustment from 2.2.1(5), and runs each zone
-// once, so repeat runs and older firmware keep using a run-once copy of the program.
+// Use it only when the firmware will water exactly what the Run dialog shows; otherwise keep the
+// run-once copy of the program, which applies the dialog's percentages itself:
+// - /mp takes queue options from 2.2.1(4) and sensor adjustment from 2.2.1(5)
+// - /mp runs each zone once, so runs that include the program's repeats need run-once
+// - /mp's weather percentage matches the dialog only from 2.2.1(5), where both come from the same
+//   firmware calculation (/jpa); 2.2.1(4) applies the global watering level instead
 OSApp.Programs.canUseManualProgramStart = function( options ) {
 	options = options || {};
 	if ( !OSApp.Firmware.checkOSVersion( 2214 ) || options.includeRepeats ) {
+		return false;
+	}
+	if ( options.applyWeather && !( options.weatherFromFirmware && OSApp.Firmware.checkOSVersion( 2215 ) ) ) {
 		return false;
 	}
 	return !options.applySensor || OSApp.Firmware.checkOSVersion( 2215 );
@@ -3894,7 +3908,10 @@ OSApp.Programs.submitManualProgramStart = function( pid, useWeather, useSensor, 
 	qo = Number.isInteger( qo ) && qo >= 0 && qo <= 2 ? qo : 2;
 
 	$.mobile.loading( "show" );
-	OSApp.Firmware.sendToOS( "/mp?pw=&pid=" + pid + "&uwt=" + ( useWeather ? 1 : 0 ) + "&qo=" + qo + ( useSensor ? "&usa=1" : "" ) ).done( function() {
+	// Never retry: if the controller accepted the start but the response was lost, a retry would queue it twice
+	OSApp.Firmware.sendToOS( "/mp?pw=&pid=" + pid + "&uwt=" + ( useWeather ? 1 : 0 ) + "&qo=" + qo + ( useSensor ? "&usa=1" : "" ), undefined, {
+		noRetry: true
+	} ).done( function() {
 		if ( !isCurrentContext() ) {
 			return;
 		}
@@ -3905,6 +3922,13 @@ OSApp.Programs.submitManualProgramStart = function( pid, useWeather, useSensor, 
 		} );
 		OSApp.Status.refreshStatus();
 		OSApp.UIDom.goBack();
+	} ).fail( function( error ) {
+
+		// Firmware rejections are already reported; without a response the run may still have started
+		if ( isCurrentContext() && !( error && ( typeof error.result === "number" || error.status === 401 ) ) ) {
+			OSApp.Errors.showError( OSApp.Language._( "The controller did not confirm the program start. Check the queue before running it again." ) );
+			OSApp.Status.refreshStatus();
+		}
 	} ).always( function() {
 		if ( isCurrentContext() ) {
 			$.mobile.loading( "hide" );

@@ -458,7 +458,7 @@
 		},
 		"Are you sure you want to logout?": {
 			"references": [
-				"www/js/modules/network.js:935"
+				"www/js/modules/network.js:940"
 			],
 			"notes": []
 		},
@@ -542,10 +542,10 @@
 				"www/js/modules/about.js:93",
 				"www/js/modules/analog.js:678",
 				"www/js/modules/analog.js:828",
-				"www/js/modules/firmware.js:747",
+				"www/js/modules/firmware.js:761",
 				"www/js/modules/language.js:88",
 				"www/js/modules/logs.js:638",
-				"www/js/modules/network.js:290",
+				"www/js/modules/network.js:295",
 				"www/js/modules/options.js:677",
 				"www/js/modules/programs.js:1963",
 				"www/js/modules/programs.js:236",
@@ -708,7 +708,7 @@
 		"Change Password": {
 			"references": [
 				"www/index.html:110",
-				"www/js/modules/network.js:736",
+				"www/js/modules/network.js:741",
 				"www/js/modules/sites.js:1078",
 				"www/js/modules/sites.js:137"
 			],
@@ -823,25 +823,25 @@
 		},
 		"Click here for more details": {
 			"references": [
-				"www/js/modules/firmware.js:743"
+				"www/js/modules/firmware.js:757"
 			],
 			"notes": []
 		},
 		"Click here to enable all connected stations.": {
 			"references": [
-				"www/js/modules/firmware.js:720"
+				"www/js/modules/firmware.js:734"
 			],
 			"notes": []
 		},
 		"Click here to enter a valid password to decrypt the data": {
 			"references": [
-				"www/js/modules/network.js:676"
+				"www/js/modules/network.js:681"
 			],
 			"notes": []
 		},
 		"Click here to re-login to OpenSprinkler.com": {
 			"references": [
-				"www/js/modules/network.js:653"
+				"www/js/modules/network.js:658"
 			],
 			"notes": []
 		},
@@ -901,7 +901,7 @@
 		},
 		"Confirm New Password": {
 			"references": [
-				"www/js/modules/network.js:743"
+				"www/js/modules/network.js:748"
 			],
 			"notes": []
 		},
@@ -1272,7 +1272,7 @@
 		},
 		"Dismiss": {
 			"references": [
-				"www/js/modules/firmware.js:634",
+				"www/js/modules/firmware.js:650",
 				"www/js/modules/sites.js:1690"
 			],
 			"notes": []
@@ -1348,7 +1348,7 @@
 		},
 		"Do you wish to add this location to your cloud synced site list?": {
 			"references": [
-				"www/js/modules/network.js:552"
+				"www/js/modules/network.js:557"
 			],
 			"notes": []
 		},
@@ -1360,7 +1360,7 @@
 		},
 		"Don't have an account?": {
 			"references": [
-				"www/js/modules/network.js:365"
+				"www/js/modules/network.js:370"
 			],
 			"notes": []
 		},
@@ -1698,7 +1698,7 @@
 		},
 		"Excellent": {
 			"references": [
-				"www/js/modules/network.js:914"
+				"www/js/modules/network.js:919"
 			],
 			"notes": []
 		},
@@ -1766,7 +1766,7 @@
 		},
 		"Fair": {
 			"references": [
-				"www/js/modules/network.js:910"
+				"www/js/modules/network.js:915"
 			],
 			"notes": []
 		},
@@ -1800,7 +1800,7 @@
 		"Firmware": {
 			"references": [
 				"www/js/modules/about.js:61",
-				"www/js/modules/firmware.js:645",
+				"www/js/modules/firmware.js:661",
 				"www/js/modules/network.js:115"
 			],
 			"notes": []
@@ -1813,13 +1813,13 @@
 		},
 		"Firmware update available": {
 			"references": [
-				"www/js/modules/firmware.js:601"
+				"www/js/modules/firmware.js:617"
 			],
 			"notes": []
 		},
 		"Firmware update requires a local network connection to the controller.": {
 			"references": [
-				"www/js/modules/firmware.js:616",
+				"www/js/modules/firmware.js:632",
 				"www/js/modules/ui-dom.js:740"
 			],
 			"notes": []
@@ -1941,7 +1941,7 @@
 		},
 		"Good": {
 			"references": [
-				"www/js/modules/network.js:912"
+				"www/js/modules/network.js:917"
 			],
 			"notes": []
 		},
@@ -2162,7 +2162,7 @@
 		},
 		"Incorrect password for ": {
 			"references": [
-				"www/js/modules/network.js:738"
+				"www/js/modules/network.js:743"
 			],
 			"notes": []
 		},
@@ -2251,7 +2251,7 @@
 		},
 		"Invalid username/password combination. Please try again.": {
 			"references": [
-				"www/js/modules/network.js:386"
+				"www/js/modules/network.js:391"
 			],
 			"notes": []
 		},
@@ -2359,7 +2359,7 @@
 		},
 		"Latest": {
 			"references": [
-				"www/js/modules/firmware.js:645"
+				"www/js/modules/firmware.js:661"
 			],
 			"notes": []
 		},
@@ -2629,7 +2629,7 @@
 		},
 		"Merge": {
 			"references": [
-				"www/js/modules/network.js:581"
+				"www/js/modules/network.js:586"
 			],
 			"notes": []
 		},
@@ -2762,7 +2762,7 @@
 		"Network Error": {
 			"references": [
 				"www/js/modules/firmware.js:285",
-				"www/js/modules/network.js:921"
+				"www/js/modules/network.js:926"
 			],
 			"notes": []
 		},
@@ -2792,7 +2792,7 @@
 		},
 		"New Password": {
 			"references": [
-				"www/js/modules/network.js:741"
+				"www/js/modules/network.js:746"
 			],
 			"notes": []
 		},
@@ -3053,14 +3053,14 @@
 		"OpenSprinkler.com Login": {
 			"references": [
 				"www/index.html:103",
-				"www/js/modules/network.js:361",
+				"www/js/modules/network.js:366",
 				"www/js/modules/welcome.js:34"
 			],
 			"notes": []
 		},
 		"OpenSprinkler.com Login Expired": {
 			"references": [
-				"www/js/modules/network.js:652"
+				"www/js/modules/network.js:657"
 			],
 			"notes": []
 		},
@@ -3155,26 +3155,26 @@
 		},
 		"Password": {
 			"references": [
-				"www/js/modules/network.js:685",
+				"www/js/modules/network.js:690",
 				"www/js/modules/options.js:2366"
 			],
 			"notes": []
 		},
 		"Password cannot be empty": {
 			"references": [
-				"www/js/modules/network.js:789"
+				"www/js/modules/network.js:794"
 			],
 			"notes": []
 		},
 		"Password cannot be longer than 32 characters": {
 			"references": [
-				"www/js/modules/network.js:796"
+				"www/js/modules/network.js:801"
 			],
 			"notes": []
 		},
 		"Password changed successfully": {
 			"references": [
-				"www/js/modules/network.js:826"
+				"www/js/modules/network.js:831"
 			],
 			"notes": []
 		},
@@ -3192,8 +3192,8 @@
 		},
 		"Password:": {
 			"references": [
-				"www/js/modules/network.js:373",
-				"www/js/modules/network.js:741",
+				"www/js/modules/network.js:378",
+				"www/js/modules/network.js:746",
 				"www/js/modules/sites.js:194",
 				"www/js/modules/sites.js:774"
 			],
@@ -3228,7 +3228,7 @@
 		},
 		"Please check the current device password is correct then try again": {
 			"references": [
-				"www/js/modules/network.js:811"
+				"www/js/modules/network.js:816"
 			],
 			"notes": []
 		},
@@ -3240,7 +3240,7 @@
 		},
 		"Please enter your OpenSprinkler.com password. If you have recently changed your password, you may need to enter your previous password to decrypt the data.": {
 			"references": [
-				"www/js/modules/network.js:682"
+				"www/js/modules/network.js:687"
 			],
 			"notes": []
 		},
@@ -3259,7 +3259,7 @@
 		},
 		"Please re-enter password to try again.": {
 			"references": [
-				"www/js/modules/network.js:739"
+				"www/js/modules/network.js:744"
 			],
 			"notes": []
 		},
@@ -3280,7 +3280,7 @@
 		},
 		"Poor": {
 			"references": [
-				"www/js/modules/network.js:908"
+				"www/js/modules/network.js:913"
 			],
 			"notes": []
 		},
@@ -3295,7 +3295,7 @@
 		},
 		"Port 8080 is reserved for firmware update. Choose another HTTP port first.": {
 			"references": [
-				"www/js/modules/firmware.js:615",
+				"www/js/modules/firmware.js:631",
 				"www/js/modules/ui-dom.js:739"
 			],
 			"notes": []
@@ -3629,7 +3629,7 @@
 		},
 		"Register here": {
 			"references": [
-				"www/js/modules/network.js:366"
+				"www/js/modules/network.js:371"
 			],
 			"notes": []
 		},
@@ -3738,13 +3738,13 @@
 		},
 		"Replace cloud with local": {
 			"references": [
-				"www/js/modules/network.js:583"
+				"www/js/modules/network.js:588"
 			],
 			"notes": []
 		},
 		"Replace local with cloud": {
 			"references": [
-				"www/js/modules/network.js:582"
+				"www/js/modules/network.js:587"
 			],
 			"notes": []
 		},
@@ -3991,7 +3991,7 @@
 		},
 		"Save Password": {
 			"references": [
-				"www/js/modules/network.js:745",
+				"www/js/modules/network.js:750",
 				"www/js/modules/sites.js:579"
 			],
 			"notes": []
@@ -4031,7 +4031,7 @@
 			"references": [
 				"www/js/modules/dashboard.js:1448",
 				"www/js/modules/dashboard.js:229",
-				"www/js/modules/programs.js:3903"
+				"www/js/modules/programs.js:3920"
 			],
 			"notes": []
 		},
@@ -4070,7 +4070,7 @@
 		},
 		"Select Merge Method": {
 			"references": [
-				"www/js/modules/network.js:579"
+				"www/js/modules/network.js:584"
 			],
 			"notes": []
 		},
@@ -4199,7 +4199,7 @@
 		"Sensor adjustment is unavailable; using 100%.": {
 			"references": [
 				"www/js/modules/programs.js:1809",
-				"www/js/modules/programs.js:3693"
+				"www/js/modules/programs.js:3694"
 			],
 			"notes": []
 		},
@@ -4669,9 +4669,9 @@
 				"www/js/modules/analog.js:228",
 				"www/js/modules/analog.js:404",
 				"www/js/modules/dashboard.js:827",
-				"www/js/modules/network.js:375",
-				"www/js/modules/network.js:686",
-				"www/js/modules/network.js:747",
+				"www/js/modules/network.js:380",
+				"www/js/modules/network.js:691",
+				"www/js/modules/network.js:752",
 				"www/js/modules/options.js:1302",
 				"www/js/modules/options.js:1496",
 				"www/js/modules/options.js:1936",
@@ -4766,7 +4766,7 @@
 		},
 		"Synced with OpenSprinkler.com": {
 			"references": [
-				"www/js/modules/network.js:340"
+				"www/js/modules/network.js:345"
 			],
 			"notes": []
 		},
@@ -4903,6 +4903,12 @@
 			],
 			"notes": []
 		},
+		"The controller did not confirm the program start. Check the queue before running it again.": {
+			"references": [
+				"www/js/modules/programs.js:3929"
+			],
+			"notes": []
+		},
 		"The controller is at its sensor limit. Restoring this backup will delete sensor definitions that exist only on this controller.": {
 			"references": [
 				"www/js/modules/import-export.js:911"
@@ -4917,7 +4923,7 @@
 		},
 		"The passwords don't match. Please try again.": {
 			"references": [
-				"www/js/modules/network.js:784"
+				"www/js/modules/network.js:789"
 			],
 			"notes": []
 		},
@@ -4959,7 +4965,7 @@
 		},
 		"This Controller": {
 			"references": [
-				"www/js/modules/firmware.js:621"
+				"www/js/modules/firmware.js:637"
 			],
 			"notes": []
 		},
@@ -5062,7 +5068,7 @@
 		},
 		"This site is not found in the currently synced site list but may be added now.": {
 			"references": [
-				"www/js/modules/network.js:553"
+				"www/js/modules/network.js:558"
 			],
 			"notes": []
 		},
@@ -5217,7 +5223,7 @@
 		},
 		"Unable to change password. Please try again.": {
 			"references": [
-				"www/js/modules/network.js:813"
+				"www/js/modules/network.js:818"
 			],
 			"notes": []
 		},
@@ -5279,7 +5285,7 @@
 		},
 		"Unable to read cloud data": {
 			"references": [
-				"www/js/modules/network.js:675"
+				"www/js/modules/network.js:680"
 			],
 			"notes": []
 		},
@@ -5352,7 +5358,7 @@
 		},
 		"Unified firmware is now available": {
 			"references": [
-				"www/js/modules/firmware.js:742"
+				"www/js/modules/firmware.js:756"
 			],
 			"notes": []
 		},
@@ -5377,7 +5383,7 @@
 		},
 		"Unrecognised": {
 			"references": [
-				"www/js/modules/firmware.js:762",
+				"www/js/modules/firmware.js:776",
 				"www/js/modules/weather.js:1050"
 			],
 			"notes": []
@@ -5396,13 +5402,13 @@
 		},
 		"Unusable": {
 			"references": [
-				"www/js/modules/network.js:906"
+				"www/js/modules/network.js:911"
 			],
 			"notes": []
 		},
 		"Unused Expanders Detected": {
 			"references": [
-				"www/js/modules/firmware.js:719"
+				"www/js/modules/firmware.js:733"
 			],
 			"notes": []
 		},
@@ -5414,16 +5420,16 @@
 		},
 		"Update Guide": {
 			"references": [
-				"www/js/modules/firmware.js:603",
-				"www/js/modules/firmware.js:626",
-				"www/js/modules/firmware.js:667"
+				"www/js/modules/firmware.js:619",
+				"www/js/modules/firmware.js:642",
+				"www/js/modules/firmware.js:683"
 			],
 			"notes": []
 		},
 		"Update Now": {
 			"references": [
-				"www/js/modules/firmware.js:603",
-				"www/js/modules/firmware.js:630"
+				"www/js/modules/firmware.js:619",
+				"www/js/modules/firmware.js:646"
 			],
 			"notes": []
 		},
@@ -5435,13 +5441,13 @@
 		},
 		"Update did not complete.": {
 			"references": [
-				"www/js/modules/firmware.js:666"
+				"www/js/modules/firmware.js:682"
 			],
 			"notes": []
 		},
 		"Update successful": {
 			"references": [
-				"www/js/modules/firmware.js:661"
+				"www/js/modules/firmware.js:677"
 			],
 			"notes": []
 		},
@@ -5524,7 +5530,7 @@
 		},
 		"Use your OpenSprinkler.com login and password to securely sync sites between all your devices.": {
 			"references": [
-				"www/js/modules/network.js:363"
+				"www/js/modules/network.js:368"
 			],
 			"notes": []
 		},
@@ -5542,7 +5548,7 @@
 		},
 		"Username:": {
 			"references": [
-				"www/js/modules/network.js:370",
+				"www/js/modules/network.js:375",
 				"www/js/modules/sites.js:191",
 				"www/js/modules/sites.js:770"
 			],
@@ -5575,7 +5581,7 @@
 		},
 		"View Changelog": {
 			"references": [
-				"www/js/modules/firmware.js:623"
+				"www/js/modules/firmware.js:639"
 			],
 			"notes": []
 		},
@@ -6578,37 +6584,37 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/firmware.js",
-			"line": 621,
+			"line": 637,
 			"key": "This Controller"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/firmware.js",
-			"line": 645,
+			"line": 661,
 			"key": "Latest"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/firmware.js",
-			"line": 645,
+			"line": 661,
 			"key": "Firmware"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/firmware.js",
-			"line": 747,
+			"line": 761,
 			"key": "Back"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/firmware.js",
-			"line": 762,
+			"line": 776,
 			"key": "Unrecognised"
 		},
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/firmware.js",
-			"line": 765,
+			"line": 779,
 			"expression": "OSApp.Language._( OSApp.Firmware.Constants.rebootReasons[ reason ] )"
 		},
 		{
@@ -6728,25 +6734,25 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 290,
+			"line": 295,
 			"key": "Back"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 340,
+			"line": 345,
 			"key": "Synced with OpenSprinkler.com"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 738,
+			"line": 743,
 			"key": "Incorrect password for "
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 739,
+			"line": 744,
 			"key": "Please re-enter password to try again."
 		},
 		{
@@ -7088,7 +7094,7 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3903,
+			"line": 3920,
 			"key": "Scheduled"
 		},
 		{

@@ -51,7 +51,7 @@ describe("Program Run Checks", function () {
 			"<input type='checkbox' id='rp-apply-sa'>" +
 			"<input type='checkbox' id='rp-create-single' checked>" +
 			"</div>"
-		).data({ weatherPercent: 80, saFactor: null }).appendTo("body");
+		).data({ weatherPercent: 80, weatherFromFirmware: true, saFactor: null }).appendTo("body");
 	});
 
 	afterEach(function () {
@@ -79,13 +79,62 @@ describe("Program Run Checks", function () {
 		assert.isFalse(OSApp.Programs.canUseManualProgramStart({ applySensor: true, includeRepeats: true }));
 	});
 
-	it("runs the program through /mp with the dialog's weather and queue choices", function () {
+	it("uses /mp for weather only when the firmware applies the percentage the dialog shows", function () {
+		firmware = 2214;
+		assert.isFalse(OSApp.Programs.canUseManualProgramStart({ applyWeather: true, weatherFromFirmware: true }),
+			"2.2.1(4) applies the global watering level, not the program's percentage");
+
+		firmware = 2215;
+		assert.isTrue(OSApp.Programs.canUseManualProgramStart({ applyWeather: true, weatherFromFirmware: true }));
+		assert.isFalse(OSApp.Programs.canUseManualProgramStart({ applyWeather: true, weatherFromFirmware: false }),
+			"a percentage the app computed itself may differ from the firmware's");
+	});
+
+	it("runs the program through /mp with the dialog's weather and queue choices, without retries", function () {
 		run();
 
 		assert.isTrue(sendToOS.calledOnce);
 		assert.equal(sendToOS.firstCall.args[0], "/mp?pw=&pid=0&uwt=1&qo=2");
+		assert.isTrue(sendToOS.firstCall.args[2].noRetry);
 		assert.isTrue(submitRunonce.notCalled);
 		assert.isTrue(OSApp.UIDom.goBack.calledOnce);
+	});
+
+	it("keeps a run-once copy when the dialog's weather percentage didn't come from the firmware", function () {
+		popup.data({ weatherFromFirmware: false });
+		run();
+
+		assert.isTrue(sendToOS.notCalled);
+		assert.deepEqual(submitRunonce.firstCall.args[0], [ 96, 0 ]);
+	});
+
+	it("keeps a run-once copy for weather on 2.2.1(4) but uses /mp there without weather", function () {
+		firmware = 2214;
+		run();
+		assert.isTrue(sendToOS.notCalled);
+		assert.deepEqual(submitRunonce.firstCall.args[0], [ 96, 0 ]);
+
+		popup.find("#rp-apply-wl").prop("checked", false);
+		run();
+		assert.equal(sendToOS.lastCall.args[0], "/mp?pw=&pid=0&uwt=0&qo=2");
+	});
+
+	it("warns that the start is unconfirmed when the controller doesn't respond", function () {
+		var showError = sandbox.stub(OSApp.Errors, "showError");
+		sendToOS.returns($.Deferred().reject({ status: 0, statusText: "timeout" }).promise());
+		run();
+
+		assert.isTrue(showError.calledOnce);
+		assert.match(showError.firstCall.args[0], /did not confirm/);
+		assert.isTrue(OSApp.UIDom.goBack.notCalled);
+	});
+
+	it("leaves firmware rejections to the request's own error message", function () {
+		var showError = sandbox.stub(OSApp.Errors, "showError");
+		sendToOS.returns($.Deferred().reject({ result: 48 }).promise());
+		run();
+
+		assert.isTrue(showError.notCalled);
 	});
 
 	it("asks the firmware for sensor adjustment only when it is available", function () {
@@ -108,12 +157,14 @@ describe("Program Run Checks", function () {
 		assert.deepEqual(submitRunonce.firstCall.args.slice(0, 3), [ [ 96, 0 ], 30, 2 ]);
 	});
 
-	it("offers a labelled Run button on collapsed program rows", function () {
+	it("offers a labelled, keyboard-focusable Run button on collapsed program rows", function () {
 		OSApp.currentSession.controller.programs.pd[0][5] = "<b>Front</b>";
 		var list = $(OSApp.Programs.makeAllPrograms());
 		var button = list.find("#program-0 .program-run");
 
 		assert.lengthOf(button, 1);
+		assert.equal(button.prop("tagName"), "BUTTON");
+		assert.equal(button.attr("type"), "button");
 		assert.equal(button.attr("aria-label"), "Run <b>Front</b>");
 		assert.equal(button.attr("title"), "Run <b>Front</b>");
 

@@ -320,7 +320,7 @@ msgstr ""
 msgid "Are you sure you want to download all log data?"
 msgstr ""
 
-#: www/js/modules/network.js:935
+#: www/js/modules/network.js:940
 msgid "Are you sure you want to logout?"
 msgstr ""
 
@@ -380,10 +380,10 @@ msgstr ""
 #: www/js/modules/about.js:93
 #: www/js/modules/analog.js:678
 #: www/js/modules/analog.js:828
-#: www/js/modules/firmware.js:747
+#: www/js/modules/firmware.js:761
 #: www/js/modules/language.js:88
 #: www/js/modules/logs.js:638
-#: www/js/modules/network.js:290
+#: www/js/modules/network.js:295
 #: www/js/modules/options.js:677
 #: www/js/modules/programs.js:1963
 #: www/js/modules/programs.js:236
@@ -506,7 +506,7 @@ msgid "Change Name"
 msgstr ""
 
 #: www/index.html:110
-#: www/js/modules/network.js:736
+#: www/js/modules/network.js:741
 #: www/js/modules/sites.js:1078
 #: www/js/modules/sites.js:137
 msgid "Change Password"
@@ -585,19 +585,19 @@ msgstr ""
 msgid "Click below to expand/edit. Be sure to save changes."
 msgstr ""
 
-#: www/js/modules/firmware.js:743
+#: www/js/modules/firmware.js:757
 msgid "Click here for more details"
 msgstr ""
 
-#: www/js/modules/firmware.js:720
+#: www/js/modules/firmware.js:734
 msgid "Click here to enable all connected stations."
 msgstr ""
 
-#: www/js/modules/network.js:676
+#: www/js/modules/network.js:681
 msgid "Click here to enter a valid password to decrypt the data"
 msgstr ""
 
-#: www/js/modules/network.js:653
+#: www/js/modules/network.js:658
 msgid "Click here to re-login to OpenSprinkler.com"
 msgstr ""
 
@@ -637,7 +637,7 @@ msgstr ""
 msgid "Configured as Extender"
 msgstr ""
 
-#: www/js/modules/network.js:743
+#: www/js/modules/network.js:748
 msgid "Confirm New Password"
 msgstr ""
 
@@ -897,7 +897,7 @@ msgstr ""
 msgid "Disconnected"
 msgstr ""
 
-#: www/js/modules/firmware.js:634
+#: www/js/modules/firmware.js:650
 #: www/js/modules/sites.js:1690
 msgid "Dismiss"
 msgstr ""
@@ -949,7 +949,7 @@ msgstr ""
 msgid "Do you want to unschedule the selected station?"
 msgstr ""
 
-#: www/js/modules/network.js:552
+#: www/js/modules/network.js:557
 msgid "Do you wish to add this location to your cloud synced site list?"
 msgstr ""
 
@@ -957,7 +957,7 @@ msgstr ""
 msgid "Do you wish to disable extender mode?"
 msgstr ""
 
-#: www/js/modules/network.js:365
+#: www/js/modules/network.js:370
 msgid "Don't have an account?"
 msgstr ""
 
@@ -1191,7 +1191,7 @@ msgstr ""
 msgid "Even Days Only"
 msgstr ""
 
-#: www/js/modules/network.js:914
+#: www/js/modules/network.js:919
 msgid "Excellent"
 msgstr ""
 
@@ -1237,7 +1237,7 @@ msgstr ""
 msgid "Failed to load sensor logs"
 msgstr ""
 
-#: www/js/modules/network.js:910
+#: www/js/modules/network.js:915
 msgid "Fair"
 msgstr ""
 
@@ -1261,7 +1261,7 @@ msgid "Filter stations"
 msgstr ""
 
 #: www/js/modules/about.js:61
-#: www/js/modules/firmware.js:645
+#: www/js/modules/firmware.js:661
 #: www/js/modules/network.js:115
 msgid "Firmware"
 msgstr ""
@@ -1270,11 +1270,11 @@ msgstr ""
 msgid "Firmware Update"
 msgstr ""
 
-#: www/js/modules/firmware.js:601
+#: www/js/modules/firmware.js:617
 msgid "Firmware update available"
 msgstr ""
 
-#: www/js/modules/firmware.js:616
+#: www/js/modules/firmware.js:632
 #: www/js/modules/ui-dom.js:740
 msgid "Firmware update requires a local network connection to the controller."
 msgstr ""
@@ -1360,7 +1360,7 @@ msgstr ""
 msgid "German"
 msgstr ""
 
-#: www/js/modules/network.js:912
+#: www/js/modules/network.js:917
 msgid "Good"
 msgstr ""
 
@@ -1517,7 +1517,7 @@ msgstr ""
 msgid "In"
 msgstr ""
 
-#: www/js/modules/network.js:738
+#: www/js/modules/network.js:743
 msgid "Incorrect password for "
 msgstr ""
 
@@ -1578,7 +1578,7 @@ msgstr ""
 msgid "Invalid sensor configuration in backup."
 msgstr ""
 
-#: www/js/modules/network.js:386
+#: www/js/modules/network.js:391
 msgid "Invalid username/password combination. Please try again."
 msgstr ""
 
@@ -1652,7 +1652,7 @@ msgstr ""
 msgid "Latch On Voltage"
 msgstr ""
 
-#: www/js/modules/firmware.js:645
+#: www/js/modules/firmware.js:661
 msgid "Latest"
 msgstr ""
 
@@ -1842,7 +1842,7 @@ msgstr ""
 msgid "Mean Wind"
 msgstr ""
 
-#: www/js/modules/network.js:581
+#: www/js/modules/network.js:586
 msgid "Merge"
 msgstr ""
 
@@ -1933,7 +1933,7 @@ msgid "Network"
 msgstr ""
 
 #: www/js/modules/firmware.js:285
-#: www/js/modules/network.js:921
+#: www/js/modules/network.js:926
 msgid "Network Error"
 msgstr ""
 
@@ -1956,7 +1956,7 @@ msgstr ""
 msgid "New OpenSprinkler Device"
 msgstr ""
 
-#: www/js/modules/network.js:741
+#: www/js/modules/network.js:746
 msgid "New Password"
 msgstr ""
 
@@ -2141,12 +2141,12 @@ msgid "OpenSprinkler is rebooting now"
 msgstr ""
 
 #: www/index.html:103
-#: www/js/modules/network.js:361
+#: www/js/modules/network.js:366
 #: www/js/modules/welcome.js:34
 msgid "OpenSprinkler.com Login"
 msgstr ""
 
-#: www/js/modules/network.js:652
+#: www/js/modules/network.js:657
 msgid "OpenSprinkler.com Login Expired"
 msgstr ""
 
@@ -2211,20 +2211,20 @@ msgstr ""
 msgid "PM"
 msgstr ""
 
-#: www/js/modules/network.js:685
+#: www/js/modules/network.js:690
 #: www/js/modules/options.js:2366
 msgid "Password"
 msgstr ""
 
-#: www/js/modules/network.js:789
+#: www/js/modules/network.js:794
 msgid "Password cannot be empty"
 msgstr ""
 
-#: www/js/modules/network.js:796
+#: www/js/modules/network.js:801
 msgid "Password cannot be longer than 32 characters"
 msgstr ""
 
-#: www/js/modules/network.js:826
+#: www/js/modules/network.js:831
 msgid "Password changed successfully"
 msgstr ""
 
@@ -2240,8 +2240,8 @@ msgid ""
 "Ignore Password in Edit Options."
 msgstr ""
 
-#: www/js/modules/network.js:373
-#: www/js/modules/network.js:741
+#: www/js/modules/network.js:378
+#: www/js/modules/network.js:746
 #: www/js/modules/sites.js:194
 #: www/js/modules/sites.js:774
 msgid "Password:"
@@ -2266,7 +2266,7 @@ msgstr ""
 msgid "Please check input and try again."
 msgstr ""
 
-#: www/js/modules/network.js:811
+#: www/js/modules/network.js:816
 msgid "Please check the current device password is correct then try again"
 msgstr ""
 
@@ -2274,7 +2274,7 @@ msgstr ""
 msgid "Please enter an API key for your selected weather provider."
 msgstr ""
 
-#: www/js/modules/network.js:682
+#: www/js/modules/network.js:687
 msgid ""
 "Please enter your OpenSprinkler.com password. If you have recently changed "
 "your password, you may need to enter your previous password to decrypt the "
@@ -2292,7 +2292,7 @@ msgid ""
 "all settings."
 msgstr ""
 
-#: www/js/modules/network.js:739
+#: www/js/modules/network.js:744
 msgid "Please re-enter password to try again."
 msgstr ""
 
@@ -2307,7 +2307,7 @@ msgstr ""
 msgid "Polish"
 msgstr ""
 
-#: www/js/modules/network.js:908
+#: www/js/modules/network.js:913
 msgid "Poor"
 msgstr ""
 
@@ -2318,7 +2318,7 @@ msgstr ""
 msgid "Port"
 msgstr ""
 
-#: www/js/modules/firmware.js:615
+#: www/js/modules/firmware.js:631
 #: www/js/modules/ui-dom.js:739
 msgid "Port 8080 is reserved for firmware update. Choose another HTTP port first."
 msgstr ""
@@ -2552,7 +2552,7 @@ msgstr ""
 msgid "Refresh Sensor data"
 msgstr ""
 
-#: www/js/modules/network.js:366
+#: www/js/modules/network.js:371
 msgid "Register here"
 msgstr ""
 
@@ -2632,11 +2632,11 @@ msgstr ""
 msgid "Repeating"
 msgstr ""
 
-#: www/js/modules/network.js:583
+#: www/js/modules/network.js:588
 msgid "Replace cloud with local"
 msgstr ""
 
-#: www/js/modules/network.js:582
+#: www/js/modules/network.js:587
 msgid "Replace local with cloud"
 msgstr ""
 
@@ -2807,7 +2807,7 @@ msgstr ""
 msgid "Save New Program"
 msgstr ""
 
-#: www/js/modules/network.js:745
+#: www/js/modules/network.js:750
 #: www/js/modules/sites.js:579
 msgid "Save Password"
 msgstr ""
@@ -2835,7 +2835,7 @@ msgstr ""
 
 #: www/js/modules/dashboard.js:1448
 #: www/js/modules/dashboard.js:229
-#: www/js/modules/programs.js:3903
+#: www/js/modules/programs.js:3920
 msgid "Scheduled"
 msgstr ""
 
@@ -2862,7 +2862,7 @@ msgstr ""
 msgid "Select Import Method"
 msgstr ""
 
-#: www/js/modules/network.js:579
+#: www/js/modules/network.js:584
 msgid "Select Merge Method"
 msgstr ""
 
@@ -2958,7 +2958,7 @@ msgid "Sensor added successfully"
 msgstr ""
 
 #: www/js/modules/programs.js:1809
-#: www/js/modules/programs.js:3693
+#: www/js/modules/programs.js:3694
 msgid "Sensor adjustment is unavailable; using 100%."
 msgstr ""
 
@@ -3286,9 +3286,9 @@ msgstr ""
 #: www/js/modules/analog.js:228
 #: www/js/modules/analog.js:404
 #: www/js/modules/dashboard.js:827
-#: www/js/modules/network.js:375
-#: www/js/modules/network.js:686
-#: www/js/modules/network.js:747
+#: www/js/modules/network.js:380
+#: www/js/modules/network.js:691
+#: www/js/modules/network.js:752
 #: www/js/modules/options.js:1302
 #: www/js/modules/options.js:1496
 #: www/js/modules/options.js:1936
@@ -3363,7 +3363,7 @@ msgstr ""
 msgid "Swedish"
 msgstr ""
 
-#: www/js/modules/network.js:340
+#: www/js/modules/network.js:345
 msgid "Synced with OpenSprinkler.com"
 msgstr ""
 
@@ -3470,6 +3470,12 @@ msgid ""
 "instructions, visit our support site"
 msgstr ""
 
+#: www/js/modules/programs.js:3929
+msgid ""
+"The controller did not confirm the program start. Check the queue before "
+"running it again."
+msgstr ""
+
 #: www/js/modules/import-export.js:911
 msgid ""
 "The controller is at its sensor limit. Restoring this backup will delete "
@@ -3482,7 +3488,7 @@ msgid ""
 "(e.g. 0.25A×30Ω=7.5V). Set to 0 to use system default."
 msgstr ""
 
-#: www/js/modules/network.js:784
+#: www/js/modules/network.js:789
 msgid "The passwords don't match. Please try again."
 msgstr ""
 
@@ -3514,7 +3520,7 @@ msgid ""
 "the controller. Changes are saved automatically."
 msgstr ""
 
-#: www/js/modules/firmware.js:621
+#: www/js/modules/firmware.js:637
 msgid "This Controller"
 msgstr ""
 
@@ -3602,7 +3608,7 @@ msgstr ""
 msgid "This port is configured as Analog and cannot provide a digital reading."
 msgstr ""
 
-#: www/js/modules/network.js:553
+#: www/js/modules/network.js:558
 msgid ""
 "This site is not found in the currently synced site list but may be added "
 "now."
@@ -3719,7 +3725,7 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: www/js/modules/network.js:813
+#: www/js/modules/network.js:818
 msgid "Unable to change password. Please try again."
 msgstr ""
 
@@ -3767,7 +3773,7 @@ msgstr ""
 msgid "Unable to reach the remote station."
 msgstr ""
 
-#: www/js/modules/network.js:675
+#: www/js/modules/network.js:680
 msgid "Unable to read cloud data"
 msgstr ""
 
@@ -3824,7 +3830,7 @@ msgstr ""
 msgid "Undercurrent Threshold"
 msgstr ""
 
-#: www/js/modules/firmware.js:742
+#: www/js/modules/firmware.js:756
 msgid "Unified firmware is now available"
 msgstr ""
 
@@ -3843,7 +3849,7 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
-#: www/js/modules/firmware.js:762
+#: www/js/modules/firmware.js:776
 #: www/js/modules/weather.js:1050
 msgid "Unrecognised"
 msgstr ""
@@ -3858,11 +3864,11 @@ msgid ""
 "port modes will be set to None."
 msgstr ""
 
-#: www/js/modules/network.js:906
+#: www/js/modules/network.js:911
 msgid "Unusable"
 msgstr ""
 
-#: www/js/modules/firmware.js:719
+#: www/js/modules/firmware.js:733
 msgid "Unused Expanders Detected"
 msgstr ""
 
@@ -3870,14 +3876,14 @@ msgstr ""
 msgid "Update Firmware"
 msgstr ""
 
-#: www/js/modules/firmware.js:603
-#: www/js/modules/firmware.js:626
-#: www/js/modules/firmware.js:667
+#: www/js/modules/firmware.js:619
+#: www/js/modules/firmware.js:642
+#: www/js/modules/firmware.js:683
 msgid "Update Guide"
 msgstr ""
 
-#: www/js/modules/firmware.js:603
-#: www/js/modules/firmware.js:630
+#: www/js/modules/firmware.js:619
+#: www/js/modules/firmware.js:646
 msgid "Update Now"
 msgstr ""
 
@@ -3885,11 +3891,11 @@ msgstr ""
 msgid "Update Sensor"
 msgstr ""
 
-#: www/js/modules/firmware.js:666
+#: www/js/modules/firmware.js:682
 msgid "Update did not complete."
 msgstr ""
 
-#: www/js/modules/firmware.js:661
+#: www/js/modules/firmware.js:677
 msgid "Update successful"
 msgstr ""
 
@@ -3949,7 +3955,7 @@ msgid ""
 "device default."
 msgstr ""
 
-#: www/js/modules/network.js:363
+#: www/js/modules/network.js:368
 msgid ""
 "Use your OpenSprinkler.com login and password to securely sync sites "
 "between all your devices."
@@ -3963,7 +3969,7 @@ msgstr ""
 msgid "Username"
 msgstr ""
 
-#: www/js/modules/network.js:370
+#: www/js/modules/network.js:375
 #: www/js/modules/sites.js:191
 #: www/js/modules/sites.js:770
 msgid "Username:"
@@ -3988,7 +3994,7 @@ msgstr ""
 msgid "Verify"
 msgstr ""
 
-#: www/js/modules/firmware.js:623
+#: www/js/modules/firmware.js:639
 msgid "View Changelog"
 msgstr ""
 
