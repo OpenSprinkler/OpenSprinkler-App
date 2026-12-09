@@ -952,6 +952,7 @@ OSApp.Weather.showRainDelay = function() {
 		callback: OSApp.Weather.setRainDelay,
 		label: OSApp.Language._( "Duration" ),
 		maximum: 31536000,
+		presets: [ 21600, 43200, 86400 ],
 		granularity: 2,
 		preventCompression: true,
 		incrementalUpdate: false,

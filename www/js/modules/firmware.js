@@ -39,7 +39,7 @@ OSApp.Firmware.Constants = {
 };
 
 OSApp.Firmware.isChangeRequest = function( dest ) {
-	return /\/(?:cv|cs|csn|cr|cp|uwa|dp|dsn|dsl|co|cl|cu|up|cm|sp|pq|dl|sa|sc|sb|sn)(?:\?|$)/.test( dest );
+	return /\/(?:cv|cs|csn|cr|mp|cp|uwa|dp|dsn|dsl|co|cl|cu|up|cm|sp|pq|dl|sa|sc|sb|sn)(?:\?|$)/.test( dest );
 };
 
 // Wrapper function to communicate with OpenSprinkler
@@ -63,7 +63,7 @@ OSApp.Firmware.sendToOS = function( dest, type, requestOptions ) {
 			data: usePOST ? OSApp.Firmware.getUrlVars( dest ) : null,
 			dataType: type,
 			shouldRetry: function( xhr, current ) {
-				if ( requestOptions.signal && requestOptions.signal.aborted ) {
+				if ( requestOptions.noRetry || ( requestOptions.signal && requestOptions.signal.aborted ) ) {
 					return false;
 				}
 				if ( xhr.status === 0 && xhr.statusText === "abort" || OSApp.Constants.http.RETRY_COUNT < current ) {

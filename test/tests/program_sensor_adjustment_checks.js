@@ -120,6 +120,15 @@ describe("Program Sensor Adjustment Checks", function () {
 		assert.equal(OSApp.Programs.getSenAdjURL("new"), "&snadj=5,42,0,1,10,0.5");
 	});
 
+	it("names the new-program form 'Copy of' the source program", function () {
+		var source = OSApp.currentSession.controller.programs.pd[0][5] || "Program 1";
+		var page = OSApp.Programs.makeProgram21(0, true);
+		fixture.append(page);
+
+		assert.equal(fixture.find("#name-new").val(), OSApp.Programs.copyProgramName(source));
+		assert.match(fixture.find("#name-new").val(), /^Copy of /);
+	});
+
 	it("offers a Weather Sensor for Program Sensor Adjustment", function () {
 		var page = OSApp.Programs.makeProgram21(0, true);
 		fixture.append(page);
@@ -421,6 +430,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		var openDialog = sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.StationQueue, "isActive").returns(-1);
 		sandbox.stub($.fn, "popup").returnsThis();
 
@@ -447,6 +457,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.StationQueue, "isActive").returns(-1);
 		sandbox.stub($.fn, "popup").returnsThis();
 
@@ -471,6 +482,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.StationQueue, "isActive").returns(-1);
 		sandbox.stub($.fn, "popup").returnsThis();
 
@@ -573,6 +585,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.Stations, "getStationDuration").callsFake(function (duration) {
 			return duration === 65534 ? 10000 : 20000;
 		});

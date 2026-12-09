@@ -182,4 +182,34 @@ describe("UI DOM Checks", function () {
 			openPopup.restore();
 		}
 	} );
+
+	it( "Fills duration fields from presets without submitting", function() {
+		var callback = sinon.spy();
+		var openPopup = sinon.stub( OSApp.UIDom, "openPopup" ).callsFake( function( popup ) {
+			popup.appendTo( "body" );
+		} );
+
+		try {
+			OSApp.UIDom.showDurationBox( {
+				maximum: 64800,
+				preventCompression: true,
+				presets: [ 60, 3600, 86400 ],
+				callback: callback
+			} );
+
+			var presets = $( "#durationBox .duration-preset" );
+			assert.deepEqual( presets.map( function() { return $( this ).text(); } ).get(), [ "1m", "1h" ],
+				"presets above the maximum are left out" );
+			assert.equal( $( "#durationBox .duration-presets-label" ).text(), "Presets:" );
+
+			presets.eq( 1 ).trigger( "click" );
+			assert.equal( $( "#durationBox .hours" ).val(), "1" );
+			assert.equal( $( "#durationBox .minutes" ).val(), "0" );
+			assert.equal( $( "#durationBox .seconds" ).val(), "0" );
+			assert.isTrue( callback.notCalled );
+		} finally {
+			$( "#durationBox" ).remove();
+			openPopup.restore();
+		}
+	} );
 } );

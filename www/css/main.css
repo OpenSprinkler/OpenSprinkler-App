@@ -670,16 +670,62 @@ input[type=number] {
 .show-hidden .disabled-programs-note {
 	display: none;
 }
-.move-up {
+.duration-presets {
+    display: flex;
+    align-items: center;
+    margin: 4px 0;
+}
+.duration-presets:empty {
+    display: none;
+}
+.duration-presets-label {
+    flex: 1 1 auto;
+}
+.duration-presets-buttons {
+    flex: none;
+    white-space: nowrap;
+}
+.duration-presets .ui-btn {
+    margin: 2px;
+}
+.ui-icon-play:after {
+    background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2014%2014%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M4%202.5v9l7.5-4.5z%22%2F%3E%3C%2Fsvg%3E")
+}
+.ui-icon-copy:after {
+    background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2014%2014%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224.75%22%20y%3D%224.75%22%20width%3D%227.5%22%20height%3D%227.5%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M2%209.5V2.5a.5.5%200%200%201%20.5-.5h7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")
+}
+.program-icon {
     border: none !important;
     float: right;
-    padding-left:10px;
-    margin-right: -10px !important;
+    width: 28px !important;
+    height: 28px !important;
+    margin: -2px 1px 0 0 !important;
     background-color: transparent !important;
-    bottom: 5px;
-    height: 22px;
 }
-.delete-day, .program-copy, .connectnow, .collapsible-button-right {
+.program-icon:after {
+    width: 24px;
+    height: 24px;
+    margin: -12px 0 0 -12px;
+    background-size: 16px 16px;
+}
+.program-icon.program-run {
+    margin-right: -9px !important;
+}
+.duration-presets-label {
+    text-align: right;
+    margin-right: 4px;
+}
+.duration-presets-spacer {
+    flex: 1 100 auto;
+    min-width: 0;
+    overflow: hidden;
+    margin-left: 2px;
+    visibility: hidden;
+}
+.duration-presets-spacer > span {
+    font-size: 50%;
+}
+.delete-day, .connectnow, .collapsible-button-right {
     font-size: 11px;
     font-weight: bold;
     padding: 0.2em 0.5em;

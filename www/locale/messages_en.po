@@ -102,7 +102,7 @@ msgid "Actual"
 msgstr ""
 
 #: www/js/modules/dashboard.js:717
-#: www/js/modules/programs.js:234
+#: www/js/modules/programs.js:242
 #: www/js/modules/sensors.js:2282
 #: www/js/modules/sites.js:368
 msgid "Add"
@@ -113,7 +113,7 @@ msgstr ""
 msgid "Add Controller"
 msgstr ""
 
-#: www/js/modules/programs.js:3229
+#: www/js/modules/programs.js:3269
 #: www/js/modules/ui-dom.js:99
 msgid "Add Program"
 msgstr ""
@@ -122,7 +122,7 @@ msgstr ""
 msgid "Add Sensor"
 msgstr ""
 
-#: www/js/modules/programs.js:2508
+#: www/js/modules/programs.js:2536
 #: www/js/modules/sensors.js:1334
 msgid "Add a Point"
 msgstr ""
@@ -135,7 +135,7 @@ msgstr ""
 msgid "Add program adjustment"
 msgstr ""
 
-#: www/js/modules/programs.js:2617
+#: www/js/modules/programs.js:2645
 msgid "Additional Start Times"
 msgstr ""
 
@@ -151,7 +151,7 @@ msgstr ""
 msgid "Adjustment Method Options"
 msgstr ""
 
-#: www/js/modules/programs.js:534
+#: www/js/modules/programs.js:542
 msgid "Adjustment Option"
 msgstr ""
 
@@ -232,23 +232,23 @@ msgstr ""
 msgid "App Version"
 msgstr ""
 
-#: www/js/modules/programs.js:541
+#: www/js/modules/programs.js:549
 msgid "Apply Current Weather Adjustment"
 msgstr ""
 
-#: www/js/modules/programs.js:545
+#: www/js/modules/programs.js:553
 msgid "Apply Custom Adjustment"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1618
+#: www/js/modules/ui-dom.js:1620
 msgid "Apply Cycle and Soak"
 msgstr ""
 
-#: www/js/modules/programs.js:3590
+#: www/js/modules/programs.js:3630
 msgid "Apply Sensor Adjustment"
 msgstr ""
 
-#: www/js/modules/programs.js:3583
+#: www/js/modules/programs.js:3623
 msgid "Apply Weather Adjustment"
 msgstr ""
 
@@ -282,7 +282,7 @@ msgstr ""
 msgid "Are you sure you want to delete "
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2093
+#: www/js/modules/ui-dom.js:2155
 msgid "Are you sure you want to delete ALL programs?"
 msgstr ""
 
@@ -290,13 +290,13 @@ msgstr ""
 msgid "Are you sure you want to delete all sensor logs?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2107
+#: www/js/modules/ui-dom.js:2169
 msgid ""
 "Are you sure you want to delete all settings and return to the default "
 "settings?"
 msgstr ""
 
-#: www/js/modules/programs.js:3268
+#: www/js/modules/programs.js:3308
 msgid "Are you sure you want to delete program"
 msgstr ""
 
@@ -320,7 +320,7 @@ msgstr ""
 msgid "Are you sure you want to download all log data?"
 msgstr ""
 
-#: www/js/modules/network.js:935
+#: www/js/modules/network.js:940
 msgid "Are you sure you want to logout?"
 msgstr ""
 
@@ -380,16 +380,16 @@ msgstr ""
 #: www/js/modules/about.js:93
 #: www/js/modules/analog.js:678
 #: www/js/modules/analog.js:828
-#: www/js/modules/firmware.js:747
+#: www/js/modules/firmware.js:761
 #: www/js/modules/language.js:88
 #: www/js/modules/logs.js:638
-#: www/js/modules/network.js:290
+#: www/js/modules/network.js:295
 #: www/js/modules/options.js:677
-#: www/js/modules/programs.js:1955
-#: www/js/modules/programs.js:228
-#: www/js/modules/programs.js:3232
-#: www/js/modules/programs.js:399
-#: www/js/modules/programs.js:762
+#: www/js/modules/programs.js:1963
+#: www/js/modules/programs.js:236
+#: www/js/modules/programs.js:3272
+#: www/js/modules/programs.js:407
+#: www/js/modules/programs.js:770
 #: www/js/modules/sensors.js:2276
 #: www/js/modules/sensors.js:2379
 #: www/js/modules/sensors.js:3238
@@ -418,7 +418,7 @@ msgstr ""
 #: www/js/modules/dashboard.js:1415
 #: www/js/modules/dashboard.js:1416
 #: www/js/modules/dashboard.js:179
-#: www/js/modules/programs.js:2427
+#: www/js/modules/programs.js:2455
 msgid "Basic Settings"
 msgstr ""
 
@@ -482,13 +482,13 @@ msgstr ""
 msgid "Bundle member of"
 msgstr ""
 
-#: www/js/modules/weather.js:1087
+#: www/js/modules/weather.js:1088
 msgid "California Restriction"
 msgstr ""
 
 #: www/js/modules/dashboard.js:570
 #: www/js/modules/network.js:171
-#: www/js/modules/programs.js:3612
+#: www/js/modules/programs.js:3652
 msgid "Cancel"
 msgstr ""
 
@@ -506,13 +506,13 @@ msgid "Change Name"
 msgstr ""
 
 #: www/index.html:110
-#: www/js/modules/network.js:736
+#: www/js/modules/network.js:741
 #: www/js/modules/sites.js:1078
 #: www/js/modules/sites.js:137
 msgid "Change Password"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1942
+#: www/js/modules/ui-dom.js:2004
 #: www/js/modules/ui-dom.js:323
 msgid "Change Pause"
 msgstr ""
@@ -533,7 +533,7 @@ msgstr ""
 msgid "Characters remaining"
 msgstr ""
 
-#: www/js/modules/programs.js:2289
+#: www/js/modules/programs.js:2305
 msgid "Check All"
 msgstr ""
 
@@ -552,8 +552,8 @@ msgstr ""
 msgid "Chinese"
 msgstr ""
 
-#: www/js/modules/programs.js:2262
-#: www/js/modules/programs.js:2548
+#: www/js/modules/programs.js:2278
+#: www/js/modules/programs.js:2576
 msgid "Choose day(s)"
 msgstr ""
 
@@ -577,7 +577,7 @@ msgstr ""
 msgid "Clear this alert"
 msgstr ""
 
-#: www/js/modules/programs.js:2173
+#: www/js/modules/programs.js:2181
 msgid "Click any program below to expand/edit. Be sure to save changes."
 msgstr ""
 
@@ -585,19 +585,19 @@ msgstr ""
 msgid "Click below to expand/edit. Be sure to save changes."
 msgstr ""
 
-#: www/js/modules/firmware.js:743
+#: www/js/modules/firmware.js:757
 msgid "Click here for more details"
 msgstr ""
 
-#: www/js/modules/firmware.js:720
+#: www/js/modules/firmware.js:734
 msgid "Click here to enable all connected stations."
 msgstr ""
 
-#: www/js/modules/network.js:676
+#: www/js/modules/network.js:681
 msgid "Click here to enter a valid password to decrypt the data"
 msgstr ""
 
-#: www/js/modules/network.js:653
+#: www/js/modules/network.js:658
 msgid "Click here to re-login to OpenSprinkler.com"
 msgstr ""
 
@@ -637,7 +637,7 @@ msgstr ""
 msgid "Configured as Extender"
 msgstr ""
 
-#: www/js/modules/network.js:743
+#: www/js/modules/network.js:748
 msgid "Confirm New Password"
 msgstr ""
 
@@ -682,11 +682,15 @@ msgstr ""
 msgid "Controller rejected one or more invalid options. Review and try again."
 msgstr ""
 
+#: www/js/modules/programs.js:2402
+msgid "Copy of %s"
+msgstr ""
+
 #: www/js/modules/errors.js:49
 msgid "Corrupted Response"
 msgstr ""
 
-#: www/js/modules/programs.js:3598
+#: www/js/modules/programs.js:3638
 msgid "Create a single-run program for repeats"
 msgstr ""
 
@@ -698,7 +702,7 @@ msgstr ""
 msgid "Current"
 msgstr ""
 
-#: www/js/modules/programs.js:2493
+#: www/js/modules/programs.js:2521
 msgid "Current Sensor Value"
 msgstr ""
 
@@ -710,7 +714,7 @@ msgstr ""
 msgid "Current Weather"
 msgstr ""
 
-#: www/js/modules/programs.js:551
+#: www/js/modules/programs.js:559
 msgid "Custom Adjustment"
 msgstr ""
 
@@ -753,16 +757,16 @@ msgstr ""
 msgid "Day"
 msgstr ""
 
-#: www/js/modules/programs.js:2572
+#: www/js/modules/programs.js:2600
 msgid "Day of the Month (Use 0 for the last day)"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1576
+#: www/js/modules/ui-dom.js:1577
 msgid "Days"
 msgstr ""
 
-#: www/js/modules/programs.js:2260
-#: www/js/modules/programs.js:2545
+#: www/js/modules/programs.js:2276
+#: www/js/modules/programs.js:2573
 msgid "Days of the Week"
 msgstr ""
 
@@ -794,8 +798,8 @@ msgstr ""
 
 #: www/js/modules/analog.js:720
 #: www/js/modules/analog.js:770
-#: www/js/modules/programs.js:2660
-#: www/js/modules/programs.js:2872
+#: www/js/modules/programs.js:2688
+#: www/js/modules/programs.js:2900
 #: www/js/modules/sensors.js:1347
 #: www/js/modules/sensors.js:3039
 #: www/js/modules/sites.js:159
@@ -810,7 +814,7 @@ msgstr ""
 msgid "Delete All Programs"
 msgstr ""
 
-#: www/js/modules/programs.js:2320
+#: www/js/modules/programs.js:2336
 msgid "Delete Program"
 msgstr ""
 
@@ -897,7 +901,7 @@ msgstr ""
 msgid "Disconnected"
 msgstr ""
 
-#: www/js/modules/firmware.js:634
+#: www/js/modules/firmware.js:650
 #: www/js/modules/sites.js:1690
 msgid "Dismiss"
 msgstr ""
@@ -906,12 +910,12 @@ msgstr ""
 msgid "Divider"
 msgstr ""
 
-#: www/js/modules/programs.js:3529
-#: www/js/modules/programs.js:3538
+#: www/js/modules/programs.js:3569
+#: www/js/modules/programs.js:3578
 msgid "Do you want to continue?"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1671
+#: www/js/modules/dashboard.js:1672
 msgid "Do you want to delete the current image?"
 msgstr ""
 
@@ -919,8 +923,8 @@ msgstr ""
 msgid "Do you want to re-enable system operation?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1932
-#: www/js/modules/ui-dom.js:1983
+#: www/js/modules/ui-dom.js:1994
+#: www/js/modules/ui-dom.js:2045
 msgid "Do you want to resume program operation?"
 msgstr ""
 
@@ -949,7 +953,7 @@ msgstr ""
 msgid "Do you want to unschedule the selected station?"
 msgstr ""
 
-#: www/js/modules/network.js:552
+#: www/js/modules/network.js:557
 msgid "Do you wish to add this location to your cloud synced site list?"
 msgstr ""
 
@@ -957,7 +961,7 @@ msgstr ""
 msgid "Do you wish to disable extender mode?"
 msgstr ""
 
-#: www/js/modules/network.js:365
+#: www/js/modules/network.js:370
 msgid "Don't have an account?"
 msgstr ""
 
@@ -1052,7 +1056,7 @@ msgstr ""
 #: www/js/modules/options.js:2339
 #: www/js/modules/options.js:2463
 #: www/js/modules/options.js:2564
-#: www/js/modules/programs.js:2642
+#: www/js/modules/programs.js:2670
 #: www/js/modules/ui-dom.js:616
 #: www/js/modules/ui-dom.js:731
 msgid "Enable"
@@ -1070,7 +1074,7 @@ msgstr ""
 msgid "Enable Data Logging"
 msgstr ""
 
-#: www/js/modules/programs.js:2447
+#: www/js/modules/programs.js:2475
 msgid "Enable Date Range"
 msgstr ""
 
@@ -1078,19 +1082,19 @@ msgstr ""
 msgid "Enable Logging"
 msgstr ""
 
-#: www/js/modules/weather.js:960
+#: www/js/modules/weather.js:961
 msgid ""
 "Enable manual rain delay by entering a value into the input below. To turn "
 "off a currently enabled rain delay use a value of 0."
 msgstr ""
 
-#: www/js/modules/programs.js:2243
-#: www/js/modules/programs.js:2437
+#: www/js/modules/programs.js:2259
+#: www/js/modules/programs.js:2465
 msgid "Enabled"
 msgstr ""
 
 #: www/js/modules/logs.js:348
-#: www/js/modules/programs.js:2297
+#: www/js/modules/programs.js:2313
 msgid "End Time"
 msgstr ""
 
@@ -1111,15 +1115,15 @@ msgstr ""
 msgid "Enter GPS Coordinates"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1842
+#: www/js/modules/ui-dom.js:1904
 msgid "Enter IP Address"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1619
+#: www/js/modules/dashboard.js:1620
 msgid "Enter a duration to manually run "
 msgstr ""
 
-#: www/js/modules/weather.js:1056
+#: www/js/modules/weather.js:1057
 msgid "Error"
 msgstr ""
 
@@ -1127,58 +1131,58 @@ msgstr ""
 msgid "Error retrieving log data. Please refresh to try again."
 msgstr ""
 
-#: www/js/modules/programs.js:3202
+#: www/js/modules/programs.js:3242
 msgid "Error: Add at least one sensor adjustment point."
 msgstr ""
 
-#: www/js/modules/programs.js:3184
+#: www/js/modules/programs.js:3224
 msgid "Error: Complete or remove every sensor adjustment point."
 msgstr ""
 
-#: www/js/modules/programs.js:3418
+#: www/js/modules/programs.js:3458
 msgid "Error: Day of month is out of bounds."
 msgstr ""
 
-#: www/js/modules/programs.js:3403
+#: www/js/modules/programs.js:3443
 msgid "Error: Interval days must be between"
 msgstr ""
 
-#: www/js/modules/programs.js:3315
+#: www/js/modules/programs.js:3355
 msgid "Error: Interval days must be between 2 and 128."
 msgstr ""
 
-#: www/js/modules/programs.js:3171
+#: www/js/modules/programs.js:3211
 msgid "Error: Select a sensor before enabling sensor adjustment."
 msgstr ""
 
-#: www/js/modules/programs.js:3426
+#: www/js/modules/programs.js:3466
 msgid "Error: Start date is input incorrectly."
 msgstr ""
 
-#: www/js/modules/programs.js:3326
+#: www/js/modules/programs.js:3366
 msgid "Error: Start time must be prior to end time."
 msgstr ""
 
-#: www/js/modules/programs.js:3317
-#: www/js/modules/programs.js:3410
+#: www/js/modules/programs.js:3357
+#: www/js/modules/programs.js:3450
 msgid "Error: Starting in days wrong."
 msgstr ""
 
-#: www/js/modules/programs.js:3190
+#: www/js/modules/programs.js:3230
 msgid "Error: Watering percentages cannot be negative."
 msgstr ""
 
-#: www/js/modules/programs.js:3305
-#: www/js/modules/programs.js:3442
+#: www/js/modules/programs.js:3345
+#: www/js/modules/programs.js:3482
 msgid "Error: You have not selected any days of the week."
 msgstr ""
 
-#: www/js/modules/programs.js:3347
-#: www/js/modules/programs.js:3521
+#: www/js/modules/programs.js:3387
+#: www/js/modules/programs.js:3561
 msgid "Error: You have not selected any stations."
 msgstr ""
 
-#: www/js/modules/programs.js:3498
+#: www/js/modules/programs.js:3538
 msgid "Error: date range is malformed"
 msgstr ""
 
@@ -1186,12 +1190,12 @@ msgstr ""
 msgid "Estonian"
 msgstr ""
 
-#: www/js/modules/programs.js:2257
-#: www/js/modules/programs.js:2580
+#: www/js/modules/programs.js:2273
+#: www/js/modules/programs.js:2608
 msgid "Even Days Only"
 msgstr ""
 
-#: www/js/modules/network.js:914
+#: www/js/modules/network.js:919
 msgid "Excellent"
 msgstr ""
 
@@ -1237,7 +1241,7 @@ msgstr ""
 msgid "Failed to load sensor logs"
 msgstr ""
 
-#: www/js/modules/network.js:910
+#: www/js/modules/network.js:915
 msgid "Fair"
 msgstr ""
 
@@ -1261,7 +1265,7 @@ msgid "Filter stations"
 msgstr ""
 
 #: www/js/modules/about.js:61
-#: www/js/modules/firmware.js:645
+#: www/js/modules/firmware.js:661
 #: www/js/modules/network.js:115
 msgid "Firmware"
 msgstr ""
@@ -1270,16 +1274,16 @@ msgstr ""
 msgid "Firmware Update"
 msgstr ""
 
-#: www/js/modules/firmware.js:601
+#: www/js/modules/firmware.js:617
 msgid "Firmware update available"
 msgstr ""
 
-#: www/js/modules/firmware.js:616
+#: www/js/modules/firmware.js:632
 #: www/js/modules/ui-dom.js:740
 msgid "Firmware update requires a local network connection to the controller."
 msgstr ""
 
-#: www/js/modules/programs.js:2627
+#: www/js/modules/programs.js:2655
 msgid "Fixed"
 msgstr ""
 
@@ -1334,12 +1338,12 @@ msgid "Fri"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Friday"
 msgstr ""
 
-#: www/js/modules/programs.js:2453
+#: www/js/modules/programs.js:2481
 msgid "From (mm/dd)"
 msgstr ""
 
@@ -1360,7 +1364,7 @@ msgstr ""
 msgid "German"
 msgstr ""
 
-#: www/js/modules/network.js:912
+#: www/js/modules/network.js:917
 msgid "Good"
 msgstr ""
 
@@ -1422,7 +1426,7 @@ msgstr ""
 msgid "Hostname (restart required)"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1576
+#: www/js/modules/ui-dom.js:1577
 msgid "Hours"
 msgstr ""
 
@@ -1517,7 +1521,7 @@ msgstr ""
 msgid "In"
 msgstr ""
 
-#: www/js/modules/network.js:738
+#: www/js/modules/network.js:743
 msgid "Incorrect password for "
 msgstr ""
 
@@ -1543,13 +1547,13 @@ msgstr ""
 msgid "Internal firmware error."
 msgstr ""
 
-#: www/js/modules/programs.js:2250
-#: www/js/modules/programs.js:2532
+#: www/js/modules/programs.js:2266
+#: www/js/modules/programs.js:2560
 msgid "Interval"
 msgstr ""
 
-#: www/js/modules/programs.js:2270
-#: www/js/modules/programs.js:2556
+#: www/js/modules/programs.js:2286
+#: www/js/modules/programs.js:2584
 msgid "Interval (Days)"
 msgstr ""
 
@@ -1578,7 +1582,7 @@ msgstr ""
 msgid "Invalid sensor configuration in backup."
 msgstr ""
 
-#: www/js/modules/network.js:386
+#: www/js/modules/network.js:391
 msgid "Invalid username/password combination. Please try again."
 msgstr ""
 
@@ -1640,7 +1644,7 @@ msgstr ""
 msgid "Last Updated"
 msgstr ""
 
-#: www/js/modules/programs.js:420
+#: www/js/modules/programs.js:428
 msgid "Last Used Program"
 msgstr ""
 
@@ -1652,7 +1656,7 @@ msgstr ""
 msgid "Latch On Voltage"
 msgstr ""
 
-#: www/js/modules/firmware.js:645
+#: www/js/modules/firmware.js:661
 msgid "Latest"
 msgstr ""
 
@@ -1678,8 +1682,8 @@ msgstr ""
 msgid "Loading log data"
 msgstr ""
 
-#: www/js/modules/programs.js:1789
-#: www/js/modules/programs.js:896
+#: www/js/modules/programs.js:1797
+#: www/js/modules/programs.js:904
 msgid "Loading program adjustments…"
 msgstr ""
 
@@ -1701,8 +1705,8 @@ msgid "Log cleared:"
 msgstr ""
 
 #: www/index.html:102
-#: www/js/modules/ui-dom.js:2149
-#: www/js/modules/ui-dom.js:2155
+#: www/js/modules/ui-dom.js:2211
+#: www/js/modules/ui-dom.js:2217
 msgid "Logout"
 msgstr ""
 
@@ -1736,12 +1740,12 @@ msgstr ""
 msgid "Manual"
 msgstr ""
 
-#: www/js/modules/programs.js:396
+#: www/js/modules/programs.js:404
 #: www/js/modules/ui-dom.js:319
 msgid "Manual Control"
 msgstr ""
 
-#: www/js/modules/programs.js:261
+#: www/js/modules/programs.js:269
 msgid "Manual Mode"
 msgstr ""
 
@@ -1749,11 +1753,11 @@ msgstr ""
 msgid "Manual mode enabled"
 msgstr ""
 
-#: www/js/modules/programs.js:299
+#: www/js/modules/programs.js:307
 msgid "Manual mode is not enabled. Please enable manual mode then try again."
 msgstr ""
 
-#: www/js/modules/programs.js:2139
+#: www/js/modules/programs.js:2147
 msgid "Manual program"
 msgstr ""
 
@@ -1768,18 +1772,18 @@ msgstr ""
 msgid "Mar"
 msgstr ""
 
-#: www/js/modules/programs.js:1386
-#: www/js/modules/programs.js:1446
-#: www/js/modules/programs.js:1448
-#: www/js/modules/programs.js:1450
-#: www/js/modules/programs.js:1451
-#: www/js/modules/programs.js:1473
-#: www/js/modules/programs.js:1475
-#: www/js/modules/programs.js:1477
-#: www/js/modules/programs.js:1478
-#: www/js/modules/programs.js:2602
-#: www/js/modules/programs.js:383
-#: www/js/modules/programs.js:509
+#: www/js/modules/programs.js:1394
+#: www/js/modules/programs.js:1454
+#: www/js/modules/programs.js:1456
+#: www/js/modules/programs.js:1458
+#: www/js/modules/programs.js:1459
+#: www/js/modules/programs.js:1481
+#: www/js/modules/programs.js:1483
+#: www/js/modules/programs.js:1485
+#: www/js/modules/programs.js:1486
+#: www/js/modules/programs.js:2630
+#: www/js/modules/programs.js:391
+#: www/js/modules/programs.js:517
 msgid "Master"
 msgstr ""
 
@@ -1842,7 +1846,7 @@ msgstr ""
 msgid "Mean Wind"
 msgstr ""
 
-#: www/js/modules/network.js:581
+#: www/js/modules/network.js:586
 msgid "Merge"
 msgstr ""
 
@@ -1879,7 +1883,7 @@ msgstr ""
 msgid "Minimum soak (minutes)"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1576
+#: www/js/modules/ui-dom.js:1577
 msgid "Minutes"
 msgstr ""
 
@@ -1890,8 +1894,8 @@ msgid "Mon"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Monday"
 msgstr ""
 
@@ -1899,17 +1903,21 @@ msgstr ""
 msgid "Mongolian"
 msgstr ""
 
-#: www/js/modules/programs.js:2539
+#: www/js/modules/programs.js:2567
 #: www/js/modules/weather.js:23
 msgid "Monthly"
 msgstr ""
 
-#: www/js/modules/programs.js:796
+#: www/js/modules/programs.js:804
 msgid "Move left"
 msgstr ""
 
-#: www/js/modules/programs.js:797
+#: www/js/modules/programs.js:805
 msgid "Move right"
+msgstr ""
+
+#: www/js/modules/programs.js:2196
+msgid "Move up"
 msgstr ""
 
 #: www/js/modules/system-diagnostics.js:45
@@ -1933,7 +1941,7 @@ msgid "Network"
 msgstr ""
 
 #: www/js/modules/firmware.js:285
-#: www/js/modules/network.js:921
+#: www/js/modules/network.js:926
 msgid "Network Error"
 msgstr ""
 
@@ -1956,7 +1964,7 @@ msgstr ""
 msgid "New OpenSprinkler Device"
 msgstr ""
 
-#: www/js/modules/network.js:741
+#: www/js/modules/network.js:746
 msgid "New Password"
 msgstr ""
 
@@ -1969,11 +1977,11 @@ msgstr ""
 msgid "New Sensor"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1820
+#: www/js/modules/ui-dom.js:1882
 msgid "No"
 msgstr ""
 
-#: www/js/modules/programs.js:537
+#: www/js/modules/programs.js:545
 msgid "No Adjustment"
 msgstr ""
 
@@ -1995,17 +2003,17 @@ msgstr ""
 msgid "No sensor logs found."
 msgstr ""
 
-#: www/js/modules/programs.js:1807
+#: www/js/modules/programs.js:1815
 msgid "No stations set to run on this day."
 msgstr ""
 
 #: www/js/modules/firmware.js:25
 #: www/js/modules/options.js:1992
 #: www/js/modules/options.js:2013
-#: www/js/modules/programs.js:2255
-#: www/js/modules/programs.js:2578
+#: www/js/modules/programs.js:2271
+#: www/js/modules/programs.js:2606
 #: www/js/modules/sensors.js:689
-#: www/js/modules/weather.js:1083
+#: www/js/modules/weather.js:1084
 msgid "None"
 msgstr ""
 
@@ -2059,7 +2067,7 @@ msgstr ""
 msgid "Now"
 msgstr ""
 
-#: www/js/modules/programs.js:2174
+#: www/js/modules/programs.js:2182
 msgid "Number of Programs"
 msgstr ""
 
@@ -2085,8 +2093,8 @@ msgstr ""
 msgid "Oct"
 msgstr ""
 
-#: www/js/modules/programs.js:2256
-#: www/js/modules/programs.js:2579
+#: www/js/modules/programs.js:2272
+#: www/js/modules/programs.js:2607
 msgid "Odd Days Only"
 msgstr ""
 
@@ -2098,7 +2106,7 @@ msgstr ""
 msgid "Off Command"
 msgstr ""
 
-#: www/js/modules/weather.js:1054
+#: www/js/modules/weather.js:1055
 msgid "Offline"
 msgstr ""
 
@@ -2122,7 +2130,7 @@ msgstr ""
 msgid "Onboard Analog"
 msgstr ""
 
-#: www/js/modules/weather.js:1058
+#: www/js/modules/weather.js:1059
 msgid "Online"
 msgstr ""
 
@@ -2141,12 +2149,12 @@ msgid "OpenSprinkler is rebooting now"
 msgstr ""
 
 #: www/index.html:103
-#: www/js/modules/network.js:361
+#: www/js/modules/network.js:366
 #: www/js/modules/welcome.js:34
 msgid "OpenSprinkler.com Login"
 msgstr ""
 
-#: www/js/modules/network.js:652
+#: www/js/modules/network.js:657
 msgid "OpenSprinkler.com Login Expired"
 msgstr ""
 
@@ -2181,7 +2189,7 @@ msgstr ""
 
 #: www/js/modules/dashboard.js:683
 #: www/js/modules/logs.js:40
-#: www/js/modules/programs.js:259
+#: www/js/modules/programs.js:267
 #: www/js/modules/sensors.js:1782
 msgid "Options"
 msgstr ""
@@ -2211,20 +2219,20 @@ msgstr ""
 msgid "PM"
 msgstr ""
 
-#: www/js/modules/network.js:685
+#: www/js/modules/network.js:690
 #: www/js/modules/options.js:2366
 msgid "Password"
 msgstr ""
 
-#: www/js/modules/network.js:789
+#: www/js/modules/network.js:794
 msgid "Password cannot be empty"
 msgstr ""
 
-#: www/js/modules/network.js:796
+#: www/js/modules/network.js:801
 msgid "Password cannot be longer than 32 characters"
 msgstr ""
 
-#: www/js/modules/network.js:826
+#: www/js/modules/network.js:831
 msgid "Password changed successfully"
 msgstr ""
 
@@ -2240,8 +2248,8 @@ msgid ""
 "Ignore Password in Edit Options."
 msgstr ""
 
-#: www/js/modules/network.js:373
-#: www/js/modules/network.js:741
+#: www/js/modules/network.js:378
+#: www/js/modules/network.js:746
 #: www/js/modules/sites.js:194
 #: www/js/modules/sites.js:774
 msgid "Password:"
@@ -2266,7 +2274,7 @@ msgstr ""
 msgid "Please check input and try again."
 msgstr ""
 
-#: www/js/modules/network.js:811
+#: www/js/modules/network.js:816
 msgid "Please check the current device password is correct then try again"
 msgstr ""
 
@@ -2274,7 +2282,7 @@ msgstr ""
 msgid "Please enter an API key for your selected weather provider."
 msgstr ""
 
-#: www/js/modules/network.js:682
+#: www/js/modules/network.js:687
 msgid ""
 "Please enter your OpenSprinkler.com password. If you have recently changed "
 "your password, you may need to enter your previous password to decrypt the "
@@ -2292,12 +2300,12 @@ msgid ""
 "all settings."
 msgstr ""
 
-#: www/js/modules/network.js:739
+#: www/js/modules/network.js:744
 msgid "Please re-enter password to try again."
 msgstr ""
 
-#: www/js/modules/programs.js:2501
-#: www/js/modules/programs.js:2872
+#: www/js/modules/programs.js:2529
+#: www/js/modules/programs.js:2900
 #: www/js/modules/sensors.js:1323
 #: www/js/modules/sensors.js:1347
 msgid "Point"
@@ -2307,7 +2315,7 @@ msgstr ""
 msgid "Polish"
 msgstr ""
 
-#: www/js/modules/network.js:908
+#: www/js/modules/network.js:913
 msgid "Poor"
 msgstr ""
 
@@ -2318,7 +2326,7 @@ msgstr ""
 msgid "Port"
 msgstr ""
 
-#: www/js/modules/firmware.js:615
+#: www/js/modules/firmware.js:631
 #: www/js/modules/ui-dom.js:739
 msgid "Port 8080 is reserved for firmware update. Choose another HTTP port first."
 msgstr ""
@@ -2371,6 +2379,10 @@ msgstr ""
 msgid "Powered by your Local PWS"
 msgstr ""
 
+#: www/js/modules/ui-dom.js:1761
+msgid "Presets"
+msgstr ""
+
 #: www/js/modules/options.js:888
 msgid "Prevents watering when the selected restriction is met."
 msgstr ""
@@ -2384,23 +2396,24 @@ msgid "Preview Programs"
 msgstr ""
 
 #: www/js/modules/import-export.js:1271
-#: www/js/modules/programs.js:2136
-#: www/js/modules/programs.js:2181
-#: www/js/modules/programs.js:2433
-#: www/js/modules/programs.js:3273
-#: www/js/modules/programs.js:499
+#: www/js/modules/programs.js:2144
+#: www/js/modules/programs.js:2192
+#: www/js/modules/programs.js:2424
+#: www/js/modules/programs.js:2461
+#: www/js/modules/programs.js:3313
+#: www/js/modules/programs.js:507
 msgid "Program"
 msgstr ""
 
-#: www/js/modules/programs.js:2306
+#: www/js/modules/programs.js:2322
 msgid "Program Interval"
 msgstr ""
 
-#: www/js/modules/programs.js:2431
+#: www/js/modules/programs.js:2459
 msgid "Program Name"
 msgstr ""
 
-#: www/js/modules/programs.js:1952
+#: www/js/modules/programs.js:1960
 msgid "Program Preview"
 msgstr ""
 
@@ -2414,16 +2427,16 @@ msgstr ""
 msgid "Program Switch"
 msgstr ""
 
-#: www/js/modules/programs.js:2522
+#: www/js/modules/programs.js:2550
 msgid "Program Type"
 msgstr ""
 
-#: www/js/modules/programs.js:3353
-#: www/js/modules/programs.js:3549
+#: www/js/modules/programs.js:3393
+#: www/js/modules/programs.js:3589
 msgid "Program added successfully"
 msgstr ""
 
-#: www/js/modules/programs.js:3073
+#: www/js/modules/programs.js:3113
 msgid "Program adjustments are unavailable."
 msgstr ""
 
@@ -2431,12 +2444,12 @@ msgstr ""
 msgid "Program data is newer than the device firmware and cannot be imported"
 msgstr ""
 
-#: www/js/modules/programs.js:3366
-#: www/js/modules/programs.js:3563
+#: www/js/modules/programs.js:3406
+#: www/js/modules/programs.js:3603
 msgid "Program has been updated"
 msgstr ""
 
-#: www/js/modules/programs.js:1794
+#: www/js/modules/programs.js:1802
 msgid ""
 "Program preview is unavailable because sensor adjustments could not be "
 "loaded."
@@ -2452,11 +2465,11 @@ msgstr ""
 msgid "Program to adjust"
 msgstr ""
 
-#: www/js/modules/programs.js:225
+#: www/js/modules/programs.js:233
 msgid "Programs"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2100
+#: www/js/modules/ui-dom.js:2162
 msgid "Programs have been deleted"
 msgstr ""
 
@@ -2468,7 +2481,7 @@ msgstr ""
 msgid "Purchase OpenSprinkler"
 msgstr ""
 
-#: www/js/modules/programs.js:493
+#: www/js/modules/programs.js:501
 msgid "Quick Programs"
 msgstr ""
 
@@ -2513,7 +2526,7 @@ msgstr ""
 msgid "Rain Sensor"
 msgstr ""
 
-#: www/js/modules/weather.js:1113
+#: www/js/modules/weather.js:1114
 msgid "Rain delay has been successfully set"
 msgstr ""
 
@@ -2552,7 +2565,7 @@ msgstr ""
 msgid "Refresh Sensor data"
 msgstr ""
 
-#: www/js/modules/network.js:366
+#: www/js/modules/network.js:371
 msgid "Register here"
 msgstr ""
 
@@ -2616,27 +2629,27 @@ msgstr ""
 msgid "Remove unavailable members before saving."
 msgstr ""
 
-#: www/js/modules/programs.js:2636
-#: www/js/modules/programs.js:2963
-#: www/js/modules/programs.js:526
-#: www/js/modules/programs.js:750
+#: www/js/modules/programs.js:2664
+#: www/js/modules/programs.js:2991
+#: www/js/modules/programs.js:534
+#: www/js/modules/programs.js:758
 msgid "Repeat Count"
 msgstr ""
 
-#: www/js/modules/programs.js:2633
-#: www/js/modules/programs.js:523
+#: www/js/modules/programs.js:2661
+#: www/js/modules/programs.js:531
 msgid "Repeat Every"
 msgstr ""
 
-#: www/js/modules/programs.js:2624
+#: www/js/modules/programs.js:2652
 msgid "Repeating"
 msgstr ""
 
-#: www/js/modules/network.js:583
+#: www/js/modules/network.js:588
 msgid "Replace cloud with local"
 msgstr ""
 
-#: www/js/modules/network.js:582
+#: www/js/modules/network.js:587
 msgid "Replace local with cloud"
 msgstr ""
 
@@ -2645,7 +2658,7 @@ msgid "Requests declined because the queue was full"
 msgstr ""
 
 #: www/js/modules/options.js:1262
-#: www/js/modules/programs.js:581
+#: www/js/modules/programs.js:589
 msgid "Reset"
 msgstr ""
 
@@ -2684,8 +2697,8 @@ msgid ""
 "stopped before programs were changed."
 msgstr ""
 
-#: www/js/modules/programs.js:2253
-#: www/js/modules/programs.js:2577
+#: www/js/modules/programs.js:2269
+#: www/js/modules/programs.js:2605
 msgid "Restrictions"
 msgstr ""
 
@@ -2697,57 +2710,58 @@ msgstr ""
 msgid "Romanian"
 msgstr ""
 
-#: www/js/modules/programs.js:2659
-#: www/js/modules/programs.js:3613
+#: www/js/modules/programs.js:2193
+#: www/js/modules/programs.js:2687
+#: www/js/modules/programs.js:3653
 msgid "Run"
 msgstr ""
 
-#: www/js/modules/programs.js:3605
+#: www/js/modules/programs.js:3645
 msgid "Run After Others"
 msgstr ""
 
-#: www/js/modules/programs.js:566
+#: www/js/modules/programs.js:574
 msgid "Run After Others (Append)"
 msgstr ""
 
-#: www/js/modules/programs.js:3607
+#: www/js/modules/programs.js:3647
 msgid "Run Now and Cancel Others"
 msgstr ""
 
-#: www/js/modules/programs.js:574
+#: www/js/modules/programs.js:582
 msgid "Run Now and Cancel Others (Replace)"
 msgstr ""
 
-#: www/js/modules/programs.js:3606
+#: www/js/modules/programs.js:3646
 msgid "Run Now and Pause Others"
 msgstr ""
 
-#: www/js/modules/programs.js:570
+#: www/js/modules/programs.js:578
 msgid "Run Now and Pause Others (Insert to front)"
 msgstr ""
 
-#: www/js/modules/programs.js:2318
+#: www/js/modules/programs.js:2334
 msgid "Run Program"
 msgstr ""
 
-#: www/js/modules/programs.js:1835
+#: www/js/modules/programs.js:1843
 msgid "Run Time"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1552
+#: www/js/modules/ui-dom.js:1553
 msgid "Run immediately (preempt other zones in this group)"
 msgstr ""
 
-#: www/js/modules/programs.js:3578
+#: www/js/modules/programs.js:3618
 msgid "Run this program?"
 msgstr ""
 
-#: www/js/modules/programs.js:759
+#: www/js/modules/programs.js:767
 #: www/js/modules/ui-dom.js:320
 msgid "Run-Once"
 msgstr ""
 
-#: www/js/modules/programs.js:2141
+#: www/js/modules/programs.js:2149
 msgid "Run-once program"
 msgstr ""
 
@@ -2787,26 +2801,26 @@ msgid "Sat"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Saturday"
 msgstr ""
 
-#: www/js/modules/programs.js:2658
+#: www/js/modules/programs.js:2686
 #: www/js/modules/sites.js:158
 msgid "Save Changes to"
 msgstr ""
 
-#: www/js/modules/programs.js:2316
+#: www/js/modules/programs.js:2332
 msgid "Save Changes to Program"
 msgstr ""
 
-#: www/js/modules/programs.js:2313
-#: www/js/modules/programs.js:2656
+#: www/js/modules/programs.js:2329
+#: www/js/modules/programs.js:2684
 msgid "Save New Program"
 msgstr ""
 
-#: www/js/modules/network.js:745
+#: www/js/modules/network.js:750
 #: www/js/modules/sites.js:579
 msgid "Save Password"
 msgstr ""
@@ -2834,16 +2848,17 @@ msgstr ""
 
 #: www/js/modules/dashboard.js:1448
 #: www/js/modules/dashboard.js:229
+#: www/js/modules/programs.js:3947
 msgid "Scheduled"
 msgstr ""
 
-#: www/js/modules/programs.js:3604
-#: www/js/modules/programs.js:563
+#: www/js/modules/programs.js:3644
+#: www/js/modules/programs.js:571
 msgid "Scheduling Option"
 msgstr ""
 
 #: www/js/modules/options.js:1857
-#: www/js/modules/ui-dom.js:1576
+#: www/js/modules/ui-dom.js:1577
 msgid "Seconds"
 msgstr ""
 
@@ -2860,7 +2875,7 @@ msgstr ""
 msgid "Select Import Method"
 msgstr ""
 
-#: www/js/modules/network.js:579
+#: www/js/modules/network.js:584
 msgid "Select Merge Method"
 msgstr ""
 
@@ -2868,7 +2883,7 @@ msgstr ""
 msgid "Select Notification Events"
 msgstr ""
 
-#: www/js/modules/programs.js:2489
+#: www/js/modules/programs.js:2517
 msgid "Select Sensor"
 msgstr ""
 
@@ -2944,9 +2959,9 @@ msgstr ""
 msgid "Sensor Logs"
 msgstr ""
 
-#: www/js/modules/programs.js:2502
-#: www/js/modules/programs.js:2831
-#: www/js/modules/programs.js:2870
+#: www/js/modules/programs.js:2530
+#: www/js/modules/programs.js:2859
+#: www/js/modules/programs.js:2898
 #: www/js/modules/sensors.js:1325
 msgid "Sensor Value"
 msgstr ""
@@ -2955,8 +2970,8 @@ msgstr ""
 msgid "Sensor added successfully"
 msgstr ""
 
-#: www/js/modules/programs.js:1801
-#: www/js/modules/programs.js:3680
+#: www/js/modules/programs.js:1809
+#: www/js/modules/programs.js:3721
 msgid "Sensor adjustment is unavailable; using 100%."
 msgstr ""
 
@@ -3091,7 +3106,7 @@ msgstr ""
 msgid "Show on Mainpage"
 msgstr ""
 
-#: www/js/modules/programs.js:2536
+#: www/js/modules/programs.js:2564
 msgid "Single Run"
 msgstr ""
 
@@ -3134,7 +3149,7 @@ msgstr ""
 msgid "Soil moisture"
 msgstr ""
 
-#: www/js/modules/programs.js:1364
+#: www/js/modules/programs.js:1372
 msgid "Some program starts exceed the queue capacity and are not shown."
 msgstr ""
 
@@ -3155,7 +3170,7 @@ msgstr ""
 msgid "Sprinkler Logs"
 msgstr ""
 
-#: www/js/modules/programs.js:376
+#: www/js/modules/programs.js:384
 msgid "Sprinkler Stations"
 msgstr ""
 
@@ -3163,16 +3178,16 @@ msgstr ""
 msgid "Standard"
 msgstr ""
 
-#: www/js/modules/programs.js:2566
+#: www/js/modules/programs.js:2594
 msgid "Start Date (mm/dd/yyyy)"
 msgstr ""
 
 #: www/js/modules/logs.js:347
-#: www/js/modules/programs.js:1834
-#: www/js/modules/programs.js:2294
-#: www/js/modules/programs.js:2469
-#: www/js/modules/programs.js:2642
-#: www/js/modules/programs.js:2946
+#: www/js/modules/programs.js:1842
+#: www/js/modules/programs.js:2310
+#: www/js/modules/programs.js:2497
+#: www/js/modules/programs.js:2670
+#: www/js/modules/programs.js:2974
 msgid "Start Time"
 msgstr ""
 
@@ -3184,8 +3199,8 @@ msgstr ""
 msgid "Start:"
 msgstr ""
 
-#: www/js/modules/programs.js:2273
-#: www/js/modules/programs.js:2559
+#: www/js/modules/programs.js:2289
+#: www/js/modules/programs.js:2587
 msgid "Starting In"
 msgstr ""
 
@@ -3198,7 +3213,7 @@ msgstr ""
 msgid "Station Delay"
 msgstr ""
 
-#: www/js/modules/programs.js:2303
+#: www/js/modules/programs.js:2319
 msgid "Station Duration"
 msgstr ""
 
@@ -3222,7 +3237,7 @@ msgstr ""
 msgid "Station Start"
 msgstr ""
 
-#: www/js/modules/programs.js:268
+#: www/js/modules/programs.js:276
 msgid "Station Timer"
 msgstr ""
 
@@ -3230,21 +3245,21 @@ msgstr ""
 msgid "Station Type"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1631
+#: www/js/modules/dashboard.js:1632
 msgid "Station has been queued"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1660
+#: www/js/modules/dashboard.js:1661
 msgid "Station has been stopped"
 msgstr ""
 
-#: www/js/modules/programs.js:265
+#: www/js/modules/programs.js:273
 msgid ""
 "Station timer prevents a station from running indefinitely and will "
 "automatically turn it off after the set duration (or when toggled off)"
 msgstr ""
 
-#: www/js/modules/programs.js:2588
+#: www/js/modules/programs.js:2616
 msgid "Stations"
 msgstr ""
 
@@ -3257,7 +3272,7 @@ msgstr ""
 msgid "Stations have been updated"
 msgstr ""
 
-#: www/js/modules/programs.js:2278
+#: www/js/modules/programs.js:2294
 msgid "Stations:"
 msgstr ""
 
@@ -3284,9 +3299,9 @@ msgstr ""
 #: www/js/modules/analog.js:228
 #: www/js/modules/analog.js:404
 #: www/js/modules/dashboard.js:827
-#: www/js/modules/network.js:375
-#: www/js/modules/network.js:686
-#: www/js/modules/network.js:747
+#: www/js/modules/network.js:380
+#: www/js/modules/network.js:691
+#: www/js/modules/network.js:752
 #: www/js/modules/options.js:1302
 #: www/js/modules/options.js:1496
 #: www/js/modules/options.js:1936
@@ -3296,9 +3311,9 @@ msgstr ""
 #: www/js/modules/options.js:2505
 #: www/js/modules/options.js:2592
 #: www/js/modules/options.js:683
-#: www/js/modules/programs.js:3238
-#: www/js/modules/programs.js:580
-#: www/js/modules/programs.js:768
+#: www/js/modules/programs.js:3278
+#: www/js/modules/programs.js:588
+#: www/js/modules/programs.js:776
 #: www/js/modules/sensors.js:1607
 #: www/js/modules/sensors.js:2385
 #: www/js/modules/sites.js:196
@@ -3306,8 +3321,8 @@ msgstr ""
 #: www/js/modules/sites.js:776
 #: www/js/modules/ui-dom.js:1174
 #: www/js/modules/ui-dom.js:1489
-#: www/js/modules/ui-dom.js:1623
-#: www/js/modules/ui-dom.js:1877
+#: www/js/modules/ui-dom.js:1625
+#: www/js/modules/ui-dom.js:1939
 #: www/js/modules/weather.js:156
 #: www/js/modules/weather.js:258
 #: www/js/modules/weather.js:401
@@ -3330,30 +3345,30 @@ msgid "Sun"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Sunday"
 msgstr ""
 
-#: www/js/modules/programs.js:2119
+#: www/js/modules/programs.js:2127
 #: www/js/modules/weather.js:854
 #: www/js/modules/weather.js:872
 msgid "Sunrise"
 msgstr ""
 
 #: www/js/modules/dates.js:251
-#: www/js/modules/ui-dom.js:1611
+#: www/js/modules/ui-dom.js:1613
 msgid "Sunrise to Sunset"
 msgstr ""
 
-#: www/js/modules/programs.js:2122
+#: www/js/modules/programs.js:2130
 #: www/js/modules/weather.js:855
 #: www/js/modules/weather.js:873
 msgid "Sunset"
 msgstr ""
 
 #: www/js/modules/dates.js:249
-#: www/js/modules/ui-dom.js:1614
+#: www/js/modules/ui-dom.js:1616
 msgid "Sunset to Sunrise"
 msgstr ""
 
@@ -3361,7 +3376,7 @@ msgstr ""
 msgid "Swedish"
 msgstr ""
 
-#: www/js/modules/network.js:340
+#: www/js/modules/network.js:345
 msgid "Synced with OpenSprinkler.com"
 msgstr ""
 
@@ -3420,7 +3435,7 @@ msgstr ""
 msgid "Temperature Restriction"
 msgstr ""
 
-#: www/js/modules/programs.js:493
+#: www/js/modules/programs.js:501
 msgid "Test All Stations"
 msgstr ""
 
@@ -3468,6 +3483,12 @@ msgid ""
 "instructions, visit our support site"
 msgstr ""
 
+#: www/js/modules/programs.js:3956
+msgid ""
+"The controller did not confirm the program start. Check the queue before "
+"running it again."
+msgstr ""
+
 #: www/js/modules/import-export.js:911
 msgid ""
 "The controller is at its sensor limit. Restoring this backup will delete "
@@ -3480,7 +3501,7 @@ msgid ""
 "(e.g. 0.25A×30Ω=7.5V). Set to 0 to use system default."
 msgstr ""
 
-#: www/js/modules/network.js:784
+#: www/js/modules/network.js:789
 msgid "The passwords don't match. Please try again."
 msgstr ""
 
@@ -3512,7 +3533,7 @@ msgid ""
 "the controller. Changes are saved automatically."
 msgstr ""
 
-#: www/js/modules/firmware.js:621
+#: www/js/modules/firmware.js:637
 msgid "This Controller"
 msgstr ""
 
@@ -3600,7 +3621,7 @@ msgstr ""
 msgid "This port is configured as Analog and cannot provide a digital reading."
 msgstr ""
 
-#: www/js/modules/network.js:553
+#: www/js/modules/network.js:558
 msgid ""
 "This site is not found in the currently synced site list but may be added "
 "now."
@@ -3635,8 +3656,8 @@ msgid "Thu"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Thursday"
 msgstr ""
 
@@ -3652,7 +3673,7 @@ msgstr ""
 msgid "Timezone"
 msgstr ""
 
-#: www/js/modules/programs.js:2459
+#: www/js/modules/programs.js:2487
 msgid "To (mm/dd)"
 msgstr ""
 
@@ -3702,8 +3723,8 @@ msgid "Tue"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Tuesday"
 msgstr ""
 
@@ -3717,7 +3738,7 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: www/js/modules/network.js:813
+#: www/js/modules/network.js:818
 msgid "Unable to change password. Please try again."
 msgstr ""
 
@@ -3744,7 +3765,7 @@ msgid "Unable to load Bundle Station configuration."
 msgstr ""
 
 #: www/js/modules/programs.js:133
-#: www/js/modules/programs.js:912
+#: www/js/modules/programs.js:920
 msgid "Unable to load program adjustments. Try again."
 msgstr ""
 
@@ -3765,7 +3786,7 @@ msgstr ""
 msgid "Unable to reach the remote station."
 msgstr ""
 
-#: www/js/modules/network.js:675
+#: www/js/modules/network.js:680
 msgid "Unable to read cloud data"
 msgstr ""
 
@@ -3810,7 +3831,7 @@ msgstr ""
 msgid "Unable to verify sensor port ownership. No settings were changed."
 msgstr ""
 
-#: www/js/modules/programs.js:2290
+#: www/js/modules/programs.js:2306
 msgid "Uncheck All"
 msgstr ""
 
@@ -3822,7 +3843,7 @@ msgstr ""
 msgid "Undercurrent Threshold"
 msgstr ""
 
-#: www/js/modules/firmware.js:742
+#: www/js/modules/firmware.js:756
 msgid "Unified firmware is now available"
 msgstr ""
 
@@ -3841,8 +3862,8 @@ msgstr ""
 msgid "Unknown"
 msgstr ""
 
-#: www/js/modules/firmware.js:762
-#: www/js/modules/weather.js:1049
+#: www/js/modules/firmware.js:776
+#: www/js/modules/weather.js:1050
 msgid "Unrecognised"
 msgstr ""
 
@@ -3856,11 +3877,11 @@ msgid ""
 "port modes will be set to None."
 msgstr ""
 
-#: www/js/modules/network.js:906
+#: www/js/modules/network.js:911
 msgid "Unusable"
 msgstr ""
 
-#: www/js/modules/firmware.js:719
+#: www/js/modules/firmware.js:733
 msgid "Unused Expanders Detected"
 msgstr ""
 
@@ -3868,14 +3889,14 @@ msgstr ""
 msgid "Update Firmware"
 msgstr ""
 
-#: www/js/modules/firmware.js:603
-#: www/js/modules/firmware.js:626
-#: www/js/modules/firmware.js:667
+#: www/js/modules/firmware.js:619
+#: www/js/modules/firmware.js:642
+#: www/js/modules/firmware.js:683
 msgid "Update Guide"
 msgstr ""
 
-#: www/js/modules/firmware.js:603
-#: www/js/modules/firmware.js:630
+#: www/js/modules/firmware.js:619
+#: www/js/modules/firmware.js:646
 msgid "Update Now"
 msgstr ""
 
@@ -3883,11 +3904,11 @@ msgstr ""
 msgid "Update Sensor"
 msgstr ""
 
-#: www/js/modules/firmware.js:666
+#: www/js/modules/firmware.js:682
 msgid "Update did not complete."
 msgstr ""
 
-#: www/js/modules/firmware.js:661
+#: www/js/modules/firmware.js:677
 msgid "Update successful"
 msgstr ""
 
@@ -3924,7 +3945,7 @@ msgstr ""
 msgid "Use SSL"
 msgstr ""
 
-#: www/js/modules/programs.js:2484
+#: www/js/modules/programs.js:2512
 msgid "Use Sensor Adjustment"
 msgstr ""
 
@@ -3936,7 +3957,7 @@ msgstr ""
 msgid "Use Sunset"
 msgstr ""
 
-#: www/js/modules/programs.js:2476
+#: www/js/modules/programs.js:2504
 msgid "Use Weather Adjustment"
 msgstr ""
 
@@ -3947,7 +3968,7 @@ msgid ""
 "device default."
 msgstr ""
 
-#: www/js/modules/network.js:363
+#: www/js/modules/network.js:368
 msgid ""
 "Use your OpenSprinkler.com login and password to securely sync sites "
 "between all your devices."
@@ -3961,7 +3982,7 @@ msgstr ""
 msgid "Username"
 msgstr ""
 
-#: www/js/modules/network.js:370
+#: www/js/modules/network.js:375
 #: www/js/modules/sites.js:191
 #: www/js/modules/sites.js:770
 msgid "Username:"
@@ -3986,7 +4007,7 @@ msgstr ""
 msgid "Verify"
 msgstr ""
 
-#: www/js/modules/firmware.js:623
+#: www/js/modules/firmware.js:639
 msgid "View Changelog"
 msgstr ""
 
@@ -4009,26 +4030,26 @@ msgid ""
 "accessible from this address."
 msgstr ""
 
-#: www/js/modules/programs.js:3529
+#: www/js/modules/programs.js:3569
 msgid "Warning: The repeat interval"
 msgstr ""
 
-#: www/js/modules/programs.js:3538
+#: www/js/modules/programs.js:3578
 msgid ""
 "Warning: The use of odd/even restrictions with the selected interval day "
 "may result in the program not running at all."
 msgstr ""
 
-#: www/js/modules/dashboard.js:1732
+#: www/js/modules/dashboard.js:1733
 #: www/js/modules/dashboard.js:37
 #: www/js/modules/logs.js:401
 #: www/js/modules/logs.js:481
 msgid "Water Level"
 msgstr ""
 
-#: www/js/modules/programs.js:2503
-#: www/js/modules/programs.js:2836
-#: www/js/modules/programs.js:2861
+#: www/js/modules/programs.js:2531
+#: www/js/modules/programs.js:2864
+#: www/js/modules/programs.js:2889
 msgid "Watering %"
 msgstr ""
 
@@ -4109,13 +4130,13 @@ msgid "Wed"
 msgstr ""
 
 #: www/js/modules/dates.js:237
-#: www/js/modules/programs.js:2218
-#: www/js/modules/programs.js:2388
+#: www/js/modules/programs.js:2234
+#: www/js/modules/programs.js:2411
 msgid "Wednesday"
 msgstr ""
 
-#: www/js/modules/programs.js:2247
-#: www/js/modules/programs.js:2529
+#: www/js/modules/programs.js:2263
+#: www/js/modules/programs.js:2557
 msgid "Weekly"
 msgstr ""
 
@@ -4175,15 +4196,15 @@ msgid ""
 "manual on restoring connectivity."
 msgstr ""
 
-#: www/js/modules/programs.js:257
+#: www/js/modules/programs.js:265
 msgid "With manual mode turned on, tap a station to toggle it."
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1819
+#: www/js/modules/ui-dom.js:1881
 msgid "Yes"
 msgstr ""
 
-#: www/js/modules/programs.js:2169
+#: www/js/modules/programs.js:2177
 msgid ""
 "You have no programs currently added. Tap the Add button on the top right "
 "corner to get started."
@@ -4202,7 +4223,7 @@ msgid ""
 "support."
 msgstr ""
 
-#: www/js/modules/programs.js:462
+#: www/js/modules/programs.js:470
 msgid "Zero value excludes the station from the run-once program."
 msgstr ""
 
@@ -4214,11 +4235,11 @@ msgstr ""
 msgid "Zone"
 msgstr ""
 
-#: www/js/modules/programs.js:794
+#: www/js/modules/programs.js:802
 msgid "Zoom in"
 msgstr ""
 
-#: www/js/modules/programs.js:795
+#: www/js/modules/programs.js:803
 msgid "Zoom out"
 msgstr ""
 
@@ -4231,7 +4252,7 @@ msgstr ""
 msgid "also active via Bundle Station"
 msgstr ""
 
-#: www/js/modules/programs.js:3403
+#: www/js/modules/programs.js:3443
 msgid "and 128."
 msgstr ""
 
@@ -4251,7 +4272,7 @@ msgstr ""
 msgid "connect"
 msgstr ""
 
-#: www/js/modules/programs.js:2191
+#: www/js/modules/programs.js:2194
 msgid "copy"
 msgstr ""
 
@@ -4284,7 +4305,7 @@ msgid "delete"
 msgstr ""
 
 #: www/js/modules/logs.js:461
-#: www/js/modules/programs.js:3273
+#: www/js/modules/programs.js:3313
 msgid "deleted"
 msgstr ""
 
@@ -4292,11 +4313,11 @@ msgstr ""
 msgid "disabled"
 msgstr ""
 
-#: www/js/modules/programs.js:2200
+#: www/js/modules/programs.js:2216
 msgid "disabled program hidden. Tap 'Show Disabled' in the footer menu to view"
 msgstr ""
 
-#: www/js/modules/programs.js:2199
+#: www/js/modules/programs.js:2215
 msgid "disabled programs hidden. Tap 'Show Disabled' in the footer menu to view"
 msgstr ""
 
@@ -4307,6 +4328,7 @@ msgid "for"
 msgstr ""
 
 #: www/js/modules/dates.js:287
+#: www/js/modules/ui-dom.js:1774
 msgid "h"
 msgstr ""
 
@@ -4318,7 +4340,7 @@ msgstr ""
 msgid "hours"
 msgstr ""
 
-#: www/js/modules/programs.js:3529
+#: www/js/modules/programs.js:3569
 msgid "is less than the program run time"
 msgstr ""
 
@@ -4419,7 +4441,7 @@ msgstr ""
 msgid "s"
 msgstr ""
 
-#: www/js/modules/programs.js:3529
+#: www/js/modules/programs.js:3569
 msgid "sec"
 msgstr ""
 
