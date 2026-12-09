@@ -784,6 +784,10 @@ input[type=number] {
     white-space:normal
 }
 
+#about p a {
+    overflow-wrap:anywhere
+}
+
 .asb-compatibility-warning {
     color: #8b1e2d;
     font-style: italic;

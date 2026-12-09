@@ -179,4 +179,18 @@ describe("Firmware Update Checks", function () {
 		assert.isTrue(notification.off());
 		assert.isTrue(storageSet.calledWith({ updateDismiss: release.tag_name }));
 	});
+
+	it("routes the update guide by hardware version", function () {
+		var docs = "https://opensprinkler.github.io/OpenSprinkler-Firmware/";
+
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl(23), docs + "firmware-update/");
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl(30), docs + "firmware-update/#opensprinkler-v3-and-v4");
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl(42), docs + "firmware-update/#opensprinkler-v3-and-v4");
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl(64), docs + "ospi/firmware-installation/#update-a-previously-installed-unified-firmware");
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl(128), docs + "ospi/firmware-installation/#update-a-previously-installed-unified-firmware");
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl("OSPi"), docs + "firmware-update/");
+
+		// Defaults to the connected controller (hwv 30 in this suite)
+		assert.equal(OSApp.Firmware.getUpdateGuideUrl(), docs + "firmware-update/#opensprinkler-v3-and-v4");
+	});
 });
