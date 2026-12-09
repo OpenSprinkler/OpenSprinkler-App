@@ -671,7 +671,17 @@ input[type=number] {
 	display: none;
 }
 .duration-presets {
+    display: flex;
+    align-items: center;
     margin: 4px 0;
+}
+.duration-presets-label, .duration-presets-spacer {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+.duration-presets-buttons {
+    flex: none;
+    white-space: nowrap;
 }
 .duration-presets .ui-btn {
     margin: 2px;
@@ -698,6 +708,17 @@ input[type=number] {
 }
 .program-icon.program-run {
     margin-right: -9px !important;
+}
+.duration-presets-label {
+    text-align: right;
+    margin-right: 4px;
+}
+.duration-presets-spacer {
+    margin-left: 2px;
+    visibility: hidden;
+}
+.duration-presets-spacer > span {
+    font-size: 50%;
 }
 .delete-day, .connectnow, .collapsible-button-right {
     font-size: 11px;

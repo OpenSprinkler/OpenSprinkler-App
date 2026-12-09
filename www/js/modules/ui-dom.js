@@ -1751,9 +1751,25 @@ OSApp.UIDom.showDurationBox = function( opt ) {
 	popup.find( "span" ).prepend( incrbts + inputs + decrbts );
 
 	// Preset buttons only fill the fields; the user still submits
-	opt.presets.filter( function( seconds ) {
+	var presets = opt.presets.filter( function( seconds ) {
 		return seconds > 0 && ( !opt.maximum || seconds <= opt.maximum );
-	} ).forEach( function( seconds ) {
+	} );
+
+	// Label, buttons, then a hidden half-size copy of the label: the buttons sit a quarter of
+	// the label's width right of centre, between centring the buttons and centring the whole row
+	var presetButtons = $( "<span class='duration-presets-buttons'></span>" ),
+		presetLabel = OSApp.Language._( "Presets" ) + ":";
+
+	if ( presets.length ) {
+		popup.find( ".duration-presets" ).append(
+			$( "<span class='duration-presets-label smaller'></span>" ).text( presetLabel ),
+			presetButtons,
+			$( "<span class='duration-presets-spacer smaller' aria-hidden='true'><span></span></span>" )
+				.children().text( presetLabel ).end()
+		);
+	}
+
+	presets.forEach( function( seconds ) {
 		var label = seconds >= 3600 && seconds % 3600 === 0 ?
 			( seconds / 3600 ) + OSApp.Language._( "h" ) : OSApp.Dates.getDurationText( seconds );
 
@@ -1763,7 +1779,7 @@ OSApp.UIDom.showDurationBox = function( opt ) {
 				setValue( seconds );
 				return false;
 			} )
-			.appendTo( popup.find( ".duration-presets" ) );
+			.appendTo( presetButtons );
 	} );
 
 	popup.find( "button.submit" ).on( "click", function() {

@@ -200,6 +200,7 @@ describe("UI DOM Checks", function () {
 			var presets = $( "#durationBox .duration-preset" );
 			assert.deepEqual( presets.map( function() { return $( this ).text(); } ).get(), [ "1m", "1h" ],
 				"presets above the maximum are left out" );
+			assert.equal( $( "#durationBox .duration-presets-label" ).text(), "Presets:" );
 
 			presets.eq( 1 ).trigger( "click" );
 			assert.equal( $( "#durationBox .hours" ).val(), "1" );

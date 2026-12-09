@@ -282,7 +282,7 @@ msgstr ""
 msgid "Are you sure you want to delete "
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2139
+#: www/js/modules/ui-dom.js:2155
 msgid "Are you sure you want to delete ALL programs?"
 msgstr ""
 
@@ -290,7 +290,7 @@ msgstr ""
 msgid "Are you sure you want to delete all sensor logs?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2153
+#: www/js/modules/ui-dom.js:2169
 msgid ""
 "Are you sure you want to delete all settings and return to the default "
 "settings?"
@@ -512,7 +512,7 @@ msgstr ""
 msgid "Change Password"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1988
+#: www/js/modules/ui-dom.js:2004
 #: www/js/modules/ui-dom.js:323
 msgid "Change Pause"
 msgstr ""
@@ -923,8 +923,8 @@ msgstr ""
 msgid "Do you want to re-enable system operation?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1978
-#: www/js/modules/ui-dom.js:2029
+#: www/js/modules/ui-dom.js:1994
+#: www/js/modules/ui-dom.js:2045
 msgid "Do you want to resume program operation?"
 msgstr ""
 
@@ -1115,7 +1115,7 @@ msgstr ""
 msgid "Enter GPS Coordinates"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1888
+#: www/js/modules/ui-dom.js:1904
 msgid "Enter IP Address"
 msgstr ""
 
@@ -1705,8 +1705,8 @@ msgid "Log cleared:"
 msgstr ""
 
 #: www/index.html:102
-#: www/js/modules/ui-dom.js:2195
-#: www/js/modules/ui-dom.js:2201
+#: www/js/modules/ui-dom.js:2211
+#: www/js/modules/ui-dom.js:2217
 msgid "Logout"
 msgstr ""
 
@@ -1977,7 +1977,7 @@ msgstr ""
 msgid "New Sensor"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1866
+#: www/js/modules/ui-dom.js:1882
 msgid "No"
 msgstr ""
 
@@ -2379,6 +2379,10 @@ msgstr ""
 msgid "Powered by your Local PWS"
 msgstr ""
 
+#: www/js/modules/ui-dom.js:1761
+msgid "Presets"
+msgstr ""
+
 #: www/js/modules/options.js:888
 msgid "Prevents watering when the selected restriction is met."
 msgstr ""
@@ -2465,7 +2469,7 @@ msgstr ""
 msgid "Programs"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2146
+#: www/js/modules/ui-dom.js:2162
 msgid "Programs have been deleted"
 msgstr ""
 
@@ -3318,7 +3322,7 @@ msgstr ""
 #: www/js/modules/ui-dom.js:1174
 #: www/js/modules/ui-dom.js:1489
 #: www/js/modules/ui-dom.js:1625
-#: www/js/modules/ui-dom.js:1923
+#: www/js/modules/ui-dom.js:1939
 #: www/js/modules/weather.js:156
 #: www/js/modules/weather.js:258
 #: www/js/modules/weather.js:401
@@ -4196,7 +4200,7 @@ msgstr ""
 msgid "With manual mode turned on, tap a station to toggle it."
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1865
+#: www/js/modules/ui-dom.js:1881
 msgid "Yes"
 msgstr ""
 
@@ -4324,7 +4328,7 @@ msgid "for"
 msgstr ""
 
 #: www/js/modules/dates.js:287
-#: www/js/modules/ui-dom.js:1758
+#: www/js/modules/ui-dom.js:1774
 msgid "h"
 msgstr ""
 

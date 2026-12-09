@@ -404,7 +404,7 @@
 		},
 		"Are you sure you want to delete ALL programs?": {
 			"references": [
-				"www/js/modules/ui-dom.js:2139"
+				"www/js/modules/ui-dom.js:2155"
 			],
 			"notes": []
 		},
@@ -416,7 +416,7 @@
 		},
 		"Are you sure you want to delete all settings and return to the default settings?": {
 			"references": [
-				"www/js/modules/ui-dom.js:2153"
+				"www/js/modules/ui-dom.js:2169"
 			],
 			"notes": []
 		},
@@ -716,7 +716,7 @@
 		},
 		"Change Pause": {
 			"references": [
-				"www/js/modules/ui-dom.js:1988",
+				"www/js/modules/ui-dom.js:2004",
 				"www/js/modules/ui-dom.js:323"
 			],
 			"notes": []
@@ -1310,8 +1310,8 @@
 		},
 		"Do you want to resume program operation?": {
 			"references": [
-				"www/js/modules/ui-dom.js:1978",
-				"www/js/modules/ui-dom.js:2029"
+				"www/js/modules/ui-dom.js:1994",
+				"www/js/modules/ui-dom.js:2045"
 			],
 			"notes": []
 		},
@@ -1586,7 +1586,7 @@
 		},
 		"Enter IP Address": {
 			"references": [
-				"www/js/modules/ui-dom.js:1888"
+				"www/js/modules/ui-dom.js:1904"
 			],
 			"notes": []
 		},
@@ -2436,8 +2436,8 @@
 		"Logout": {
 			"references": [
 				"www/index.html:102",
-				"www/js/modules/ui-dom.js:2195",
-				"www/js/modules/ui-dom.js:2201"
+				"www/js/modules/ui-dom.js:2211",
+				"www/js/modules/ui-dom.js:2217"
 			],
 			"notes": []
 		},
@@ -2823,7 +2823,7 @@
 		},
 		"No": {
 			"references": [
-				"www/js/modules/ui-dom.js:1866"
+				"www/js/modules/ui-dom.js:1882"
 			],
 			"notes": []
 		},
@@ -3384,6 +3384,12 @@
 			],
 			"notes": []
 		},
+		"Presets": {
+			"references": [
+				"www/js/modules/ui-dom.js:1761"
+			],
+			"notes": []
+		},
 		"Prevents watering when the selected restriction is met.": {
 			"references": [
 				"www/js/modules/options.js:888"
@@ -3504,7 +3510,7 @@
 		},
 		"Programs have been deleted": {
 			"references": [
-				"www/js/modules/ui-dom.js:2146"
+				"www/js/modules/ui-dom.js:2162"
 			],
 			"notes": []
 		},
@@ -4705,7 +4711,7 @@
 				"www/js/modules/ui-dom.js:1174",
 				"www/js/modules/ui-dom.js:1489",
 				"www/js/modules/ui-dom.js:1625",
-				"www/js/modules/ui-dom.js:1923",
+				"www/js/modules/ui-dom.js:1939",
 				"www/js/modules/weather.js:156",
 				"www/js/modules/weather.js:258",
 				"www/js/modules/weather.js:401",
@@ -5846,7 +5852,7 @@
 		},
 		"Yes": {
 			"references": [
-				"www/js/modules/ui-dom.js:1865"
+				"www/js/modules/ui-dom.js:1881"
 			],
 			"notes": []
 		},
@@ -6023,7 +6029,7 @@
 		"h": {
 			"references": [
 				"www/js/modules/dates.js:287",
-				"www/js/modules/ui-dom.js:1758"
+				"www/js/modules/ui-dom.js:1774"
 			],
 			"notes": []
 		},
@@ -7329,13 +7335,13 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 1758,
+			"line": 1774,
 			"key": "h"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 2201,
+			"line": 2217,
 			"key": "Logout"
 		},
 		{
