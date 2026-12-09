@@ -120,6 +120,15 @@ describe("Program Sensor Adjustment Checks", function () {
 		assert.equal(OSApp.Programs.getSenAdjURL("new"), "&snadj=5,42,0,1,10,0.5");
 	});
 
+	it("names the new-program form 'Copy of' the source program", function () {
+		var source = OSApp.currentSession.controller.programs.pd[0][5] || "Program 1";
+		var page = OSApp.Programs.makeProgram21(0, true);
+		fixture.append(page);
+
+		assert.equal(fixture.find("#name-new").val(), OSApp.Programs.copyProgramName(source));
+		assert.match(fixture.find("#name-new").val(), /^Copy of /);
+	});
+
 	it("offers a Weather Sensor for Program Sensor Adjustment", function () {
 		var page = OSApp.Programs.makeProgram21(0, true);
 		fixture.append(page);

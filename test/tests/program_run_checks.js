@@ -191,6 +191,13 @@ describe("Program Run Checks", function () {
 		button.remove();
 	});
 
+	it("names a copied program 'Copy of' its source, within the firmware name size", function () {
+		assert.equal(OSApp.Programs.copyProgramName("Front Lawn"), "Copy of Front Lawn");
+
+		OSApp.currentSession.controller.programs.pnsize = 12;
+		assert.equal(OSApp.Programs.copyProgramName("Front Lawn"), "Copy of Fron");
+	});
+
 	it("keeps a run-once copy on firmware without /mp queue options", function () {
 		firmware = 2213;
 		run();

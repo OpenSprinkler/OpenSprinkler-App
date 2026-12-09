@@ -2398,6 +2398,13 @@ OSApp.Programs.makeProgram183 = function( n, isCopy ) {
 	return page;
 };
 
+OSApp.Programs.copyProgramName = function( name ) {
+	var copyName = OSApp.Language._( "Copy of %s" ).replace( "%s", name ),
+		size = parseInt( OSApp.currentSession.controller.programs.pnsize, 10 );
+
+	return size > 0 ? copyName.slice( 0, size ) : copyName;
+};
+
 OSApp.Programs.makeProgram21 = function( n, isCopy ) {
 
 	// FIXME: see if we can refactor week array out to Constants
@@ -2410,6 +2417,11 @@ OSApp.Programs.makeProgram21 = function( n, isCopy ) {
 		program = { "name":"", "en":0, "weather":0, "type":0, "is_even":0, "is_odd":0, "interval":0, "start":0, "days":[ 1, 0 ], "repeat":0, "stations":[] };
 	} else {
 		program = OSApp.Programs.readProgram( OSApp.currentSession.controller.programs.pd[ n ] );
+	}
+	if ( isCopy === true && n !== "new" ) {
+
+		// A copy keeps the settings but gets its own name, so it isn't mistaken for the original
+		program.name = OSApp.Programs.copyProgramName( program.name || OSApp.Language._( "Program" ) + " " + ( n + 1 ) );
 	}
 	escapedProgramName = OSApp.Utils.htmlEscape( program.name || "" );
 

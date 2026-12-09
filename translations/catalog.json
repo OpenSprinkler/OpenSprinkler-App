@@ -159,7 +159,7 @@
 		},
 		"Add Program": {
 			"references": [
-				"www/js/modules/programs.js:3257",
+				"www/js/modules/programs.js:3269",
 				"www/js/modules/ui-dom.js:99"
 			],
 			"notes": []
@@ -172,7 +172,7 @@
 		},
 		"Add a Point": {
 			"references": [
-				"www/js/modules/programs.js:2524",
+				"www/js/modules/programs.js:2536",
 				"www/js/modules/sensors.js:1334"
 			],
 			"notes": []
@@ -191,7 +191,7 @@
 		},
 		"Additional Start Times": {
 			"references": [
-				"www/js/modules/programs.js:2633"
+				"www/js/modules/programs.js:2645"
 			],
 			"notes": []
 		},
@@ -348,13 +348,13 @@
 		},
 		"Apply Sensor Adjustment": {
 			"references": [
-				"www/js/modules/programs.js:3618"
+				"www/js/modules/programs.js:3630"
 			],
 			"notes": []
 		},
 		"Apply Weather Adjustment": {
 			"references": [
-				"www/js/modules/programs.js:3611"
+				"www/js/modules/programs.js:3623"
 			],
 			"notes": []
 		},
@@ -422,7 +422,7 @@
 		},
 		"Are you sure you want to delete program": {
 			"references": [
-				"www/js/modules/programs.js:3296"
+				"www/js/modules/programs.js:3308"
 			],
 			"notes": []
 		},
@@ -549,7 +549,7 @@
 				"www/js/modules/options.js:677",
 				"www/js/modules/programs.js:1963",
 				"www/js/modules/programs.js:236",
-				"www/js/modules/programs.js:3260",
+				"www/js/modules/programs.js:3272",
 				"www/js/modules/programs.js:407",
 				"www/js/modules/programs.js:770",
 				"www/js/modules/sensors.js:2276",
@@ -590,7 +590,7 @@
 				"www/js/modules/dashboard.js:1415",
 				"www/js/modules/dashboard.js:1416",
 				"www/js/modules/dashboard.js:179",
-				"www/js/modules/programs.js:2443"
+				"www/js/modules/programs.js:2455"
 			],
 			"notes": []
 		},
@@ -682,7 +682,7 @@
 			"references": [
 				"www/js/modules/dashboard.js:570",
 				"www/js/modules/network.js:171",
-				"www/js/modules/programs.js:3640"
+				"www/js/modules/programs.js:3652"
 			],
 			"notes": []
 		},
@@ -775,7 +775,7 @@
 		"Choose day(s)": {
 			"references": [
 				"www/js/modules/programs.js:2278",
-				"www/js/modules/programs.js:2564"
+				"www/js/modules/programs.js:2576"
 			],
 			"notes": []
 		},
@@ -964,6 +964,12 @@
 			],
 			"notes": []
 		},
+		"Copy of %s": {
+			"references": [
+				"www/js/modules/programs.js:2402"
+			],
+			"notes": []
+		},
 		"Corrupted Response": {
 			"references": [
 				"www/js/modules/errors.js:49"
@@ -972,7 +978,7 @@
 		},
 		"Create a single-run program for repeats": {
 			"references": [
-				"www/js/modules/programs.js:3626"
+				"www/js/modules/programs.js:3638"
 			],
 			"notes": []
 		},
@@ -990,7 +996,7 @@
 		},
 		"Current Sensor Value": {
 			"references": [
-				"www/js/modules/programs.js:2509"
+				"www/js/modules/programs.js:2521"
 			],
 			"notes": []
 		},
@@ -1068,7 +1074,7 @@
 		},
 		"Day of the Month (Use 0 for the last day)": {
 			"references": [
-				"www/js/modules/programs.js:2588"
+				"www/js/modules/programs.js:2600"
 			],
 			"notes": []
 		},
@@ -1081,7 +1087,7 @@
 		"Days of the Week": {
 			"references": [
 				"www/js/modules/programs.js:2276",
-				"www/js/modules/programs.js:2561"
+				"www/js/modules/programs.js:2573"
 			],
 			"notes": []
 		},
@@ -1127,8 +1133,8 @@
 			"references": [
 				"www/js/modules/analog.js:720",
 				"www/js/modules/analog.js:770",
-				"www/js/modules/programs.js:2676",
-				"www/js/modules/programs.js:2888",
+				"www/js/modules/programs.js:2688",
+				"www/js/modules/programs.js:2900",
 				"www/js/modules/sensors.js:1347",
 				"www/js/modules/sensors.js:3039",
 				"www/js/modules/sites.js:159"
@@ -1285,8 +1291,8 @@
 		},
 		"Do you want to continue?": {
 			"references": [
-				"www/js/modules/programs.js:3557",
-				"www/js/modules/programs.js:3566"
+				"www/js/modules/programs.js:3569",
+				"www/js/modules/programs.js:3578"
 			],
 			"notes": []
 		},
@@ -1497,7 +1503,7 @@
 				"www/js/modules/options.js:2339",
 				"www/js/modules/options.js:2463",
 				"www/js/modules/options.js:2564",
-				"www/js/modules/programs.js:2658",
+				"www/js/modules/programs.js:2670",
 				"www/js/modules/ui-dom.js:616",
 				"www/js/modules/ui-dom.js:731"
 			],
@@ -1523,7 +1529,7 @@
 		},
 		"Enable Date Range": {
 			"references": [
-				"www/js/modules/programs.js:2463"
+				"www/js/modules/programs.js:2475"
 			],
 			"notes": []
 		},
@@ -1542,7 +1548,7 @@
 		"Enabled": {
 			"references": [
 				"www/js/modules/programs.js:2259",
-				"www/js/modules/programs.js:2453"
+				"www/js/modules/programs.js:2465"
 			],
 			"notes": []
 		},
@@ -1604,82 +1610,82 @@
 		},
 		"Error: Add at least one sensor adjustment point.": {
 			"references": [
-				"www/js/modules/programs.js:3230"
+				"www/js/modules/programs.js:3242"
 			],
 			"notes": []
 		},
 		"Error: Complete or remove every sensor adjustment point.": {
 			"references": [
-				"www/js/modules/programs.js:3212"
+				"www/js/modules/programs.js:3224"
 			],
 			"notes": []
 		},
 		"Error: Day of month is out of bounds.": {
 			"references": [
-				"www/js/modules/programs.js:3446"
+				"www/js/modules/programs.js:3458"
 			],
 			"notes": []
 		},
 		"Error: Interval days must be between": {
 			"references": [
-				"www/js/modules/programs.js:3431"
+				"www/js/modules/programs.js:3443"
 			],
 			"notes": []
 		},
 		"Error: Interval days must be between 2 and 128.": {
 			"references": [
-				"www/js/modules/programs.js:3343"
+				"www/js/modules/programs.js:3355"
 			],
 			"notes": []
 		},
 		"Error: Select a sensor before enabling sensor adjustment.": {
 			"references": [
-				"www/js/modules/programs.js:3199"
+				"www/js/modules/programs.js:3211"
 			],
 			"notes": []
 		},
 		"Error: Start date is input incorrectly.": {
 			"references": [
-				"www/js/modules/programs.js:3454"
+				"www/js/modules/programs.js:3466"
 			],
 			"notes": []
 		},
 		"Error: Start time must be prior to end time.": {
 			"references": [
-				"www/js/modules/programs.js:3354"
+				"www/js/modules/programs.js:3366"
 			],
 			"notes": []
 		},
 		"Error: Starting in days wrong.": {
 			"references": [
-				"www/js/modules/programs.js:3345",
-				"www/js/modules/programs.js:3438"
+				"www/js/modules/programs.js:3357",
+				"www/js/modules/programs.js:3450"
 			],
 			"notes": []
 		},
 		"Error: Watering percentages cannot be negative.": {
 			"references": [
-				"www/js/modules/programs.js:3218"
+				"www/js/modules/programs.js:3230"
 			],
 			"notes": []
 		},
 		"Error: You have not selected any days of the week.": {
 			"references": [
-				"www/js/modules/programs.js:3333",
-				"www/js/modules/programs.js:3470"
+				"www/js/modules/programs.js:3345",
+				"www/js/modules/programs.js:3482"
 			],
 			"notes": []
 		},
 		"Error: You have not selected any stations.": {
 			"references": [
-				"www/js/modules/programs.js:3375",
-				"www/js/modules/programs.js:3549"
+				"www/js/modules/programs.js:3387",
+				"www/js/modules/programs.js:3561"
 			],
 			"notes": []
 		},
 		"Error: date range is malformed": {
 			"references": [
-				"www/js/modules/programs.js:3526"
+				"www/js/modules/programs.js:3538"
 			],
 			"notes": []
 		},
@@ -1692,7 +1698,7 @@
 		"Even Days Only": {
 			"references": [
 				"www/js/modules/programs.js:2273",
-				"www/js/modules/programs.js:2596"
+				"www/js/modules/programs.js:2608"
 			],
 			"notes": []
 		},
@@ -1826,7 +1832,7 @@
 		},
 		"Fixed": {
 			"references": [
-				"www/js/modules/programs.js:2643"
+				"www/js/modules/programs.js:2655"
 			],
 			"notes": []
 		},
@@ -1904,13 +1910,13 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
 		"From (mm/dd)": {
 			"references": [
-				"www/js/modules/programs.js:2469"
+				"www/js/modules/programs.js:2481"
 			],
 			"notes": []
 		},
@@ -2201,14 +2207,14 @@
 		"Interval": {
 			"references": [
 				"www/js/modules/programs.js:2266",
-				"www/js/modules/programs.js:2548"
+				"www/js/modules/programs.js:2560"
 			],
 			"notes": []
 		},
 		"Interval (Days)": {
 			"references": [
 				"www/js/modules/programs.js:2286",
-				"www/js/modules/programs.js:2572"
+				"www/js/modules/programs.js:2584"
 			],
 			"notes": []
 		},
@@ -2536,7 +2542,7 @@
 				"www/js/modules/programs.js:1483",
 				"www/js/modules/programs.js:1485",
 				"www/js/modules/programs.js:1486",
-				"www/js/modules/programs.js:2618",
+				"www/js/modules/programs.js:2630",
 				"www/js/modules/programs.js:391",
 				"www/js/modules/programs.js:517"
 			],
@@ -2700,7 +2706,7 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
@@ -2712,7 +2718,7 @@
 		},
 		"Monthly": {
 			"references": [
-				"www/js/modules/programs.js:2555",
+				"www/js/modules/programs.js:2567",
 				"www/js/modules/weather.js:23"
 			],
 			"notes": []
@@ -2863,7 +2869,7 @@
 				"www/js/modules/options.js:1992",
 				"www/js/modules/options.js:2013",
 				"www/js/modules/programs.js:2271",
-				"www/js/modules/programs.js:2594",
+				"www/js/modules/programs.js:2606",
 				"www/js/modules/sensors.js:689",
 				"www/js/modules/weather.js:1084"
 			],
@@ -2980,7 +2986,7 @@
 		"Odd Days Only": {
 			"references": [
 				"www/js/modules/programs.js:2272",
-				"www/js/modules/programs.js:2595"
+				"www/js/modules/programs.js:2607"
 			],
 			"notes": []
 		},
@@ -3271,8 +3277,8 @@
 		},
 		"Point": {
 			"references": [
-				"www/js/modules/programs.js:2517",
-				"www/js/modules/programs.js:2888",
+				"www/js/modules/programs.js:2529",
+				"www/js/modules/programs.js:2900",
 				"www/js/modules/sensors.js:1323",
 				"www/js/modules/sensors.js:1347"
 			],
@@ -3401,8 +3407,9 @@
 				"www/js/modules/import-export.js:1271",
 				"www/js/modules/programs.js:2144",
 				"www/js/modules/programs.js:2192",
-				"www/js/modules/programs.js:2449",
-				"www/js/modules/programs.js:3301",
+				"www/js/modules/programs.js:2424",
+				"www/js/modules/programs.js:2461",
+				"www/js/modules/programs.js:3313",
 				"www/js/modules/programs.js:507"
 			],
 			"notes": []
@@ -3415,7 +3422,7 @@
 		},
 		"Program Name": {
 			"references": [
-				"www/js/modules/programs.js:2447"
+				"www/js/modules/programs.js:2459"
 			],
 			"notes": []
 		},
@@ -3441,20 +3448,20 @@
 		},
 		"Program Type": {
 			"references": [
-				"www/js/modules/programs.js:2538"
+				"www/js/modules/programs.js:2550"
 			],
 			"notes": []
 		},
 		"Program added successfully": {
 			"references": [
-				"www/js/modules/programs.js:3381",
-				"www/js/modules/programs.js:3577"
+				"www/js/modules/programs.js:3393",
+				"www/js/modules/programs.js:3589"
 			],
 			"notes": []
 		},
 		"Program adjustments are unavailable.": {
 			"references": [
-				"www/js/modules/programs.js:3101"
+				"www/js/modules/programs.js:3113"
 			],
 			"notes": []
 		},
@@ -3466,8 +3473,8 @@
 		},
 		"Program has been updated": {
 			"references": [
-				"www/js/modules/programs.js:3394",
-				"www/js/modules/programs.js:3591"
+				"www/js/modules/programs.js:3406",
+				"www/js/modules/programs.js:3603"
 			],
 			"notes": []
 		},
@@ -3722,8 +3729,8 @@
 		},
 		"Repeat Count": {
 			"references": [
-				"www/js/modules/programs.js:2652",
-				"www/js/modules/programs.js:2979",
+				"www/js/modules/programs.js:2664",
+				"www/js/modules/programs.js:2991",
 				"www/js/modules/programs.js:534",
 				"www/js/modules/programs.js:758"
 			],
@@ -3731,14 +3738,14 @@
 		},
 		"Repeat Every": {
 			"references": [
-				"www/js/modules/programs.js:2649",
+				"www/js/modules/programs.js:2661",
 				"www/js/modules/programs.js:531"
 			],
 			"notes": []
 		},
 		"Repeating": {
 			"references": [
-				"www/js/modules/programs.js:2640"
+				"www/js/modules/programs.js:2652"
 			],
 			"notes": []
 		},
@@ -3819,7 +3826,7 @@
 		"Restrictions": {
 			"references": [
 				"www/js/modules/programs.js:2269",
-				"www/js/modules/programs.js:2593"
+				"www/js/modules/programs.js:2605"
 			],
 			"notes": []
 		},
@@ -3838,14 +3845,14 @@
 		"Run": {
 			"references": [
 				"www/js/modules/programs.js:2193",
-				"www/js/modules/programs.js:2675",
-				"www/js/modules/programs.js:3641"
+				"www/js/modules/programs.js:2687",
+				"www/js/modules/programs.js:3653"
 			],
 			"notes": []
 		},
 		"Run After Others": {
 			"references": [
-				"www/js/modules/programs.js:3633"
+				"www/js/modules/programs.js:3645"
 			],
 			"notes": []
 		},
@@ -3857,7 +3864,7 @@
 		},
 		"Run Now and Cancel Others": {
 			"references": [
-				"www/js/modules/programs.js:3635"
+				"www/js/modules/programs.js:3647"
 			],
 			"notes": []
 		},
@@ -3869,7 +3876,7 @@
 		},
 		"Run Now and Pause Others": {
 			"references": [
-				"www/js/modules/programs.js:3634"
+				"www/js/modules/programs.js:3646"
 			],
 			"notes": []
 		},
@@ -3899,7 +3906,7 @@
 		},
 		"Run this program?": {
 			"references": [
-				"www/js/modules/programs.js:3606"
+				"www/js/modules/programs.js:3618"
 			],
 			"notes": []
 		},
@@ -3971,13 +3978,13 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
 		"Save Changes to": {
 			"references": [
-				"www/js/modules/programs.js:2674",
+				"www/js/modules/programs.js:2686",
 				"www/js/modules/sites.js:158"
 			],
 			"notes": []
@@ -3991,7 +3998,7 @@
 		"Save New Program": {
 			"references": [
 				"www/js/modules/programs.js:2329",
-				"www/js/modules/programs.js:2672"
+				"www/js/modules/programs.js:2684"
 			],
 			"notes": []
 		},
@@ -4037,13 +4044,13 @@
 			"references": [
 				"www/js/modules/dashboard.js:1448",
 				"www/js/modules/dashboard.js:229",
-				"www/js/modules/programs.js:3935"
+				"www/js/modules/programs.js:3947"
 			],
 			"notes": []
 		},
 		"Scheduling Option": {
 			"references": [
-				"www/js/modules/programs.js:3632",
+				"www/js/modules/programs.js:3644",
 				"www/js/modules/programs.js:571"
 			],
 			"notes": []
@@ -4088,7 +4095,7 @@
 		},
 		"Select Sensor": {
 			"references": [
-				"www/js/modules/programs.js:2505"
+				"www/js/modules/programs.js:2517"
 			],
 			"notes": []
 		},
@@ -4189,9 +4196,9 @@
 		},
 		"Sensor Value": {
 			"references": [
-				"www/js/modules/programs.js:2518",
-				"www/js/modules/programs.js:2847",
-				"www/js/modules/programs.js:2886",
+				"www/js/modules/programs.js:2530",
+				"www/js/modules/programs.js:2859",
+				"www/js/modules/programs.js:2898",
 				"www/js/modules/sensors.js:1325"
 			],
 			"notes": []
@@ -4205,7 +4212,7 @@
 		"Sensor adjustment is unavailable; using 100%.": {
 			"references": [
 				"www/js/modules/programs.js:1809",
-				"www/js/modules/programs.js:3709"
+				"www/js/modules/programs.js:3721"
 			],
 			"notes": []
 		},
@@ -4398,7 +4405,7 @@
 		},
 		"Single Run": {
 			"references": [
-				"www/js/modules/programs.js:2552"
+				"www/js/modules/programs.js:2564"
 			],
 			"notes": []
 		},
@@ -4504,7 +4511,7 @@
 		},
 		"Start Date (mm/dd/yyyy)": {
 			"references": [
-				"www/js/modules/programs.js:2582"
+				"www/js/modules/programs.js:2594"
 			],
 			"notes": []
 		},
@@ -4513,9 +4520,9 @@
 				"www/js/modules/logs.js:347",
 				"www/js/modules/programs.js:1842",
 				"www/js/modules/programs.js:2310",
-				"www/js/modules/programs.js:2485",
-				"www/js/modules/programs.js:2658",
-				"www/js/modules/programs.js:2962"
+				"www/js/modules/programs.js:2497",
+				"www/js/modules/programs.js:2670",
+				"www/js/modules/programs.js:2974"
 			],
 			"notes": []
 		},
@@ -4534,7 +4541,7 @@
 		"Starting In": {
 			"references": [
 				"www/js/modules/programs.js:2289",
-				"www/js/modules/programs.js:2575"
+				"www/js/modules/programs.js:2587"
 			],
 			"notes": []
 		},
@@ -4619,7 +4626,7 @@
 		},
 		"Stations": {
 			"references": [
-				"www/js/modules/programs.js:2604"
+				"www/js/modules/programs.js:2616"
 			],
 			"notes": []
 		},
@@ -4687,7 +4694,7 @@
 				"www/js/modules/options.js:2505",
 				"www/js/modules/options.js:2592",
 				"www/js/modules/options.js:683",
-				"www/js/modules/programs.js:3266",
+				"www/js/modules/programs.js:3278",
 				"www/js/modules/programs.js:588",
 				"www/js/modules/programs.js:776",
 				"www/js/modules/sensors.js:1607",
@@ -4730,7 +4737,7 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
@@ -4911,7 +4918,7 @@
 		},
 		"The controller did not confirm the program start. Check the queue before running it again.": {
 			"references": [
-				"www/js/modules/programs.js:3944"
+				"www/js/modules/programs.js:3956"
 			],
 			"notes": []
 		},
@@ -5120,7 +5127,7 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
@@ -5144,7 +5151,7 @@
 		},
 		"To (mm/dd)": {
 			"references": [
-				"www/js/modules/programs.js:2475"
+				"www/js/modules/programs.js:2487"
 			],
 			"notes": []
 		},
@@ -5209,7 +5216,7 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
@@ -5506,7 +5513,7 @@
 		},
 		"Use Sensor Adjustment": {
 			"references": [
-				"www/js/modules/programs.js:2500"
+				"www/js/modules/programs.js:2512"
 			],
 			"notes": []
 		},
@@ -5524,7 +5531,7 @@
 		},
 		"Use Weather Adjustment": {
 			"references": [
-				"www/js/modules/programs.js:2492"
+				"www/js/modules/programs.js:2504"
 			],
 			"notes": []
 		},
@@ -5618,13 +5625,13 @@
 		},
 		"Warning: The repeat interval": {
 			"references": [
-				"www/js/modules/programs.js:3557"
+				"www/js/modules/programs.js:3569"
 			],
 			"notes": []
 		},
 		"Warning: The use of odd/even restrictions with the selected interval day may result in the program not running at all.": {
 			"references": [
-				"www/js/modules/programs.js:3566"
+				"www/js/modules/programs.js:3578"
 			],
 			"notes": []
 		},
@@ -5639,9 +5646,9 @@
 		},
 		"Watering %": {
 			"references": [
-				"www/js/modules/programs.js:2519",
-				"www/js/modules/programs.js:2852",
-				"www/js/modules/programs.js:2877"
+				"www/js/modules/programs.js:2531",
+				"www/js/modules/programs.js:2864",
+				"www/js/modules/programs.js:2889"
 			],
 			"notes": []
 		},
@@ -5757,14 +5764,14 @@
 			"references": [
 				"www/js/modules/dates.js:237",
 				"www/js/modules/programs.js:2234",
-				"www/js/modules/programs.js:2404"
+				"www/js/modules/programs.js:2411"
 			],
 			"notes": []
 		},
 		"Weekly": {
 			"references": [
 				"www/js/modules/programs.js:2263",
-				"www/js/modules/programs.js:2545"
+				"www/js/modules/programs.js:2557"
 			],
 			"notes": []
 		},
@@ -5906,7 +5913,7 @@
 		},
 		"and 128.": {
 			"references": [
-				"www/js/modules/programs.js:3431"
+				"www/js/modules/programs.js:3443"
 			],
 			"notes": []
 		},
@@ -5983,7 +5990,7 @@
 		"deleted": {
 			"references": [
 				"www/js/modules/logs.js:461",
-				"www/js/modules/programs.js:3301"
+				"www/js/modules/programs.js:3313"
 			],
 			"notes": []
 		},
@@ -6034,7 +6041,7 @@
 		},
 		"is less than the program run time": {
 			"references": [
-				"www/js/modules/programs.js:3557"
+				"www/js/modules/programs.js:3569"
 			],
 			"notes": []
 		},
@@ -6181,7 +6188,7 @@
 		},
 		"sec": {
 			"references": [
-				"www/js/modules/programs.js:3557"
+				"www/js/modules/programs.js:3569"
 			],
 			"notes": []
 		},
@@ -7028,79 +7035,85 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 2449,
+			"line": 2424,
 			"key": "Program"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 2888,
+			"line": 2461,
+			"key": "Program"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/programs.js",
+			"line": 2900,
 			"key": "Delete"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 2888,
+			"line": 2900,
 			"key": "Point"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3296,
+			"line": 3308,
 			"key": "Are you sure you want to delete program"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3301,
+			"line": 3313,
 			"key": "Program"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3301,
+			"line": 3313,
 			"key": "deleted"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3431,
+			"line": 3443,
 			"key": "Error: Interval days must be between"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3431,
+			"line": 3443,
 			"key": "and 128."
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3557,
+			"line": 3569,
 			"key": "Warning: The repeat interval"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3557,
+			"line": 3569,
 			"key": "sec"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3557,
+			"line": 3569,
 			"key": "is less than the program run time"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3557,
+			"line": 3569,
 			"key": "sec"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/programs.js",
-			"line": 3935,
+			"line": 3947,
 			"key": "Scheduled"
 		},
 		{
