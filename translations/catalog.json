@@ -71,7 +71,7 @@
 		"AM": {
 			"references": [
 				"www/js/modules/dates.js:224",
-				"www/js/modules/ui-dom.js:1113"
+				"www/js/modules/ui-dom.js:1118"
 			],
 			"notes": []
 		},
@@ -342,7 +342,7 @@
 		},
 		"Apply Cycle and Soak": {
 			"references": [
-				"www/js/modules/ui-dom.js:1620"
+				"www/js/modules/ui-dom.js:1625"
 			],
 			"notes": []
 		},
@@ -361,14 +361,14 @@
 		"Apr": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:344"
 			],
 			"notes": []
 		},
 		"Are you sure you want to": {
 			"references": [
-				"www/js/modules/ui-dom.js:683"
+				"www/js/modules/ui-dom.js:688"
 			],
 			"notes": []
 		},
@@ -404,7 +404,7 @@
 		},
 		"Are you sure you want to delete ALL programs?": {
 			"references": [
-				"www/js/modules/ui-dom.js:2155"
+				"www/js/modules/ui-dom.js:2160"
 			],
 			"notes": []
 		},
@@ -416,7 +416,7 @@
 		},
 		"Are you sure you want to delete all settings and return to the default settings?": {
 			"references": [
-				"www/js/modules/ui-dom.js:2169"
+				"www/js/modules/ui-dom.js:2174"
 			],
 			"notes": []
 		},
@@ -446,7 +446,7 @@
 		},
 		"Are you sure you want to downgrade the UI?": {
 			"references": [
-				"www/js/modules/ui-dom.js:712"
+				"www/js/modules/ui-dom.js:717"
 			],
 			"notes": []
 		},
@@ -464,7 +464,7 @@
 		},
 		"Are you sure you want to reboot OpenSprinkler?": {
 			"references": [
-				"www/js/modules/ui-dom.js:699"
+				"www/js/modules/ui-dom.js:704"
 			],
 			"notes": []
 		},
@@ -501,7 +501,7 @@
 		"Aug": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1396",
+				"www/js/modules/ui-dom.js:1401",
 				"www/js/modules/weather.js:370"
 			],
 			"notes": []
@@ -556,7 +556,6 @@
 				"www/js/modules/sensors.js:2379",
 				"www/js/modules/sensors.js:3238",
 				"www/js/modules/sites.js:359",
-				"www/js/modules/ui-dom.js:492",
 				"www/js/modules/weather.js:806"
 			],
 			"notes": []
@@ -716,7 +715,7 @@
 		},
 		"Change Pause": {
 			"references": [
-				"www/js/modules/ui-dom.js:2004",
+				"www/js/modules/ui-dom.js:2009",
 				"www/js/modules/ui-dom.js:323"
 			],
 			"notes": []
@@ -1080,7 +1079,7 @@
 		},
 		"Days": {
 			"references": [
-				"www/js/modules/ui-dom.js:1577"
+				"www/js/modules/ui-dom.js:1582"
 			],
 			"notes": []
 		},
@@ -1094,7 +1093,7 @@
 		"Dec": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1396",
+				"www/js/modules/ui-dom.js:1401",
 				"www/js/modules/weather.js:396"
 			],
 			"notes": []
@@ -1241,8 +1240,8 @@
 			"references": [
 				"www/index.html:106",
 				"www/js/modules/dashboard.js:819",
-				"www/js/modules/ui-dom.js:616",
-				"www/js/modules/ui-dom.js:731"
+				"www/js/modules/ui-dom.js:621",
+				"www/js/modules/ui-dom.js:736"
 			],
 			"notes": []
 		},
@@ -1310,15 +1309,15 @@
 		},
 		"Do you want to resume program operation?": {
 			"references": [
-				"www/js/modules/ui-dom.js:1994",
-				"www/js/modules/ui-dom.js:2045"
+				"www/js/modules/ui-dom.js:1999",
+				"www/js/modules/ui-dom.js:2050"
 			],
 			"notes": []
 		},
 		"Do you want to save your changes?": {
 			"references": [
 				"www/js/modules/programs.js:171",
-				"www/js/modules/ui-dom.js:945"
+				"www/js/modules/ui-dom.js:950"
 			],
 			"notes": []
 		},
@@ -1372,7 +1371,7 @@
 		},
 		"Done": {
 			"references": [
-				"www/js/modules/ui-dom.js:492"
+				"www/js/modules/ui-dom.js:455"
 			],
 			"notes": []
 		},
@@ -1403,8 +1402,8 @@
 		},
 		"Duration": {
 			"references": [
-				"www/js/modules/ui-dom.js:1467",
-				"www/js/modules/ui-dom.js:1544",
+				"www/js/modules/ui-dom.js:1472",
+				"www/js/modules/ui-dom.js:1549",
 				"www/js/modules/weather.js:953"
 			],
 			"notes": []
@@ -1504,8 +1503,8 @@
 				"www/js/modules/options.js:2463",
 				"www/js/modules/options.js:2564",
 				"www/js/modules/programs.js:2670",
-				"www/js/modules/ui-dom.js:616",
-				"www/js/modules/ui-dom.js:731"
+				"www/js/modules/ui-dom.js:621",
+				"www/js/modules/ui-dom.js:736"
 			],
 			"notes": []
 		},
@@ -1573,7 +1572,7 @@
 		},
 		"Enter Date/Time": {
 			"references": [
-				"www/js/modules/ui-dom.js:1399"
+				"www/js/modules/ui-dom.js:1404"
 			],
 			"notes": []
 		},
@@ -1586,7 +1585,7 @@
 		},
 		"Enter IP Address": {
 			"references": [
-				"www/js/modules/ui-dom.js:1904"
+				"www/js/modules/ui-dom.js:1909"
 			],
 			"notes": []
 		},
@@ -1785,7 +1784,7 @@
 		"Feb": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:332"
 			],
 			"notes": []
@@ -1826,7 +1825,7 @@
 		"Firmware update requires a local network connection to the controller.": {
 			"references": [
 				"www/js/modules/firmware.js:632",
-				"www/js/modules/ui-dom.js:740"
+				"www/js/modules/ui-dom.js:745"
 			],
 			"notes": []
 		},
@@ -2039,7 +2038,7 @@
 		},
 		"Hours": {
 			"references": [
-				"www/js/modules/ui-dom.js:1577"
+				"www/js/modules/ui-dom.js:1582"
 			],
 			"notes": []
 		},
@@ -2276,7 +2275,7 @@
 		"Jan": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:326"
 			],
 			"notes": []
@@ -2284,7 +2283,7 @@
 		"Jul": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:364"
 			],
 			"notes": []
@@ -2292,7 +2291,7 @@
 		"Jun": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:358"
 			],
 			"notes": []
@@ -2436,8 +2435,8 @@
 		"Logout": {
 			"references": [
 				"www/index.html:102",
-				"www/js/modules/ui-dom.js:2211",
-				"www/js/modules/ui-dom.js:2217"
+				"www/js/modules/ui-dom.js:2216",
+				"www/js/modules/ui-dom.js:2222"
 			],
 			"notes": []
 		},
@@ -2526,7 +2525,7 @@
 		"Mar": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:338"
 			],
 			"notes": []
@@ -2598,7 +2597,7 @@
 		"May": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1395",
+				"www/js/modules/ui-dom.js:1400",
 				"www/js/modules/weather.js:352"
 			],
 			"notes": []
@@ -2690,7 +2689,7 @@
 		},
 		"Minutes": {
 			"references": [
-				"www/js/modules/ui-dom.js:1577"
+				"www/js/modules/ui-dom.js:1582"
 			],
 			"notes": []
 		},
@@ -2823,7 +2822,7 @@
 		},
 		"No": {
 			"references": [
-				"www/js/modules/ui-dom.js:1882"
+				"www/js/modules/ui-dom.js:1887"
 			],
 			"notes": []
 		},
@@ -2934,7 +2933,7 @@
 		"Nov": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1396",
+				"www/js/modules/ui-dom.js:1401",
 				"www/js/modules/weather.js:390"
 			],
 			"notes": []
@@ -2978,7 +2977,7 @@
 		"Oct": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1396",
+				"www/js/modules/ui-dom.js:1401",
 				"www/js/modules/weather.js:384"
 			],
 			"notes": []
@@ -3010,7 +3009,7 @@
 		},
 		"Offset (minutes)": {
 			"references": [
-				"www/js/modules/ui-dom.js:1167"
+				"www/js/modules/ui-dom.js:1172"
 			],
 			"notes": []
 		},
@@ -3058,7 +3057,7 @@
 		},
 		"OpenSprinkler is rebooting now": {
 			"references": [
-				"www/js/modules/ui-dom.js:703"
+				"www/js/modules/ui-dom.js:708"
 			],
 			"notes": []
 		},
@@ -3161,7 +3160,7 @@
 		"PM": {
 			"references": [
 				"www/js/modules/dates.js:224",
-				"www/js/modules/ui-dom.js:1113"
+				"www/js/modules/ui-dom.js:1118"
 			],
 			"notes": []
 		},
@@ -3308,7 +3307,7 @@
 		"Port 8080 is reserved for firmware update. Choose another HTTP port first.": {
 			"references": [
 				"www/js/modules/firmware.js:631",
-				"www/js/modules/ui-dom.js:739"
+				"www/js/modules/ui-dom.js:744"
 			],
 			"notes": []
 		},
@@ -3386,7 +3385,7 @@
 		},
 		"Presets": {
 			"references": [
-				"www/js/modules/ui-dom.js:1761"
+				"www/js/modules/ui-dom.js:1766"
 			],
 			"notes": []
 		},
@@ -3510,7 +3509,7 @@
 		},
 		"Programs have been deleted": {
 			"references": [
-				"www/js/modules/ui-dom.js:2162"
+				"www/js/modules/ui-dom.js:2167"
 			],
 			"notes": []
 		},
@@ -3906,7 +3905,7 @@
 		},
 		"Run immediately (preempt other zones in this group)": {
 			"references": [
-				"www/js/modules/ui-dom.js:1553"
+				"www/js/modules/ui-dom.js:1558"
 			],
 			"notes": []
 		},
@@ -4064,7 +4063,7 @@
 		"Seconds": {
 			"references": [
 				"www/js/modules/options.js:1857",
-				"www/js/modules/ui-dom.js:1577"
+				"www/js/modules/ui-dom.js:1582"
 			],
 			"notes": []
 		},
@@ -4273,7 +4272,7 @@
 		"Sep": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1396",
+				"www/js/modules/ui-dom.js:1401",
 				"www/js/modules/weather.js:378"
 			],
 			"notes": []
@@ -4708,10 +4707,10 @@
 				"www/js/modules/sites.js:196",
 				"www/js/modules/sites.js:593",
 				"www/js/modules/sites.js:776",
-				"www/js/modules/ui-dom.js:1174",
-				"www/js/modules/ui-dom.js:1489",
-				"www/js/modules/ui-dom.js:1625",
-				"www/js/modules/ui-dom.js:1939",
+				"www/js/modules/ui-dom.js:1179",
+				"www/js/modules/ui-dom.js:1494",
+				"www/js/modules/ui-dom.js:1630",
+				"www/js/modules/ui-dom.js:1944",
 				"www/js/modules/weather.js:156",
 				"www/js/modules/weather.js:258",
 				"www/js/modules/weather.js:401",
@@ -4758,7 +4757,7 @@
 		"Sunrise to Sunset": {
 			"references": [
 				"www/js/modules/dates.js:251",
-				"www/js/modules/ui-dom.js:1613"
+				"www/js/modules/ui-dom.js:1618"
 			],
 			"notes": []
 		},
@@ -4773,7 +4772,7 @@
 		"Sunset to Sunrise": {
 			"references": [
 				"www/js/modules/dates.js:249",
-				"www/js/modules/ui-dom.js:1616"
+				"www/js/modules/ui-dom.js:1621"
 			],
 			"notes": []
 		},
@@ -5139,7 +5138,7 @@
 		},
 		"Time": {
 			"references": [
-				"www/js/modules/ui-dom.js:1088"
+				"www/js/modules/ui-dom.js:1093"
 			],
 			"notes": []
 		},
@@ -5285,8 +5284,8 @@
 				"www/js/modules/dashboard.js:668",
 				"www/js/modules/options.js:2224",
 				"www/js/modules/options.js:2233",
-				"www/js/modules/ui-dom.js:655",
-				"www/js/modules/ui-dom.js:661"
+				"www/js/modules/ui-dom.js:660",
+				"www/js/modules/ui-dom.js:666"
 			],
 			"notes": []
 		},
@@ -5525,13 +5524,13 @@
 		},
 		"Use Sunrise": {
 			"references": [
-				"www/js/modules/ui-dom.js:1160"
+				"www/js/modules/ui-dom.js:1165"
 			],
 			"notes": []
 		},
 		"Use Sunset": {
 			"references": [
-				"www/js/modules/ui-dom.js:1163"
+				"www/js/modules/ui-dom.js:1168"
 			],
 			"notes": []
 		},
@@ -5852,7 +5851,7 @@
 		},
 		"Yes": {
 			"references": [
-				"www/js/modules/ui-dom.js:1881"
+				"www/js/modules/ui-dom.js:1886"
 			],
 			"notes": []
 		},
@@ -6029,7 +6028,7 @@
 		"h": {
 			"references": [
 				"www/js/modules/dates.js:287",
-				"www/js/modules/ui-dom.js:1774"
+				"www/js/modules/ui-dom.js:1779"
 			],
 			"notes": []
 		},
@@ -6139,7 +6138,7 @@
 		},
 		"operation?": {
 			"references": [
-				"www/js/modules/ui-dom.js:683"
+				"www/js/modules/ui-dom.js:688"
 			],
 			"notes": []
 		},
@@ -7317,31 +7316,37 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 683,
+			"line": 455,
+			"key": "Done"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/ui-dom.js",
+			"line": 688,
 			"key": "Are you sure you want to"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 683,
+			"line": 688,
 			"key": "operation?"
 		},
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 1741,
+			"line": 1746,
 			"expression": "OSApp.Language._( text[ i ] )"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 1774,
+			"line": 1779,
 			"key": "h"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 2217,
+			"line": 2222,
 			"key": "Logout"
 		},
 		{
