@@ -157,10 +157,11 @@ describe("Program Run Checks", function () {
 		assert.deepEqual(submitRunonce.firstCall.args.slice(0, 3), [ [ 96, 0 ], 30, 2 ]);
 	});
 
-	it("offers a labelled, keyboard-focusable Run button on collapsed program rows", function () {
+	it("offers labelled, keyboard-focusable Copy and Run buttons on collapsed program rows", function () {
 		OSApp.currentSession.controller.programs.pd[0][5] = "<b>Front</b>";
 		var list = $(OSApp.Programs.makeAllPrograms());
 		var button = list.find("#program-0 .program-run");
+		var copy = list.find("#program-0 .program-copy");
 
 		assert.lengthOf(button, 1);
 		assert.equal(button.prop("tagName"), "BUTTON");
@@ -168,8 +169,26 @@ describe("Program Run Checks", function () {
 		assert.equal(button.attr("aria-label"), "Run <b>Front</b>");
 		assert.equal(button.attr("title"), "Run <b>Front</b>");
 
+		assert.lengthOf(copy, 1);
+		assert.equal(copy.prop("tagName"), "BUTTON");
+		assert.equal(copy.attr("type"), "button");
+		assert.equal(copy.attr("aria-label"), "Copy <b>Front</b>");
+		assert.equal(list.find("#program-0 .move-up").attr("title"), "Move up");
+
 		firmware = 209;
 		assert.lengthOf($(OSApp.Programs.makeAllPrograms()).find(".program-run"), 0);
+	});
+
+	it("keeps the row Run tooltip once program adjustments load", function () {
+		var button = $("<button title='Run Front Lawn'></button>").appendTo("body");
+		var request = $.Deferred();
+
+		OSApp.Programs.waitForProgramAdjustments(button, OSApp.currentSession.controller, request.promise());
+		assert.isUndefined(button.attr("title"));
+		request.resolve({ jpa: [ { wa: 1, sa: 1, ta: 1 } ] });
+
+		assert.equal(button.attr("title"), "Run Front Lawn");
+		button.remove();
 	});
 
 	it("keeps a run-once copy on firmware without /mp queue options", function () {

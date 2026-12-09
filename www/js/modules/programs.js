@@ -2191,6 +2191,9 @@ OSApp.Programs.makeAllPrograms = function() {
 		var program = OSApp.Programs.readProgram( OSApp.currentSession.controller.programs.pd[ i ] );
 		var name = OSApp.Utils.htmlEscape( program.name || OSApp.Language._( "Program" ) + " " + ( i + 1 ) );
 		var runLabel = OSApp.Utils.htmlEscape( OSApp.Language._( "Run" ) ) + " " + name;
+		var copyLabel = OSApp.Utils.htmlEscape( OSApp.Language._( "copy" ) );
+		copyLabel = copyLabel.charAt( 0 ).toUpperCase() + copyLabel.slice( 1 ) + " " + name;
+		var upLabel = OSApp.Utils.htmlEscape( OSApp.Language._( "Move up" ) );
 
 		if ( program.en === 0) {
 			numDisabledPrograms++;
@@ -2199,9 +2202,9 @@ OSApp.Programs.makeAllPrograms = function() {
 		list += `
 			<fieldset id='program-${i}' data-role='collapsible'>
 				<h3>
-					<a ${( i > 0 ? "" : "style='visibility:hidden' " )} class='hidden ui-btn ui-btn-icon-notext ui-icon-arrow-u ui-btn-corner-all move-up'></a>
-					<a class='ui-btn ui-btn-corner-all program-copy'>${OSApp.Language._( "copy" )}</a>
-					${canRun ? `<button type='button' data-role='none' class='ui-btn ui-btn-icon-notext ui-icon-play ui-btn-corner-all program-run' title='${runLabel}' aria-label='${runLabel}'>${runLabel}</button>` : ""}
+					${canRun ? `<button type='button' data-role='none' class='ui-btn ui-btn-icon-notext ui-icon-play ui-btn-corner-all program-icon program-run' title='${runLabel}' aria-label='${runLabel}'>${runLabel}</button>` : ""}
+					<a ${( i > 0 ? "" : "style='visibility:hidden' " )} class='hidden ui-btn ui-btn-icon-notext ui-icon-arrow-u ui-btn-corner-all program-icon move-up' title='${upLabel}' aria-label='${upLabel}'></a>
+					<button type='button' data-role='none' class='ui-btn ui-btn-icon-notext ui-icon-copy ui-btn-corner-all program-icon program-copy' title='${copyLabel}' aria-label='${copyLabel}'>${copyLabel}</button>
 					<span class='program-name'>${name}</span>
 				</h3>
 			</fieldset>`;
@@ -3058,6 +3061,11 @@ OSApp.Programs.waitForProgramAdjustments = function( runButton, controller, requ
 		return;
 	}
 
+	// Buttons with their own tooltip (the Run icon on collapsed rows) get it back afterwards
+	runButton.each( function() {
+		$( this ).data( "baseTitle", $( this ).attr( "title" ) || "" );
+	} );
+
 	runButton
 		.data( "programAdjustmentRequest", request )
 		.prop( "disabled", true )
@@ -3081,7 +3089,14 @@ OSApp.Programs.waitForProgramAdjustments = function( runButton, controller, requ
 			.removeAttr( "aria-busy" )
 			.removeData( "programAdjustmentRequest" );
 		if ( adjustmentsAvailable ) {
-			buttons.removeAttr( "title" );
+			buttons.each( function() {
+				var title = $( this ).data( "baseTitle" );
+				if ( title ) {
+					$( this ).attr( "title", title );
+				} else {
+					$( this ).removeAttr( "title" );
+				}
+			} );
 		} else {
 			buttons.attr( "title", OSApp.Language._( "Program adjustments are unavailable." ) );
 		}
