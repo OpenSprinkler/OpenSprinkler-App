@@ -445,6 +445,16 @@ OSApp.UIDom.handleKeydown = function( e ) {
 	}
 };
 
+// White buttons stay visible on the dark toolbar (the default page back/forward arrows were
+// nearly invisible), and "Done" makes clear the close button leaves the browser
+OSApp.UIDom.getInAppBrowserOptions = function( noScale ) {
+	return "location=" + ( OSApp.currentDevice.isAndroid ? "yes" : "no" ) +
+		",enableViewportScale=" + ( noScale ? "no" : "yes" ) +
+		",toolbar=yes,toolbarposition=top,toolbarcolor=" + OSApp.uiState.theme.statusBarPrimary +
+		",navigationbuttoncolor=#FFFFFF,closebuttoncolor=#FFFFFF" +
+		",closebuttoncaption=" + OSApp.Language._( "Done" );
+};
+
 OSApp.UIDom.initAppData = function() {
 
 	//Update the language on the page using the browser's locale
@@ -485,12 +495,7 @@ OSApp.UIDom.initAppData = function() {
 		var target = OSApp.currentDevice.isOSXApp ? "_system" : "_blank";
 
 		var button = $( this );
-		window.open( this.href, target, "location=" + ( OSApp.currentDevice.isAndroid ? "yes" : "no" ) +
-			",enableViewportScale=" + ( button.hasClass( "iabNoScale" ) ? "no" : "yes" ) +
-			",toolbar=yes,toolbarposition=top,toolbarcolor=" + OSApp.uiState.theme.statusBarPrimary +
-			",closebuttoncaption=" +
-				( button.hasClass( "iabNoScale" ) ? OSApp.Language._( "Back" ) : OSApp.Language._( "Done" ) )
-		);
+		window.open( this.href, target, OSApp.UIDom.getInAppBrowserOptions( button.hasClass( "iabNoScale" ) ) );
 
 		setTimeout( function() {
 			button.removeClass( "ui-btn-active" );

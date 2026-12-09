@@ -212,4 +212,15 @@ describe("UI DOM Checks", function () {
 			openPopup.restore();
 		}
 	} );
+
+	it( "Opens in-app browser pages with visible toolbar buttons and a Done close button", function() {
+		[ true, false ].forEach( function( noScale ) {
+			var options = OSApp.UIDom.getInAppBrowserOptions( noScale );
+
+			assert.include( options, "navigationbuttoncolor=#FFFFFF" );
+			assert.include( options, "closebuttoncolor=#FFFFFF" );
+			assert.include( options, "closebuttoncaption=Done" );
+			assert.include( options, "enableViewportScale=" + ( noScale ? "no" : "yes" ) );
+		} );
+	} );
 } );
