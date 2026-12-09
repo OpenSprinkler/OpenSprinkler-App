@@ -421,6 +421,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		var openDialog = sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.StationQueue, "isActive").returns(-1);
 		sandbox.stub($.fn, "popup").returnsThis();
 
@@ -447,6 +448,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.StationQueue, "isActive").returns(-1);
 		sandbox.stub($.fn, "popup").returnsThis();
 
@@ -471,6 +473,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.StationQueue, "isActive").returns(-1);
 		sandbox.stub($.fn, "popup").returnsThis();
 
@@ -573,6 +576,7 @@ describe("Program Sensor Adjustment Checks", function () {
 		var program = $("<fieldset id='program-0'><div class='ui-collapsible-content'></div></fieldset>").appendTo(fixture);
 		sandbox.stub(OSApp.Programs, "openRunProgramDialog");
 		var submitRunonce = sandbox.stub(OSApp.Stations, "submitRunonce");
+		sandbox.stub(OSApp.Programs, "canUseManualProgramStart").returns(false);
 		sandbox.stub(OSApp.Stations, "getStationDuration").callsFake(function (duration) {
 			return duration === 65534 ? 10000 : 20000;
 		});

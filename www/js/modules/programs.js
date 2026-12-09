@@ -3687,6 +3687,7 @@ OSApp.Programs.openRunProgramDialog = function (pid, stationsDurations, uwt, isR
 	// Store factors so the run handler doesn't need to recompute
 	$popup.data( "weatherPercent", weatherPercent );
 	$popup.data( "saFactor", saFactor );
+	$popup.data( "saUnavailable", saFactor !== null && !!sensorAdjustmentAvailability.unavailable );
 
 	var apply = !!uwt;
 	$("#rp-apply-wl").prop("checked", apply);
@@ -3766,80 +3767,134 @@ OSApp.Programs.expandProgram = function( program, getAdjustmentRequest ) {
 	var adjustmentRequest = typeof getAdjustmentRequest === "function" ? getAdjustmentRequest() : null;
 	OSApp.Programs.waitForProgramAdjustments( runButton, controller, adjustmentRequest );
 
-	runButton.on( "click", function(e) {
+	runButton.on( "click", function( e ) {
 		if ( $( this ).prop( "disabled" ) ) {
 			return false;
 		}
 		e.stopPropagation();
-		var name = OSApp.Firmware.checkOSVersion( 210 ) ? OSApp.currentSession.controller.programs.pd[ id ][ 5 ] : "Program " + id;
-		var annotation = name.slice(-2);
-		if( ! ( annotation.length === 2 && annotation[0] === '>' ) ) annotation = "";
+		OSApp.Programs.runProgram( id );
+		return false;
+	} );
+};
 
-		// Build base durations array the same way your existing code does
-		var runonce = [];
-		if (OSApp.Firmware.checkOSVersion(210)) {
-			runonce = OSApp.currentSession.controller.programs.pd[id][4].slice(0); // clone
-		} else {
-			// Legacy: one duration for all selected stations
-			var durr = parseInt($("#duration-" + id).val());
-			var stations = $("[id^='station_'][id$='-" + id + "']");
-			$.each(stations, function () {
-				runonce.push($(this).is(":checked") ? durr : 0);
-			});
+// Open the Run dialog for a saved program and start it with the chosen options
+OSApp.Programs.runProgram = function( id ) {
+	var name = OSApp.Firmware.checkOSVersion( 210 ) ? OSApp.currentSession.controller.programs.pd[ id ][ 5 ] : "Program " + id;
+	var annotation = name.slice(-2);
+	if( ! ( annotation.length === 2 && annotation[0] === '>' ) ) annotation = "";
+
+	// Build base durations array the same way your existing code does
+	var runonce = [];
+	if (OSApp.Firmware.checkOSVersion(210)) {
+		runonce = OSApp.currentSession.controller.programs.pd[id][4].slice(0); // clone
+	} else {
+		// Legacy: one duration for all selected stations
+		var durr = parseInt($("#duration-" + id).val());
+		var stations = $("[id^='station_'][id$='-" + id + "']");
+		$.each(stations, function () {
+			runonce.push($(this).is(":checked") ? durr : 0);
+		});
+	}
+
+	// detect repeat and interval in the program data
+	var repeat = 0, interval = 0;
+	if (OSApp.Supported.repeatedRunonce()) {
+		const prog = OSApp.currentSession.controller.programs.pd[id];
+		// startType bit: 0 => "repeating" style start times in current code path
+		const startType = ((prog[0] >> 6) & 0x01);
+		if (startType === 0) {
+			repeat   = prog[3][1];  // repeat count
+			interval = prog[3][2];  // repeat every
+		}
+	}
+
+	var uwtChecked = ( OSApp.currentSession.controller.programs.pd[ id ][ 0 ] >> 1 ) & 1;
+	var isRepeatProgram = ( interval > 0 ) && ( repeat > 0 );
+	OSApp.Programs.openRunProgramDialog( id, runonce, uwtChecked, isRepeatProgram );
+	$( "#rp-run" ).off( "click.runprog" ).one( "click.runprog", function (e) {
+		e.preventDefault();
+		$("#run-program-dialog").popup("close");
+
+		var $rpPopup = $( "#run-program-dialog" );
+		var applyWeather = $( "#rp-apply-wl" ).is( ":checked" );
+		var weatherPercent = Number( $rpPopup.data( "weatherPercent" ) );
+		applyWeather = applyWeather && Number.isFinite( weatherPercent ) && weatherPercent >= 0;
+		var saFactor = $rpPopup.data( "saFactor" );
+		var applySensor = $( "#rp-apply-sa" ).is( ":checked" ) &&
+			Number.isFinite( saFactor ) && saFactor >= 0;
+		var includeRepeats = isRepeatProgram && $( "#rp-create-single" ).is( ":checked" );
+
+		var supportsQO = OSApp.Firmware.checkOSVersion(2214);
+		var hasActive = ( OSApp.StationQueue.isActive() !== -1 );
+		var qo = (supportsQO && hasActive) ? ($("input[name='rp-qo']:checked").val() || "2") : "2";
+
+		if ( OSApp.Programs.canUseManualProgramStart( { includeRepeats: includeRepeats, applySensor: applySensor } ) ) {
+			OSApp.Programs.submitManualProgramStart( id, applyWeather, applySensor && !$rpPopup.data( "saUnavailable" ), qo );
+			return;
 		}
 
-		// detect repeat and interval in the program data
-		var repeat = 0, interval = 0;
-		if (OSApp.Supported.repeatedRunonce()) {
-			const prog = OSApp.currentSession.controller.programs.pd[id];
-			// startType bit: 0 => "repeating" style start times in current code path
-			const startType = ((prog[0] >> 6) & 0x01);
-			if (startType === 0) {
-				repeat   = prog[3][1];  // repeat count
-				interval = prog[3][2];  // repeat every
-			}
-		}
-
-		var uwtChecked = ( OSApp.currentSession.controller.programs.pd[ id ][ 0 ] >> 1 ) & 1;
-		var isRepeatProgram = ( interval > 0 ) && ( repeat > 0 );
-		OSApp.Programs.openRunProgramDialog( id, runonce, uwtChecked, isRepeatProgram );
-		$( "#rp-run" ).off( "click.runprog" ).one( "click.runprog", function (e) {
-			e.preventDefault();
-			$("#run-program-dialog").popup("close");
-
-			var $rpPopup = $( "#run-program-dialog" );
-			var applyWeather = $( "#rp-apply-wl" ).is( ":checked" );
-			var weatherPercent = Number( $rpPopup.data( "weatherPercent" ) );
-			applyWeather = applyWeather && Number.isFinite( weatherPercent ) && weatherPercent >= 0;
-			var saFactor = $rpPopup.data( "saFactor" );
-			var applySensor = $( "#rp-apply-sa" ).is( ":checked" ) &&
-				Number.isFinite( saFactor ) && saFactor >= 0;
-			if ( applyWeather || applySensor ) {
-				for ( var i = 0; i < runonce.length; i++ ) {
-					var baseDuration = runonce[ i ] === 65534 || runonce[ i ] === 65535 ?
-						OSApp.Stations.getStationDuration( runonce[ i ] ) : runonce[ i ];
-					var adjustedDuration = Math.max( 0, Number( baseDuration ) || 0 );
-					if ( applyWeather ) {
-						adjustedDuration = Math.floor( adjustedDuration * weatherPercent / 100 );
-					}
-					if ( applySensor ) {
-						adjustedDuration = Math.floor( adjustedDuration * saFactor );
-					}
-					runonce[ i ] = Number.isFinite( adjustedDuration ) ? Math.min( 65533, adjustedDuration ) : 65533;
+		if ( applyWeather || applySensor ) {
+			for ( var i = 0; i < runonce.length; i++ ) {
+				var baseDuration = runonce[ i ] === 65534 || runonce[ i ] === 65535 ?
+					OSApp.Stations.getStationDuration( runonce[ i ] ) : runonce[ i ];
+				var adjustedDuration = Math.max( 0, Number( baseDuration ) || 0 );
+				if ( applyWeather ) {
+					adjustedDuration = Math.floor( adjustedDuration * weatherPercent / 100 );
 				}
+				if ( applySensor ) {
+					adjustedDuration = Math.floor( adjustedDuration * saFactor );
+				}
+				runonce[ i ] = Number.isFinite( adjustedDuration ) ? Math.min( 65533, adjustedDuration ) : 65533;
 			}
-			if ( !$("#rp-create-single").is(":checked") || !isRepeatProgram ) {
-				interval = 0;
-				repeat = 0;
+		}
+		if ( !includeRepeats ) {
+			interval = 0;
+			repeat = 0;
+		}
+
+		runonce.push(0); // for legacy firmwares, need an extra element at the end
+
+		OSApp.Stations.submitRunonce(runonce, interval, repeat, annotation, qo);
+	} );
+};
+
+// Starting a program with /mp lets the controller announce it as a program start (MQTT, email, IFTTT).
+// /mp takes queue options from 2.2.1(4) and sensor adjustment from 2.2.1(5), and runs each zone
+// once, so repeat runs and older firmware keep using a run-once copy of the program.
+OSApp.Programs.canUseManualProgramStart = function( options ) {
+	options = options || {};
+	if ( !OSApp.Firmware.checkOSVersion( 2214 ) || options.includeRepeats ) {
+		return false;
+	}
+	return !options.applySensor || OSApp.Firmware.checkOSVersion( 2215 );
+};
+
+OSApp.Programs.submitManualProgramStart = function( pid, useWeather, useSensor, qo ) {
+	var session = OSApp.currentSession,
+		controller = session.controller,
+		name = controller.programs.pd[ pid ][ 5 ],
+		isCurrentContext = function() {
+			return OSApp.currentSession === session && OSApp.currentSession.controller === controller;
+		};
+
+	qo = Number( qo );
+	qo = Number.isInteger( qo ) && qo >= 0 && qo <= 2 ? qo : 2;
+
+	$.mobile.loading( "show" );
+	OSApp.Firmware.sendToOS( "/mp?pw=&pid=" + pid + "&uwt=" + ( useWeather ? 1 : 0 ) + "&qo=" + qo + ( useSensor ? "&usa=1" : "" ) ).done( function() {
+		if ( !isCurrentContext() ) {
+			return;
+		}
+		$.mobile.document.one( "pageshow", function() {
+			if ( isCurrentContext() ) {
+				OSApp.Errors.showError( name + ": " + OSApp.Language._( "Scheduled" ) );
 			}
-
-			var supportsQO = OSApp.Firmware.checkOSVersion(2214);
-			var hasActive = ( OSApp.StationQueue.isActive() !== -1 );
-			var qo = (supportsQO && hasActive) ? ($("input[name='rp-qo']:checked").val() || "2") : "2";
-
-			runonce.push(0); // for legacy firmwares, need an extra element at the end
-
-			OSApp.Stations.submitRunonce(runonce, interval, repeat, annotation, qo);
 		} );
+		OSApp.Status.refreshStatus();
+		OSApp.UIDom.goBack();
+	} ).always( function() {
+		if ( isCurrentContext() ) {
+			$.mobile.loading( "hide" );
+		}
 	} );
 };
