@@ -65,6 +65,6 @@ OSApp.Errors.showCorruptedJsonModal = function(badJson, currentSession) {
 
 	const instructionsButton = document.getElementById('instructionsButton');
 	instructionsButton.addEventListener('click', () => {
-		window.open('https://openthings.freshdesk.com/support/solutions/articles/5000381694-opensprinkler-firmware-update-guide-summary-', "_blank");
+		window.open('https://opensprinkler.github.io/OpenSprinkler-Firmware/firmware-update/', "_blank");
 	});
 };

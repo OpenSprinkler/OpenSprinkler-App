@@ -285,7 +285,12 @@ OSApp.Network.checkPublicAccess = function( eip ) {
 						title: OSApp.Language._( "Remote access is not enabled" ),
 						desc: OSApp.Language._( "Click here to troubleshoot remote access issues" ),
 						on: function() {
-							window.open( "https://openthings.freshdesk.com/support/solutions/articles/5000569763",
+							// Controllers with OpenThings Cloud support get the OTC guide; older ones the archived port forwarding guide
+							var guide = typeof OSApp.currentSession.controller?.settings?.otc !== "undefined" ?
+								"https://opensprinkler.github.io/OpenSprinkler-Firmware/guides/remote-access-otc/" :
+								"https://opensprinkler.com/support-articles/archived-opensprinkler-docs/set-up-port-forwarding-archived/";
+
+							window.open( guide,
 								"_blank", "location=" + ( OSApp.currentDevice.isAndroid ? "yes" : "no" ) +
 								",enableViewportScale=yes,toolbarposition=top,closebuttoncaption=" + OSApp.Language._( "Back" )
 							);

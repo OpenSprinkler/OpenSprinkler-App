@@ -908,11 +908,11 @@ OSApp.Weather.makeAttribution = function( provider ) {
 			break;
 		case "PirateWeather":
 		case "PW":
-			attrib += "<a href='https://pirateweather.net/' target='_blank'>" + OSApp.Language._("Powered by PirateWeather" ) + "</a";
+			attrib += "<a href='https://pirateweather.net/' target='_blank'>" + OSApp.Language._("Powered by PirateWeather" ) + "</a>";
 			break;
 		case "AccuWeather":
 		case "AW":
-			attrib += "<a href='https://www.accuweather.com/' target='_blank'>" + OSApp.Language._("Powered by AccuWeather" ) + "</a";
+			attrib += "<a href='https://www.accuweather.com/' target='_blank'>" + OSApp.Language._("Powered by AccuWeather" ) + "</a>";
 			break;
 		case "local":
 			attrib += OSApp.Language._( "Powered by your Local PWS" );
