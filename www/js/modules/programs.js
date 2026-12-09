@@ -127,7 +127,7 @@ OSApp.Programs.displayPage = function(programId) {
 
 		OSApp.Programs.clearProgramAdjustmentData( controller );
 		adjustmentRequest = request;
-		OSApp.Programs.waitForProgramAdjustments( page.find( "[id^='run-']" ), controller, request );
+		OSApp.Programs.waitForProgramAdjustments( page.find( "[id^='run-'], .program-run" ), controller, request );
 		function loadFailed() {
 			if ( adjustmentRequest === request && OSApp.currentSession.controller === controller ) {
 				OSApp.Errors.showError( OSApp.Language._( "Unable to load program adjustments. Try again." ) );
@@ -204,6 +204,14 @@ OSApp.Programs.displayPage = function(programId) {
 				return false;
 			} );
 		}
+
+		list.find( ".program-run" ).on( "click", function() {
+			if ( !$( this ).prop( "disabled" ) ) {
+				OSApp.Programs.runProgram( parseInt( $( this ).parents( "fieldset" ).attr( "id" ).split( "-" )[ 1 ] ) );
+			}
+
+			return false;
+		} );
 
 		list.find( ".program-copy" ).on( "click", function() {
 			var copyID = parseInt( $( this ).parents( "fieldset" ).attr( "id" ).split( "-" )[ 1 ] );
@@ -2176,9 +2184,13 @@ OSApp.Programs.makeAllPrograms = function() {
 
 	var numDisabledPrograms = 0;
 
+	// Running from a collapsed row needs the saved durations, which firmware before 2.1.0 doesn't provide
+	var canRun = OSApp.Firmware.checkOSVersion( 210 );
+
 	for ( var i = 0; i < OSApp.currentSession.controller.programs.pd.length; i++ ) {
 		var program = OSApp.Programs.readProgram( OSApp.currentSession.controller.programs.pd[ i ] );
 		var name = OSApp.Utils.htmlEscape( program.name || OSApp.Language._( "Program" ) + " " + ( i + 1 ) );
+		var runLabel = OSApp.Utils.htmlEscape( OSApp.Language._( "Run" ) ) + " " + name;
 
 		if ( program.en === 0) {
 			numDisabledPrograms++;
@@ -2189,6 +2201,7 @@ OSApp.Programs.makeAllPrograms = function() {
 				<h3>
 					<a ${( i > 0 ? "" : "style='visibility:hidden' " )} class='hidden ui-btn ui-btn-icon-notext ui-icon-arrow-u ui-btn-corner-all move-up'></a>
 					<a class='ui-btn ui-btn-corner-all program-copy'>${OSApp.Language._( "copy" )}</a>
+					${canRun ? `<a class='ui-btn ui-btn-icon-notext ui-icon-play ui-btn-corner-all program-run' role='button' title='${runLabel}' aria-label='${runLabel}'>${runLabel}</a>` : ""}
 					<span class='program-name'>${name}</span>
 				</h3>
 			</fieldset>`;

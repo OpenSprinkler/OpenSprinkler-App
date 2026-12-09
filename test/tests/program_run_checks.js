@@ -108,6 +108,19 @@ describe("Program Run Checks", function () {
 		assert.deepEqual(submitRunonce.firstCall.args.slice(0, 3), [ [ 96, 0 ], 30, 2 ]);
 	});
 
+	it("offers a labelled Run button on collapsed program rows", function () {
+		OSApp.currentSession.controller.programs.pd[0][5] = "<b>Front</b>";
+		var list = $(OSApp.Programs.makeAllPrograms());
+		var button = list.find("#program-0 .program-run");
+
+		assert.lengthOf(button, 1);
+		assert.equal(button.attr("aria-label"), "Run <b>Front</b>");
+		assert.equal(button.attr("title"), "Run <b>Front</b>");
+
+		firmware = 209;
+		assert.lengthOf($(OSApp.Programs.makeAllPrograms()).find(".program-run"), 0);
+	});
+
 	it("keeps a run-once copy on firmware without /mp queue options", function () {
 		firmware = 2213;
 		run();
