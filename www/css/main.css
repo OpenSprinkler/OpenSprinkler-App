@@ -675,9 +675,11 @@ input[type=number] {
     align-items: center;
     margin: 4px 0;
 }
-.duration-presets-label, .duration-presets-spacer {
+.duration-presets:empty {
+    display: none;
+}
+.duration-presets-label {
     flex: 1 1 auto;
-    min-width: 0;
 }
 .duration-presets-buttons {
     flex: none;
@@ -714,6 +716,9 @@ input[type=number] {
     margin-right: 4px;
 }
 .duration-presets-spacer {
+    flex: 1 100 auto;
+    min-width: 0;
+    overflow: hidden;
     margin-left: 2px;
     visibility: hidden;
 }
