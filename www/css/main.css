@@ -679,6 +679,12 @@ input[type=number] {
     bottom: 5px;
     height: 22px;
 }
+.duration-presets {
+    margin: 4px 0;
+}
+.duration-presets .ui-btn {
+    margin: 2px;
+}
 .ui-icon-play:after {
     background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2014%2014%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M4%202.5v9l7.5-4.5z%22%2F%3E%3C%2Fsvg%3E")
 }

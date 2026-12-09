@@ -1549,6 +1549,7 @@ OSApp.UIDom.showDurationBox = function( opt ) {
 			showSun: false,
 			minimum: 0,
 			showQOCheckbox: false,
+			presets: [],
 			qoLabel: OSApp.Language._( "Run immediately (preempt other zones in this group)" ),
 			callback: function() {}
 		},
@@ -1606,6 +1607,7 @@ OSApp.UIDom.showDurationBox = function( opt ) {
 				( opt.helptext ? "<p class='rain-desc center smaller'></p>" : "" ) +
 				"<span>" +
 				"</span>" +
+				"<div class='duration-presets center'></div>" +
 				( opt.showSun ? "<div class='ui-grid-a useSun'>" +
 					"<div class='ui-block-a'>" +
 						"<button value='65534' class='ui-mini ui-btn rise " + ( type === 2 ? "ui-btn-active" : "" ) + "'>" + OSApp.Language._( "Sunrise to Sunset" ) + "</button>" +
@@ -1699,6 +1701,34 @@ OSApp.UIDom.showDurationBox = function( opt ) {
 					return this.value;
 				}
 			} ).parent( ".ui-input-text" ).toggleClass( "ui-state-disabled", state );
+		},
+
+		// Fill the visible fields with a duration, largest unit first
+		setValue = function( seconds ) {
+			var remaining = seconds;
+
+			popup.find( ".useSun" ).find( "button" ).removeClass( "ui-btn-active" );
+			popup.find( "span" ).find( ".ui-btn,input" ).prop( "disabled", false ).removeClass( "ui-disabled" );
+
+			if ( !opt.preventCompression && OSApp.Firmware.checkOSVersion( 210 ) ) {
+				toggleInput( "seconds", false );
+				toggleInput( "minutes", false );
+			}
+
+			for ( var k = start; k < conv.length - opt.granularity; k++ ) {
+				var value = Math.floor( remaining / conv[ k ] );
+				remaining -= value * conv[ k ];
+				popup.find( "." + keys[ k ] ).val( value );
+			}
+
+			if ( !opt.preventCompression && OSApp.Firmware.checkOSVersion( 210 ) ) {
+				toggleInput( "seconds", seconds >= 60 );
+				toggleInput( "minutes", seconds >= 10800 );
+			}
+
+			if ( opt.incrementalUpdate ) {
+				opt.callback( getValue(), getQueueOption(), popup.find( "#cs-checkbox" ).is( ":checked" ) );
+			}
 		};
 
 	popup.find( ".duration-title" ).text( opt.title );
@@ -1719,6 +1749,22 @@ OSApp.UIDom.showDurationBox = function( opt ) {
 	decrbts += "</fieldset>";
 
 	popup.find( "span" ).prepend( incrbts + inputs + decrbts );
+
+	// Preset buttons only fill the fields; the user still submits
+	opt.presets.filter( function( seconds ) {
+		return seconds > 0 && ( !opt.maximum || seconds <= opt.maximum );
+	} ).forEach( function( seconds ) {
+		var label = seconds >= 3600 && seconds % 3600 === 0 ?
+			( seconds / 3600 ) + OSApp.Language._( "h" ) : OSApp.Dates.getDurationText( seconds );
+
+		$( "<a href='#' class='ui-btn ui-mini ui-btn-inline ui-corner-all duration-preset'></a>" )
+			.text( label )
+			.on( "click", function() {
+				setValue( seconds );
+				return false;
+			} )
+			.appendTo( popup.find( ".duration-presets" ) );
+	} );
 
 	popup.find( "button.submit" ).on( "click", function() {
 		opt.callback( getValue(), getQueueOption(), popup.find( "#cs-checkbox" ).is( ":checked" ) );
