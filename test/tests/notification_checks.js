@@ -67,4 +67,28 @@ describe("Notification Checks", function () {
 		OSApp.uiState.notifications = notifications;
 		OSApp.Notifications.updateNotificationBadge();
 	});
+
+	it("skips the remote access check when the controller has OpenThings Cloud enabled", function () {
+		var session = OSApp.currentSession,
+			saved = { ip: session.ip, token: session.token, controller: session.controller },
+			ajax = sinon.stub($, "ajax").returns($.Deferred().promise());
+
+		try {
+			session.ip = "192.168.1.251";
+			session.token = undefined;
+			session.controller = { options: {}, settings: { otc: { en: 1 } } };
+
+			OSApp.Network.checkPublicAccess(2728304343);
+			assert.isFalse(ajax.called);
+
+			session.controller.settings.otc = { en: 0 };
+			OSApp.Network.checkPublicAccess(2728304343);
+			assert.isTrue(ajax.calledOnce);
+		} finally {
+			ajax.restore();
+			session.ip = saved.ip;
+			session.token = saved.token;
+			session.controller = saved.controller;
+		}
+	});
 });

@@ -270,7 +270,10 @@ OSApp.Network.checkPublicAccess = function( eip ) {
 		return;
 	}
 
-	if ( OSApp.currentSession.token ) {
+	// OpenThings Cloud is remote access too, whether the app connects through it or the
+	// controller has it enabled while the app is added by its local IP
+	var otc = OSApp.currentSession.controller?.settings?.otc;
+	if ( OSApp.currentSession.token || ( otc && otc.en > 0 ) ) {
 		return;
 	}
 
