@@ -262,6 +262,23 @@ OSApp.Network.ping = function( ip, callback ) {
 	);
 };
 
+// The remote access warning is dismissed per controller: by MAC address, or by its
+// address on firmware that doesn't report one
+OSApp.Network.getRemoteAccessId = function() {
+	return OSApp.currentSession.controller?.settings?.mac || OSApp.currentSession.ip;
+};
+
+// Controllers whose remote access warning was dismissed. The old app-wide "1" flag is
+// dropped so a single dismissal no longer hides the warning for every controller
+OSApp.Network.getRemoteAccessIgnored = function() {
+	try {
+		var ignored = JSON.parse( OSApp.Storage.getItemSync( "ignoreRemoteFailed" ) );
+		return Array.isArray( ignored ) ? ignored : [];
+	} catch {
+		return [];
+	}
+};
+
 OSApp.Network.checkPublicAccess = function( eip ) {
 
 	// Check if the device is accessible from it's public IP
@@ -270,38 +287,42 @@ OSApp.Network.checkPublicAccess = function( eip ) {
 		return;
 	}
 
-	if ( OSApp.currentSession.token ) {
+	// OpenThings Cloud is remote access too, whether the app connects through it or the
+	// controller has it enabled while the app is added by its local IP
+	var otc = OSApp.currentSession.controller?.settings?.otc;
+	if ( OSApp.currentSession.token || ( otc && otc.en > 0 ) ) {
 		return;
 	}
 
 	var ip = OSApp.Network.intToIP( eip ),
 		port = OSApp.currentSession.ip.match( /.*:(\d+)/ ),
+		controllerId = OSApp.Network.getRemoteAccessId(),
 		fail = function() {
-			OSApp.Storage.get( "ignoreRemoteFailed", function( data ) {
-				if ( data.ignoreRemoteFailed !== "1" ) {
+			if ( OSApp.Network.getRemoteAccessIgnored().indexOf( controllerId ) !== -1 ) {
+				return;
+			}
 
-					// Unable to access the device using it's public IP
-					OSApp.Notifications.addNotification( {
-						title: OSApp.Language._( "Remote access is not enabled" ),
-						desc: OSApp.Language._( "Click here to troubleshoot remote access issues" ),
-						on: function() {
-							// Controllers with OpenThings Cloud support get the OTC guide; older ones the archived port forwarding guide
-							var guide = typeof OSApp.currentSession.controller?.settings?.otc !== "undefined" ?
-								"https://opensprinkler.github.io/OpenSprinkler-Firmware/guides/remote-access-otc/" :
-								"https://opensprinkler.com/support-articles/archived-opensprinkler-docs/set-up-port-forwarding-archived/";
+			// Unable to access the device using it's public IP
+			OSApp.Notifications.addNotification( {
+				title: OSApp.Language._( "Remote access is not enabled" ),
+				desc: OSApp.Language._( "Click here to troubleshoot remote access issues" ),
+				on: function() {
+					// Controllers with OpenThings Cloud support get the OTC guide; older ones the archived port forwarding guide
+					var guide = typeof OSApp.currentSession.controller?.settings?.otc !== "undefined" ?
+						"https://opensprinkler.github.io/OpenSprinkler-Firmware/guides/remote-access-otc/" :
+						"https://opensprinkler.com/support-articles/archived-opensprinkler-docs/set-up-port-forwarding-archived/";
 
-							window.open( guide,
-								"_blank", "location=" + ( OSApp.currentDevice.isAndroid ? "yes" : "no" ) +
-								",enableViewportScale=yes,toolbarposition=top,closebuttoncaption=" + OSApp.Language._( "Back" )
-							);
+					OSApp.UIDom.openInAppBrowser( guide, false );
 
-							return false;
-						},
-						off: function() {
-							OSApp.Storage.set( { "ignoreRemoteFailed": "1" } );
-							return true;
-						}
-					} );
+					return false;
+				},
+				off: function() {
+					var ignored = OSApp.Network.getRemoteAccessIgnored();
+					if ( ignored.indexOf( controllerId ) === -1 ) {
+						ignored.push( controllerId );
+						OSApp.Storage.setItemSync( "ignoreRemoteFailed", JSON.stringify( ignored ) );
+					}
+					return true;
 				}
 			} );
 		};

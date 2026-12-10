@@ -67,4 +67,69 @@ describe("Notification Checks", function () {
 		OSApp.uiState.notifications = notifications;
 		OSApp.Notifications.updateNotificationBadge();
 	});
+
+	it("skips the remote access check when the controller has OpenThings Cloud enabled", function () {
+		var session = OSApp.currentSession,
+			saved = { ip: session.ip, token: session.token, controller: session.controller },
+			ajax = sinon.stub($, "ajax").returns($.Deferred().promise());
+
+		try {
+			session.ip = "192.168.1.251";
+			session.token = undefined;
+			session.controller = { options: {}, settings: { otc: { en: 1 } } };
+
+			OSApp.Network.checkPublicAccess(2728304343);
+			assert.isFalse(ajax.called);
+
+			session.controller.settings.otc = { en: 0 };
+			OSApp.Network.checkPublicAccess(2728304343);
+			assert.isTrue(ajax.calledOnce);
+		} finally {
+			ajax.restore();
+			session.ip = saved.ip;
+			session.token = saved.token;
+			session.controller = saved.controller;
+		}
+	});
+
+	it("remembers a dismissed remote access warning per controller", function () {
+		var session = OSApp.currentSession,
+			saved = { ip: session.ip, token: session.token, controller: session.controller,
+				notifications: OSApp.uiState.notifications, ignored: OSApp.Storage.getItemSync("ignoreRemoteFailed") },
+			ajax = sinon.stub($, "ajax").callsFake(function () {
+				return $.Deferred().reject().promise();
+			}),
+			check = function (mac) {
+				OSApp.uiState.notifications = [];
+				session.controller = { options: {}, settings: { mac: mac } };
+				OSApp.Network.checkPublicAccess(2728304343);
+				return OSApp.uiState.notifications[0];
+			};
+
+		try {
+			session.ip = "192.168.1.251";
+			session.token = undefined;
+
+			// The old app-wide flag no longer hides the warning
+			OSApp.Storage.setItemSync("ignoreRemoteFailed", "1");
+			var warning = check("AA:AA:AA:AA:AA:AA");
+			assert.isObject(warning);
+
+			assert.isTrue(warning.off());
+			assert.isUndefined(check("AA:AA:AA:AA:AA:AA"));
+			assert.isObject(check("BB:BB:BB:BB:BB:BB"));
+		} finally {
+			ajax.restore();
+			session.ip = saved.ip;
+			session.token = saved.token;
+			session.controller = saved.controller;
+			OSApp.uiState.notifications = saved.notifications;
+			if (saved.ignored === null) {
+				OSApp.Storage.removeItemSync("ignoreRemoteFailed");
+			} else {
+				OSApp.Storage.setItemSync("ignoreRemoteFailed", saved.ignored);
+			}
+			OSApp.Notifications.updateNotificationBadge();
+		}
+	});
 });
