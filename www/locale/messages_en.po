@@ -51,7 +51,7 @@ msgid "A value is out of range."
 msgstr ""
 
 #: www/js/modules/dates.js:224
-#: www/js/modules/ui-dom.js:1118
+#: www/js/modules/ui-dom.js:1126
 msgid "AM"
 msgstr ""
 
@@ -240,7 +240,7 @@ msgstr ""
 msgid "Apply Custom Adjustment"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1625
+#: www/js/modules/ui-dom.js:1633
 msgid "Apply Cycle and Soak"
 msgstr ""
 
@@ -253,12 +253,12 @@ msgid "Apply Weather Adjustment"
 msgstr ""
 
 #: www/js/modules/dates.js:172
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:344
 msgid "Apr"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:688
+#: www/js/modules/ui-dom.js:696
 msgid "Are you sure you want to"
 msgstr ""
 
@@ -282,7 +282,7 @@ msgstr ""
 msgid "Are you sure you want to delete "
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2160
+#: www/js/modules/ui-dom.js:2168
 msgid "Are you sure you want to delete ALL programs?"
 msgstr ""
 
@@ -290,7 +290,7 @@ msgstr ""
 msgid "Are you sure you want to delete all sensor logs?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2174
+#: www/js/modules/ui-dom.js:2182
 msgid ""
 "Are you sure you want to delete all settings and return to the default "
 "settings?"
@@ -312,7 +312,7 @@ msgstr ""
 msgid "Are you sure you want to delete this sensor?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:717
+#: www/js/modules/ui-dom.js:725
 msgid "Are you sure you want to downgrade the UI?"
 msgstr ""
 
@@ -320,11 +320,11 @@ msgstr ""
 msgid "Are you sure you want to download all log data?"
 msgstr ""
 
-#: www/js/modules/network.js:940
+#: www/js/modules/network.js:961
 msgid "Are you sure you want to logout?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:704
+#: www/js/modules/ui-dom.js:712
 msgid "Are you sure you want to reboot OpenSprinkler?"
 msgstr ""
 
@@ -349,7 +349,7 @@ msgid "Attempting to retrieve your current location"
 msgstr ""
 
 #: www/js/modules/dates.js:173
-#: www/js/modules/ui-dom.js:1401
+#: www/js/modules/ui-dom.js:1409
 #: www/js/modules/weather.js:370
 msgid "Aug"
 msgstr ""
@@ -383,7 +383,6 @@ msgstr ""
 #: www/js/modules/firmware.js:761
 #: www/js/modules/language.js:88
 #: www/js/modules/logs.js:638
-#: www/js/modules/network.js:295
 #: www/js/modules/options.js:677
 #: www/js/modules/programs.js:1963
 #: www/js/modules/programs.js:236
@@ -505,13 +504,13 @@ msgid "Change Name"
 msgstr ""
 
 #: www/index.html:110
-#: www/js/modules/network.js:741
+#: www/js/modules/network.js:762
 #: www/js/modules/sites.js:1078
 #: www/js/modules/sites.js:137
 msgid "Change Password"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2009
+#: www/js/modules/ui-dom.js:2017
 #: www/js/modules/ui-dom.js:323
 msgid "Change Pause"
 msgstr ""
@@ -592,11 +591,11 @@ msgstr ""
 msgid "Click here to enable all connected stations."
 msgstr ""
 
-#: www/js/modules/network.js:681
+#: www/js/modules/network.js:702
 msgid "Click here to enter a valid password to decrypt the data"
 msgstr ""
 
-#: www/js/modules/network.js:658
+#: www/js/modules/network.js:679
 msgid "Click here to re-login to OpenSprinkler.com"
 msgstr ""
 
@@ -604,7 +603,7 @@ msgstr ""
 msgid "Click here to retrieve the partial weather option data"
 msgstr ""
 
-#: www/js/modules/network.js:286
+#: www/js/modules/network.js:308
 msgid "Click here to troubleshoot remote access issues"
 msgstr ""
 
@@ -636,7 +635,7 @@ msgstr ""
 msgid "Configured as Extender"
 msgstr ""
 
-#: www/js/modules/network.js:748
+#: www/js/modules/network.js:769
 msgid "Confirm New Password"
 msgstr ""
 
@@ -760,7 +759,7 @@ msgstr ""
 msgid "Day of the Month (Use 0 for the last day)"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1582
+#: www/js/modules/ui-dom.js:1590
 msgid "Days"
 msgstr ""
 
@@ -770,7 +769,7 @@ msgid "Days of the Week"
 msgstr ""
 
 #: www/js/modules/dates.js:173
-#: www/js/modules/ui-dom.js:1401
+#: www/js/modules/ui-dom.js:1409
 #: www/js/modules/weather.js:396
 msgid "Dec"
 msgstr ""
@@ -873,8 +872,8 @@ msgstr ""
 
 #: www/index.html:106
 #: www/js/modules/dashboard.js:819
-#: www/js/modules/ui-dom.js:621
-#: www/js/modules/ui-dom.js:736
+#: www/js/modules/ui-dom.js:629
+#: www/js/modules/ui-dom.js:744
 msgid "Disable"
 msgstr ""
 
@@ -922,13 +921,13 @@ msgstr ""
 msgid "Do you want to re-enable system operation?"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1999
-#: www/js/modules/ui-dom.js:2050
+#: www/js/modules/ui-dom.js:2007
+#: www/js/modules/ui-dom.js:2058
 msgid "Do you want to resume program operation?"
 msgstr ""
 
 #: www/js/modules/programs.js:171
-#: www/js/modules/ui-dom.js:950
+#: www/js/modules/ui-dom.js:958
 msgid "Do you want to save your changes?"
 msgstr ""
 
@@ -952,7 +951,7 @@ msgstr ""
 msgid "Do you want to unschedule the selected station?"
 msgstr ""
 
-#: www/js/modules/network.js:557
+#: www/js/modules/network.js:578
 msgid "Do you wish to add this location to your cloud synced site list?"
 msgstr ""
 
@@ -960,7 +959,7 @@ msgstr ""
 msgid "Do you wish to disable extender mode?"
 msgstr ""
 
-#: www/js/modules/network.js:370
+#: www/js/modules/network.js:391
 msgid "Don't have an account?"
 msgstr ""
 
@@ -985,8 +984,8 @@ msgstr ""
 msgid "Download Log"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1472
-#: www/js/modules/ui-dom.js:1549
+#: www/js/modules/ui-dom.js:1480
+#: www/js/modules/ui-dom.js:1557
 #: www/js/modules/weather.js:953
 msgid "Duration"
 msgstr ""
@@ -1056,8 +1055,8 @@ msgstr ""
 #: www/js/modules/options.js:2463
 #: www/js/modules/options.js:2564
 #: www/js/modules/programs.js:2670
-#: www/js/modules/ui-dom.js:621
-#: www/js/modules/ui-dom.js:736
+#: www/js/modules/ui-dom.js:629
+#: www/js/modules/ui-dom.js:744
 msgid "Enable"
 msgstr ""
 
@@ -1105,7 +1104,7 @@ msgstr ""
 msgid "English"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1404
+#: www/js/modules/ui-dom.js:1412
 msgid "Enter Date/Time"
 msgstr ""
 
@@ -1114,7 +1113,7 @@ msgstr ""
 msgid "Enter GPS Coordinates"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1909
+#: www/js/modules/ui-dom.js:1917
 msgid "Enter IP Address"
 msgstr ""
 
@@ -1194,7 +1193,7 @@ msgstr ""
 msgid "Even Days Only"
 msgstr ""
 
-#: www/js/modules/network.js:919
+#: www/js/modules/network.js:940
 msgid "Excellent"
 msgstr ""
 
@@ -1240,7 +1239,7 @@ msgstr ""
 msgid "Failed to load sensor logs"
 msgstr ""
 
-#: www/js/modules/network.js:915
+#: www/js/modules/network.js:936
 msgid "Fair"
 msgstr ""
 
@@ -1249,7 +1248,7 @@ msgid "Farsi"
 msgstr ""
 
 #: www/js/modules/dates.js:172
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:332
 msgid "Feb"
 msgstr ""
@@ -1278,7 +1277,7 @@ msgid "Firmware update available"
 msgstr ""
 
 #: www/js/modules/firmware.js:632
-#: www/js/modules/ui-dom.js:745
+#: www/js/modules/ui-dom.js:753
 msgid "Firmware update requires a local network connection to the controller."
 msgstr ""
 
@@ -1363,7 +1362,7 @@ msgstr ""
 msgid "German"
 msgstr ""
 
-#: www/js/modules/network.js:917
+#: www/js/modules/network.js:938
 msgid "Good"
 msgstr ""
 
@@ -1425,7 +1424,7 @@ msgstr ""
 msgid "Hostname (restart required)"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1582
+#: www/js/modules/ui-dom.js:1590
 msgid "Hours"
 msgstr ""
 
@@ -1520,7 +1519,7 @@ msgstr ""
 msgid "In"
 msgstr ""
 
-#: www/js/modules/network.js:743
+#: www/js/modules/network.js:764
 msgid "Incorrect password for "
 msgstr ""
 
@@ -1581,7 +1580,7 @@ msgstr ""
 msgid "Invalid sensor configuration in backup."
 msgstr ""
 
-#: www/js/modules/network.js:391
+#: www/js/modules/network.js:412
 msgid "Invalid username/password combination. Please try again."
 msgstr ""
 
@@ -1594,19 +1593,19 @@ msgid "Item mismatch."
 msgstr ""
 
 #: www/js/modules/dates.js:172
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:326
 msgid "Jan"
 msgstr ""
 
 #: www/js/modules/dates.js:173
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:364
 msgid "Jul"
 msgstr ""
 
 #: www/js/modules/dates.js:172
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:358
 msgid "Jun"
 msgstr ""
@@ -1704,8 +1703,8 @@ msgid "Log cleared:"
 msgstr ""
 
 #: www/index.html:102
-#: www/js/modules/ui-dom.js:2216
-#: www/js/modules/ui-dom.js:2222
+#: www/js/modules/ui-dom.js:2224
+#: www/js/modules/ui-dom.js:2230
 msgid "Logout"
 msgstr ""
 
@@ -1766,7 +1765,7 @@ msgid "Manually Add Device"
 msgstr ""
 
 #: www/js/modules/dates.js:172
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:338
 msgid "Mar"
 msgstr ""
@@ -1820,7 +1819,7 @@ msgid "Maximum is 24V. Set to 0 for default."
 msgstr ""
 
 #: www/js/modules/dates.js:172
-#: www/js/modules/ui-dom.js:1400
+#: www/js/modules/ui-dom.js:1408
 #: www/js/modules/weather.js:352
 msgid "May"
 msgstr ""
@@ -1845,7 +1844,7 @@ msgstr ""
 msgid "Mean Wind"
 msgstr ""
 
-#: www/js/modules/network.js:586
+#: www/js/modules/network.js:607
 msgid "Merge"
 msgstr ""
 
@@ -1882,7 +1881,7 @@ msgstr ""
 msgid "Minimum soak (minutes)"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1582
+#: www/js/modules/ui-dom.js:1590
 msgid "Minutes"
 msgstr ""
 
@@ -1940,7 +1939,7 @@ msgid "Network"
 msgstr ""
 
 #: www/js/modules/firmware.js:285
-#: www/js/modules/network.js:926
+#: www/js/modules/network.js:947
 msgid "Network Error"
 msgstr ""
 
@@ -1963,7 +1962,7 @@ msgstr ""
 msgid "New OpenSprinkler Device"
 msgstr ""
 
-#: www/js/modules/network.js:746
+#: www/js/modules/network.js:767
 msgid "New Password"
 msgstr ""
 
@@ -1976,7 +1975,7 @@ msgstr ""
 msgid "New Sensor"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1887
+#: www/js/modules/ui-dom.js:1895
 msgid "No"
 msgstr ""
 
@@ -2057,7 +2056,7 @@ msgid "Notifications"
 msgstr ""
 
 #: www/js/modules/dates.js:173
-#: www/js/modules/ui-dom.js:1401
+#: www/js/modules/ui-dom.js:1409
 #: www/js/modules/weather.js:390
 msgid "Nov"
 msgstr ""
@@ -2087,7 +2086,7 @@ msgid "OTC"
 msgstr ""
 
 #: www/js/modules/dates.js:173
-#: www/js/modules/ui-dom.js:1401
+#: www/js/modules/ui-dom.js:1409
 #: www/js/modules/weather.js:384
 msgid "Oct"
 msgstr ""
@@ -2109,7 +2108,7 @@ msgstr ""
 msgid "Offline"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1172
+#: www/js/modules/ui-dom.js:1180
 msgid "Offset (minutes)"
 msgstr ""
 
@@ -2143,17 +2142,17 @@ msgid ""
 "given email and SMTP server."
 msgstr ""
 
-#: www/js/modules/ui-dom.js:708
+#: www/js/modules/ui-dom.js:716
 msgid "OpenSprinkler is rebooting now"
 msgstr ""
 
 #: www/index.html:103
-#: www/js/modules/network.js:366
+#: www/js/modules/network.js:387
 #: www/js/modules/welcome.js:34
 msgid "OpenSprinkler.com Login"
 msgstr ""
 
-#: www/js/modules/network.js:657
+#: www/js/modules/network.js:678
 msgid "OpenSprinkler.com Login Expired"
 msgstr ""
 
@@ -2214,24 +2213,24 @@ msgid "Overcurrent Limit"
 msgstr ""
 
 #: www/js/modules/dates.js:224
-#: www/js/modules/ui-dom.js:1118
+#: www/js/modules/ui-dom.js:1126
 msgid "PM"
 msgstr ""
 
-#: www/js/modules/network.js:690
+#: www/js/modules/network.js:711
 #: www/js/modules/options.js:2366
 msgid "Password"
 msgstr ""
 
-#: www/js/modules/network.js:794
+#: www/js/modules/network.js:815
 msgid "Password cannot be empty"
 msgstr ""
 
-#: www/js/modules/network.js:801
+#: www/js/modules/network.js:822
 msgid "Password cannot be longer than 32 characters"
 msgstr ""
 
-#: www/js/modules/network.js:831
+#: www/js/modules/network.js:852
 msgid "Password changed successfully"
 msgstr ""
 
@@ -2247,8 +2246,8 @@ msgid ""
 "Ignore Password in Edit Options."
 msgstr ""
 
-#: www/js/modules/network.js:378
-#: www/js/modules/network.js:746
+#: www/js/modules/network.js:399
+#: www/js/modules/network.js:767
 #: www/js/modules/sites.js:194
 #: www/js/modules/sites.js:774
 msgid "Password:"
@@ -2273,7 +2272,7 @@ msgstr ""
 msgid "Please check input and try again."
 msgstr ""
 
-#: www/js/modules/network.js:816
+#: www/js/modules/network.js:837
 msgid "Please check the current device password is correct then try again"
 msgstr ""
 
@@ -2281,7 +2280,7 @@ msgstr ""
 msgid "Please enter an API key for your selected weather provider."
 msgstr ""
 
-#: www/js/modules/network.js:687
+#: www/js/modules/network.js:708
 msgid ""
 "Please enter your OpenSprinkler.com password. If you have recently changed "
 "your password, you may need to enter your previous password to decrypt the "
@@ -2299,7 +2298,7 @@ msgid ""
 "all settings."
 msgstr ""
 
-#: www/js/modules/network.js:744
+#: www/js/modules/network.js:765
 msgid "Please re-enter password to try again."
 msgstr ""
 
@@ -2314,7 +2313,7 @@ msgstr ""
 msgid "Polish"
 msgstr ""
 
-#: www/js/modules/network.js:913
+#: www/js/modules/network.js:934
 msgid "Poor"
 msgstr ""
 
@@ -2326,7 +2325,7 @@ msgid "Port"
 msgstr ""
 
 #: www/js/modules/firmware.js:631
-#: www/js/modules/ui-dom.js:744
+#: www/js/modules/ui-dom.js:752
 msgid "Port 8080 is reserved for firmware update. Choose another HTTP port first."
 msgstr ""
 
@@ -2378,7 +2377,7 @@ msgstr ""
 msgid "Powered by your Local PWS"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1766
+#: www/js/modules/ui-dom.js:1774
 msgid "Presets"
 msgstr ""
 
@@ -2468,7 +2467,7 @@ msgstr ""
 msgid "Programs"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:2167
+#: www/js/modules/ui-dom.js:2175
 msgid "Programs have been deleted"
 msgstr ""
 
@@ -2564,7 +2563,7 @@ msgstr ""
 msgid "Refresh Sensor data"
 msgstr ""
 
-#: www/js/modules/network.js:371
+#: www/js/modules/network.js:392
 msgid "Register here"
 msgstr ""
 
@@ -2610,7 +2609,7 @@ msgstr ""
 msgid "Remote Station (OTC)"
 msgstr ""
 
-#: www/js/modules/network.js:285
+#: www/js/modules/network.js:307
 msgid "Remote access is not enabled"
 msgstr ""
 
@@ -2644,11 +2643,11 @@ msgstr ""
 msgid "Repeating"
 msgstr ""
 
-#: www/js/modules/network.js:588
+#: www/js/modules/network.js:609
 msgid "Replace cloud with local"
 msgstr ""
 
-#: www/js/modules/network.js:587
+#: www/js/modules/network.js:608
 msgid "Replace local with cloud"
 msgstr ""
 
@@ -2747,7 +2746,7 @@ msgstr ""
 msgid "Run Time"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1558
+#: www/js/modules/ui-dom.js:1566
 msgid "Run immediately (preempt other zones in this group)"
 msgstr ""
 
@@ -2819,7 +2818,7 @@ msgstr ""
 msgid "Save New Program"
 msgstr ""
 
-#: www/js/modules/network.js:750
+#: www/js/modules/network.js:771
 #: www/js/modules/sites.js:579
 msgid "Save Password"
 msgstr ""
@@ -2857,7 +2856,7 @@ msgid "Scheduling Option"
 msgstr ""
 
 #: www/js/modules/options.js:1857
-#: www/js/modules/ui-dom.js:1582
+#: www/js/modules/ui-dom.js:1590
 msgid "Seconds"
 msgstr ""
 
@@ -2874,7 +2873,7 @@ msgstr ""
 msgid "Select Import Method"
 msgstr ""
 
-#: www/js/modules/network.js:584
+#: www/js/modules/network.js:605
 msgid "Select Merge Method"
 msgstr ""
 
@@ -3007,7 +3006,7 @@ msgid "Sensors"
 msgstr ""
 
 #: www/js/modules/dates.js:173
-#: www/js/modules/ui-dom.js:1401
+#: www/js/modules/ui-dom.js:1409
 #: www/js/modules/weather.js:378
 msgid "Sep"
 msgstr ""
@@ -3298,9 +3297,9 @@ msgstr ""
 #: www/js/modules/analog.js:228
 #: www/js/modules/analog.js:404
 #: www/js/modules/dashboard.js:827
-#: www/js/modules/network.js:380
-#: www/js/modules/network.js:691
-#: www/js/modules/network.js:752
+#: www/js/modules/network.js:401
+#: www/js/modules/network.js:712
+#: www/js/modules/network.js:773
 #: www/js/modules/options.js:1302
 #: www/js/modules/options.js:1496
 #: www/js/modules/options.js:1936
@@ -3318,10 +3317,10 @@ msgstr ""
 #: www/js/modules/sites.js:196
 #: www/js/modules/sites.js:593
 #: www/js/modules/sites.js:776
-#: www/js/modules/ui-dom.js:1179
-#: www/js/modules/ui-dom.js:1494
-#: www/js/modules/ui-dom.js:1630
-#: www/js/modules/ui-dom.js:1944
+#: www/js/modules/ui-dom.js:1187
+#: www/js/modules/ui-dom.js:1502
+#: www/js/modules/ui-dom.js:1638
+#: www/js/modules/ui-dom.js:1952
 #: www/js/modules/weather.js:156
 #: www/js/modules/weather.js:258
 #: www/js/modules/weather.js:401
@@ -3356,7 +3355,7 @@ msgid "Sunrise"
 msgstr ""
 
 #: www/js/modules/dates.js:251
-#: www/js/modules/ui-dom.js:1618
+#: www/js/modules/ui-dom.js:1626
 msgid "Sunrise to Sunset"
 msgstr ""
 
@@ -3367,7 +3366,7 @@ msgid "Sunset"
 msgstr ""
 
 #: www/js/modules/dates.js:249
-#: www/js/modules/ui-dom.js:1621
+#: www/js/modules/ui-dom.js:1629
 msgid "Sunset to Sunrise"
 msgstr ""
 
@@ -3375,7 +3374,7 @@ msgstr ""
 msgid "Swedish"
 msgstr ""
 
-#: www/js/modules/network.js:345
+#: www/js/modules/network.js:366
 msgid "Synced with OpenSprinkler.com"
 msgstr ""
 
@@ -3500,7 +3499,7 @@ msgid ""
 "(e.g. 0.25A×30Ω=7.5V). Set to 0 to use system default."
 msgstr ""
 
-#: www/js/modules/network.js:789
+#: www/js/modules/network.js:810
 msgid "The passwords don't match. Please try again."
 msgstr ""
 
@@ -3620,7 +3619,7 @@ msgstr ""
 msgid "This port is configured as Analog and cannot provide a digital reading."
 msgstr ""
 
-#: www/js/modules/network.js:558
+#: www/js/modules/network.js:579
 msgid ""
 "This site is not found in the currently synced site list but may be added "
 "now."
@@ -3660,7 +3659,7 @@ msgstr ""
 msgid "Thursday"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1093
+#: www/js/modules/ui-dom.js:1101
 msgid "Time"
 msgstr ""
 
@@ -3737,7 +3736,7 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: www/js/modules/network.js:818
+#: www/js/modules/network.js:839
 msgid "Unable to change password. Please try again."
 msgstr ""
 
@@ -3772,8 +3771,8 @@ msgstr ""
 #: www/js/modules/dashboard.js:668
 #: www/js/modules/options.js:2224
 #: www/js/modules/options.js:2233
-#: www/js/modules/ui-dom.js:660
-#: www/js/modules/ui-dom.js:666
+#: www/js/modules/ui-dom.js:668
+#: www/js/modules/ui-dom.js:674
 msgid "Unable to load station configuration."
 msgstr ""
 
@@ -3785,7 +3784,7 @@ msgstr ""
 msgid "Unable to reach the remote station."
 msgstr ""
 
-#: www/js/modules/network.js:680
+#: www/js/modules/network.js:701
 msgid "Unable to read cloud data"
 msgstr ""
 
@@ -3876,7 +3875,7 @@ msgid ""
 "port modes will be set to None."
 msgstr ""
 
-#: www/js/modules/network.js:911
+#: www/js/modules/network.js:932
 msgid "Unusable"
 msgstr ""
 
@@ -3948,11 +3947,11 @@ msgstr ""
 msgid "Use Sensor Adjustment"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1165
+#: www/js/modules/ui-dom.js:1173
 msgid "Use Sunrise"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1168
+#: www/js/modules/ui-dom.js:1176
 msgid "Use Sunset"
 msgstr ""
 
@@ -3967,7 +3966,7 @@ msgid ""
 "device default."
 msgstr ""
 
-#: www/js/modules/network.js:368
+#: www/js/modules/network.js:389
 msgid ""
 "Use your OpenSprinkler.com login and password to securely sync sites "
 "between all your devices."
@@ -3981,7 +3980,7 @@ msgstr ""
 msgid "Username"
 msgstr ""
 
-#: www/js/modules/network.js:375
+#: www/js/modules/network.js:396
 #: www/js/modules/sites.js:191
 #: www/js/modules/sites.js:770
 msgid "Username:"
@@ -4199,7 +4198,7 @@ msgstr ""
 msgid "With manual mode turned on, tap a station to toggle it."
 msgstr ""
 
-#: www/js/modules/ui-dom.js:1886
+#: www/js/modules/ui-dom.js:1894
 msgid "Yes"
 msgstr ""
 
@@ -4327,7 +4326,7 @@ msgid "for"
 msgstr ""
 
 #: www/js/modules/dates.js:287
-#: www/js/modules/ui-dom.js:1779
+#: www/js/modules/ui-dom.js:1787
 msgid "h"
 msgstr ""
 
@@ -4401,7 +4400,7 @@ msgstr ""
 msgid "on"
 msgstr ""
 
-#: www/js/modules/ui-dom.js:688
+#: www/js/modules/ui-dom.js:696
 msgid "operation?"
 msgstr ""
 

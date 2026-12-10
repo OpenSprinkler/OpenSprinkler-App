@@ -71,7 +71,7 @@
 		"AM": {
 			"references": [
 				"www/js/modules/dates.js:224",
-				"www/js/modules/ui-dom.js:1118"
+				"www/js/modules/ui-dom.js:1126"
 			],
 			"notes": []
 		},
@@ -342,7 +342,7 @@
 		},
 		"Apply Cycle and Soak": {
 			"references": [
-				"www/js/modules/ui-dom.js:1625"
+				"www/js/modules/ui-dom.js:1633"
 			],
 			"notes": []
 		},
@@ -361,14 +361,14 @@
 		"Apr": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:344"
 			],
 			"notes": []
 		},
 		"Are you sure you want to": {
 			"references": [
-				"www/js/modules/ui-dom.js:688"
+				"www/js/modules/ui-dom.js:696"
 			],
 			"notes": []
 		},
@@ -404,7 +404,7 @@
 		},
 		"Are you sure you want to delete ALL programs?": {
 			"references": [
-				"www/js/modules/ui-dom.js:2160"
+				"www/js/modules/ui-dom.js:2168"
 			],
 			"notes": []
 		},
@@ -416,7 +416,7 @@
 		},
 		"Are you sure you want to delete all settings and return to the default settings?": {
 			"references": [
-				"www/js/modules/ui-dom.js:2174"
+				"www/js/modules/ui-dom.js:2182"
 			],
 			"notes": []
 		},
@@ -446,7 +446,7 @@
 		},
 		"Are you sure you want to downgrade the UI?": {
 			"references": [
-				"www/js/modules/ui-dom.js:717"
+				"www/js/modules/ui-dom.js:725"
 			],
 			"notes": []
 		},
@@ -458,13 +458,13 @@
 		},
 		"Are you sure you want to logout?": {
 			"references": [
-				"www/js/modules/network.js:940"
+				"www/js/modules/network.js:961"
 			],
 			"notes": []
 		},
 		"Are you sure you want to reboot OpenSprinkler?": {
 			"references": [
-				"www/js/modules/ui-dom.js:704"
+				"www/js/modules/ui-dom.js:712"
 			],
 			"notes": []
 		},
@@ -501,7 +501,7 @@
 		"Aug": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1401",
+				"www/js/modules/ui-dom.js:1409",
 				"www/js/modules/weather.js:370"
 			],
 			"notes": []
@@ -545,7 +545,6 @@
 				"www/js/modules/firmware.js:761",
 				"www/js/modules/language.js:88",
 				"www/js/modules/logs.js:638",
-				"www/js/modules/network.js:295",
 				"www/js/modules/options.js:677",
 				"www/js/modules/programs.js:1963",
 				"www/js/modules/programs.js:236",
@@ -707,7 +706,7 @@
 		"Change Password": {
 			"references": [
 				"www/index.html:110",
-				"www/js/modules/network.js:741",
+				"www/js/modules/network.js:762",
 				"www/js/modules/sites.js:1078",
 				"www/js/modules/sites.js:137"
 			],
@@ -715,7 +714,7 @@
 		},
 		"Change Pause": {
 			"references": [
-				"www/js/modules/ui-dom.js:2009",
+				"www/js/modules/ui-dom.js:2017",
 				"www/js/modules/ui-dom.js:323"
 			],
 			"notes": []
@@ -834,13 +833,13 @@
 		},
 		"Click here to enter a valid password to decrypt the data": {
 			"references": [
-				"www/js/modules/network.js:681"
+				"www/js/modules/network.js:702"
 			],
 			"notes": []
 		},
 		"Click here to re-login to OpenSprinkler.com": {
 			"references": [
-				"www/js/modules/network.js:658"
+				"www/js/modules/network.js:679"
 			],
 			"notes": []
 		},
@@ -852,7 +851,7 @@
 		},
 		"Click here to troubleshoot remote access issues": {
 			"references": [
-				"www/js/modules/network.js:286"
+				"www/js/modules/network.js:308"
 			],
 			"notes": []
 		},
@@ -900,7 +899,7 @@
 		},
 		"Confirm New Password": {
 			"references": [
-				"www/js/modules/network.js:748"
+				"www/js/modules/network.js:769"
 			],
 			"notes": []
 		},
@@ -1079,7 +1078,7 @@
 		},
 		"Days": {
 			"references": [
-				"www/js/modules/ui-dom.js:1582"
+				"www/js/modules/ui-dom.js:1590"
 			],
 			"notes": []
 		},
@@ -1093,7 +1092,7 @@
 		"Dec": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1401",
+				"www/js/modules/ui-dom.js:1409",
 				"www/js/modules/weather.js:396"
 			],
 			"notes": []
@@ -1240,8 +1239,8 @@
 			"references": [
 				"www/index.html:106",
 				"www/js/modules/dashboard.js:819",
-				"www/js/modules/ui-dom.js:621",
-				"www/js/modules/ui-dom.js:736"
+				"www/js/modules/ui-dom.js:629",
+				"www/js/modules/ui-dom.js:744"
 			],
 			"notes": []
 		},
@@ -1309,15 +1308,15 @@
 		},
 		"Do you want to resume program operation?": {
 			"references": [
-				"www/js/modules/ui-dom.js:1999",
-				"www/js/modules/ui-dom.js:2050"
+				"www/js/modules/ui-dom.js:2007",
+				"www/js/modules/ui-dom.js:2058"
 			],
 			"notes": []
 		},
 		"Do you want to save your changes?": {
 			"references": [
 				"www/js/modules/programs.js:171",
-				"www/js/modules/ui-dom.js:950"
+				"www/js/modules/ui-dom.js:958"
 			],
 			"notes": []
 		},
@@ -1353,7 +1352,7 @@
 		},
 		"Do you wish to add this location to your cloud synced site list?": {
 			"references": [
-				"www/js/modules/network.js:557"
+				"www/js/modules/network.js:578"
 			],
 			"notes": []
 		},
@@ -1365,7 +1364,7 @@
 		},
 		"Don't have an account?": {
 			"references": [
-				"www/js/modules/network.js:370"
+				"www/js/modules/network.js:391"
 			],
 			"notes": []
 		},
@@ -1402,8 +1401,8 @@
 		},
 		"Duration": {
 			"references": [
-				"www/js/modules/ui-dom.js:1472",
-				"www/js/modules/ui-dom.js:1549",
+				"www/js/modules/ui-dom.js:1480",
+				"www/js/modules/ui-dom.js:1557",
 				"www/js/modules/weather.js:953"
 			],
 			"notes": []
@@ -1503,8 +1502,8 @@
 				"www/js/modules/options.js:2463",
 				"www/js/modules/options.js:2564",
 				"www/js/modules/programs.js:2670",
-				"www/js/modules/ui-dom.js:621",
-				"www/js/modules/ui-dom.js:736"
+				"www/js/modules/ui-dom.js:629",
+				"www/js/modules/ui-dom.js:744"
 			],
 			"notes": []
 		},
@@ -1572,7 +1571,7 @@
 		},
 		"Enter Date/Time": {
 			"references": [
-				"www/js/modules/ui-dom.js:1404"
+				"www/js/modules/ui-dom.js:1412"
 			],
 			"notes": []
 		},
@@ -1585,7 +1584,7 @@
 		},
 		"Enter IP Address": {
 			"references": [
-				"www/js/modules/ui-dom.js:1909"
+				"www/js/modules/ui-dom.js:1917"
 			],
 			"notes": []
 		},
@@ -1703,7 +1702,7 @@
 		},
 		"Excellent": {
 			"references": [
-				"www/js/modules/network.js:919"
+				"www/js/modules/network.js:940"
 			],
 			"notes": []
 		},
@@ -1771,7 +1770,7 @@
 		},
 		"Fair": {
 			"references": [
-				"www/js/modules/network.js:915"
+				"www/js/modules/network.js:936"
 			],
 			"notes": []
 		},
@@ -1784,7 +1783,7 @@
 		"Feb": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:332"
 			],
 			"notes": []
@@ -1825,7 +1824,7 @@
 		"Firmware update requires a local network connection to the controller.": {
 			"references": [
 				"www/js/modules/firmware.js:632",
-				"www/js/modules/ui-dom.js:745"
+				"www/js/modules/ui-dom.js:753"
 			],
 			"notes": []
 		},
@@ -1946,7 +1945,7 @@
 		},
 		"Good": {
 			"references": [
-				"www/js/modules/network.js:917"
+				"www/js/modules/network.js:938"
 			],
 			"notes": []
 		},
@@ -2038,7 +2037,7 @@
 		},
 		"Hours": {
 			"references": [
-				"www/js/modules/ui-dom.js:1582"
+				"www/js/modules/ui-dom.js:1590"
 			],
 			"notes": []
 		},
@@ -2167,7 +2166,7 @@
 		},
 		"Incorrect password for ": {
 			"references": [
-				"www/js/modules/network.js:743"
+				"www/js/modules/network.js:764"
 			],
 			"notes": []
 		},
@@ -2256,7 +2255,7 @@
 		},
 		"Invalid username/password combination. Please try again.": {
 			"references": [
-				"www/js/modules/network.js:391"
+				"www/js/modules/network.js:412"
 			],
 			"notes": []
 		},
@@ -2275,7 +2274,7 @@
 		"Jan": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:326"
 			],
 			"notes": []
@@ -2283,7 +2282,7 @@
 		"Jul": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:364"
 			],
 			"notes": []
@@ -2291,7 +2290,7 @@
 		"Jun": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:358"
 			],
 			"notes": []
@@ -2435,8 +2434,8 @@
 		"Logout": {
 			"references": [
 				"www/index.html:102",
-				"www/js/modules/ui-dom.js:2216",
-				"www/js/modules/ui-dom.js:2222"
+				"www/js/modules/ui-dom.js:2224",
+				"www/js/modules/ui-dom.js:2230"
 			],
 			"notes": []
 		},
@@ -2525,7 +2524,7 @@
 		"Mar": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:338"
 			],
 			"notes": []
@@ -2597,7 +2596,7 @@
 		"May": {
 			"references": [
 				"www/js/modules/dates.js:172",
-				"www/js/modules/ui-dom.js:1400",
+				"www/js/modules/ui-dom.js:1408",
 				"www/js/modules/weather.js:352"
 			],
 			"notes": []
@@ -2634,7 +2633,7 @@
 		},
 		"Merge": {
 			"references": [
-				"www/js/modules/network.js:586"
+				"www/js/modules/network.js:607"
 			],
 			"notes": []
 		},
@@ -2689,7 +2688,7 @@
 		},
 		"Minutes": {
 			"references": [
-				"www/js/modules/ui-dom.js:1582"
+				"www/js/modules/ui-dom.js:1590"
 			],
 			"notes": []
 		},
@@ -2773,7 +2772,7 @@
 		"Network Error": {
 			"references": [
 				"www/js/modules/firmware.js:285",
-				"www/js/modules/network.js:926"
+				"www/js/modules/network.js:947"
 			],
 			"notes": []
 		},
@@ -2803,7 +2802,7 @@
 		},
 		"New Password": {
 			"references": [
-				"www/js/modules/network.js:746"
+				"www/js/modules/network.js:767"
 			],
 			"notes": []
 		},
@@ -2822,7 +2821,7 @@
 		},
 		"No": {
 			"references": [
-				"www/js/modules/ui-dom.js:1887"
+				"www/js/modules/ui-dom.js:1895"
 			],
 			"notes": []
 		},
@@ -2933,7 +2932,7 @@
 		"Nov": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1401",
+				"www/js/modules/ui-dom.js:1409",
 				"www/js/modules/weather.js:390"
 			],
 			"notes": []
@@ -2977,7 +2976,7 @@
 		"Oct": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1401",
+				"www/js/modules/ui-dom.js:1409",
 				"www/js/modules/weather.js:384"
 			],
 			"notes": []
@@ -3009,7 +3008,7 @@
 		},
 		"Offset (minutes)": {
 			"references": [
-				"www/js/modules/ui-dom.js:1172"
+				"www/js/modules/ui-dom.js:1180"
 			],
 			"notes": []
 		},
@@ -3057,21 +3056,21 @@
 		},
 		"OpenSprinkler is rebooting now": {
 			"references": [
-				"www/js/modules/ui-dom.js:708"
+				"www/js/modules/ui-dom.js:716"
 			],
 			"notes": []
 		},
 		"OpenSprinkler.com Login": {
 			"references": [
 				"www/index.html:103",
-				"www/js/modules/network.js:366",
+				"www/js/modules/network.js:387",
 				"www/js/modules/welcome.js:34"
 			],
 			"notes": []
 		},
 		"OpenSprinkler.com Login Expired": {
 			"references": [
-				"www/js/modules/network.js:657"
+				"www/js/modules/network.js:678"
 			],
 			"notes": []
 		},
@@ -3160,32 +3159,32 @@
 		"PM": {
 			"references": [
 				"www/js/modules/dates.js:224",
-				"www/js/modules/ui-dom.js:1118"
+				"www/js/modules/ui-dom.js:1126"
 			],
 			"notes": []
 		},
 		"Password": {
 			"references": [
-				"www/js/modules/network.js:690",
+				"www/js/modules/network.js:711",
 				"www/js/modules/options.js:2366"
 			],
 			"notes": []
 		},
 		"Password cannot be empty": {
 			"references": [
-				"www/js/modules/network.js:794"
+				"www/js/modules/network.js:815"
 			],
 			"notes": []
 		},
 		"Password cannot be longer than 32 characters": {
 			"references": [
-				"www/js/modules/network.js:801"
+				"www/js/modules/network.js:822"
 			],
 			"notes": []
 		},
 		"Password changed successfully": {
 			"references": [
-				"www/js/modules/network.js:831"
+				"www/js/modules/network.js:852"
 			],
 			"notes": []
 		},
@@ -3203,8 +3202,8 @@
 		},
 		"Password:": {
 			"references": [
-				"www/js/modules/network.js:378",
-				"www/js/modules/network.js:746",
+				"www/js/modules/network.js:399",
+				"www/js/modules/network.js:767",
 				"www/js/modules/sites.js:194",
 				"www/js/modules/sites.js:774"
 			],
@@ -3239,7 +3238,7 @@
 		},
 		"Please check the current device password is correct then try again": {
 			"references": [
-				"www/js/modules/network.js:816"
+				"www/js/modules/network.js:837"
 			],
 			"notes": []
 		},
@@ -3251,7 +3250,7 @@
 		},
 		"Please enter your OpenSprinkler.com password. If you have recently changed your password, you may need to enter your previous password to decrypt the data.": {
 			"references": [
-				"www/js/modules/network.js:687"
+				"www/js/modules/network.js:708"
 			],
 			"notes": []
 		},
@@ -3270,7 +3269,7 @@
 		},
 		"Please re-enter password to try again.": {
 			"references": [
-				"www/js/modules/network.js:744"
+				"www/js/modules/network.js:765"
 			],
 			"notes": []
 		},
@@ -3291,7 +3290,7 @@
 		},
 		"Poor": {
 			"references": [
-				"www/js/modules/network.js:913"
+				"www/js/modules/network.js:934"
 			],
 			"notes": []
 		},
@@ -3307,7 +3306,7 @@
 		"Port 8080 is reserved for firmware update. Choose another HTTP port first.": {
 			"references": [
 				"www/js/modules/firmware.js:631",
-				"www/js/modules/ui-dom.js:744"
+				"www/js/modules/ui-dom.js:752"
 			],
 			"notes": []
 		},
@@ -3385,7 +3384,7 @@
 		},
 		"Presets": {
 			"references": [
-				"www/js/modules/ui-dom.js:1766"
+				"www/js/modules/ui-dom.js:1774"
 			],
 			"notes": []
 		},
@@ -3509,7 +3508,7 @@
 		},
 		"Programs have been deleted": {
 			"references": [
-				"www/js/modules/ui-dom.js:2167"
+				"www/js/modules/ui-dom.js:2175"
 			],
 			"notes": []
 		},
@@ -3647,7 +3646,7 @@
 		},
 		"Register here": {
 			"references": [
-				"www/js/modules/network.js:371"
+				"www/js/modules/network.js:392"
 			],
 			"notes": []
 		},
@@ -3710,7 +3709,7 @@
 		},
 		"Remote access is not enabled": {
 			"references": [
-				"www/js/modules/network.js:285"
+				"www/js/modules/network.js:307"
 			],
 			"notes": []
 		},
@@ -3756,13 +3755,13 @@
 		},
 		"Replace cloud with local": {
 			"references": [
-				"www/js/modules/network.js:588"
+				"www/js/modules/network.js:609"
 			],
 			"notes": []
 		},
 		"Replace local with cloud": {
 			"references": [
-				"www/js/modules/network.js:587"
+				"www/js/modules/network.js:608"
 			],
 			"notes": []
 		},
@@ -3905,7 +3904,7 @@
 		},
 		"Run immediately (preempt other zones in this group)": {
 			"references": [
-				"www/js/modules/ui-dom.js:1558"
+				"www/js/modules/ui-dom.js:1566"
 			],
 			"notes": []
 		},
@@ -4009,7 +4008,7 @@
 		},
 		"Save Password": {
 			"references": [
-				"www/js/modules/network.js:750",
+				"www/js/modules/network.js:771",
 				"www/js/modules/sites.js:579"
 			],
 			"notes": []
@@ -4063,7 +4062,7 @@
 		"Seconds": {
 			"references": [
 				"www/js/modules/options.js:1857",
-				"www/js/modules/ui-dom.js:1582"
+				"www/js/modules/ui-dom.js:1590"
 			],
 			"notes": []
 		},
@@ -4088,7 +4087,7 @@
 		},
 		"Select Merge Method": {
 			"references": [
-				"www/js/modules/network.js:584"
+				"www/js/modules/network.js:605"
 			],
 			"notes": []
 		},
@@ -4272,7 +4271,7 @@
 		"Sep": {
 			"references": [
 				"www/js/modules/dates.js:173",
-				"www/js/modules/ui-dom.js:1401",
+				"www/js/modules/ui-dom.js:1409",
 				"www/js/modules/weather.js:378"
 			],
 			"notes": []
@@ -4687,9 +4686,9 @@
 				"www/js/modules/analog.js:228",
 				"www/js/modules/analog.js:404",
 				"www/js/modules/dashboard.js:827",
-				"www/js/modules/network.js:380",
-				"www/js/modules/network.js:691",
-				"www/js/modules/network.js:752",
+				"www/js/modules/network.js:401",
+				"www/js/modules/network.js:712",
+				"www/js/modules/network.js:773",
 				"www/js/modules/options.js:1302",
 				"www/js/modules/options.js:1496",
 				"www/js/modules/options.js:1936",
@@ -4707,10 +4706,10 @@
 				"www/js/modules/sites.js:196",
 				"www/js/modules/sites.js:593",
 				"www/js/modules/sites.js:776",
-				"www/js/modules/ui-dom.js:1179",
-				"www/js/modules/ui-dom.js:1494",
-				"www/js/modules/ui-dom.js:1630",
-				"www/js/modules/ui-dom.js:1944",
+				"www/js/modules/ui-dom.js:1187",
+				"www/js/modules/ui-dom.js:1502",
+				"www/js/modules/ui-dom.js:1638",
+				"www/js/modules/ui-dom.js:1952",
 				"www/js/modules/weather.js:156",
 				"www/js/modules/weather.js:258",
 				"www/js/modules/weather.js:401",
@@ -4757,7 +4756,7 @@
 		"Sunrise to Sunset": {
 			"references": [
 				"www/js/modules/dates.js:251",
-				"www/js/modules/ui-dom.js:1618"
+				"www/js/modules/ui-dom.js:1626"
 			],
 			"notes": []
 		},
@@ -4772,7 +4771,7 @@
 		"Sunset to Sunrise": {
 			"references": [
 				"www/js/modules/dates.js:249",
-				"www/js/modules/ui-dom.js:1621"
+				"www/js/modules/ui-dom.js:1629"
 			],
 			"notes": []
 		},
@@ -4784,7 +4783,7 @@
 		},
 		"Synced with OpenSprinkler.com": {
 			"references": [
-				"www/js/modules/network.js:345"
+				"www/js/modules/network.js:366"
 			],
 			"notes": []
 		},
@@ -4941,7 +4940,7 @@
 		},
 		"The passwords don't match. Please try again.": {
 			"references": [
-				"www/js/modules/network.js:789"
+				"www/js/modules/network.js:810"
 			],
 			"notes": []
 		},
@@ -5086,7 +5085,7 @@
 		},
 		"This site is not found in the currently synced site list but may be added now.": {
 			"references": [
-				"www/js/modules/network.js:558"
+				"www/js/modules/network.js:579"
 			],
 			"notes": []
 		},
@@ -5138,7 +5137,7 @@
 		},
 		"Time": {
 			"references": [
-				"www/js/modules/ui-dom.js:1093"
+				"www/js/modules/ui-dom.js:1101"
 			],
 			"notes": []
 		},
@@ -5241,7 +5240,7 @@
 		},
 		"Unable to change password. Please try again.": {
 			"references": [
-				"www/js/modules/network.js:818"
+				"www/js/modules/network.js:839"
 			],
 			"notes": []
 		},
@@ -5284,8 +5283,8 @@
 				"www/js/modules/dashboard.js:668",
 				"www/js/modules/options.js:2224",
 				"www/js/modules/options.js:2233",
-				"www/js/modules/ui-dom.js:660",
-				"www/js/modules/ui-dom.js:666"
+				"www/js/modules/ui-dom.js:668",
+				"www/js/modules/ui-dom.js:674"
 			],
 			"notes": []
 		},
@@ -5303,7 +5302,7 @@
 		},
 		"Unable to read cloud data": {
 			"references": [
-				"www/js/modules/network.js:680"
+				"www/js/modules/network.js:701"
 			],
 			"notes": []
 		},
@@ -5420,7 +5419,7 @@
 		},
 		"Unusable": {
 			"references": [
-				"www/js/modules/network.js:911"
+				"www/js/modules/network.js:932"
 			],
 			"notes": []
 		},
@@ -5524,13 +5523,13 @@
 		},
 		"Use Sunrise": {
 			"references": [
-				"www/js/modules/ui-dom.js:1165"
+				"www/js/modules/ui-dom.js:1173"
 			],
 			"notes": []
 		},
 		"Use Sunset": {
 			"references": [
-				"www/js/modules/ui-dom.js:1168"
+				"www/js/modules/ui-dom.js:1176"
 			],
 			"notes": []
 		},
@@ -5548,7 +5547,7 @@
 		},
 		"Use your OpenSprinkler.com login and password to securely sync sites between all your devices.": {
 			"references": [
-				"www/js/modules/network.js:368"
+				"www/js/modules/network.js:389"
 			],
 			"notes": []
 		},
@@ -5566,7 +5565,7 @@
 		},
 		"Username:": {
 			"references": [
-				"www/js/modules/network.js:375",
+				"www/js/modules/network.js:396",
 				"www/js/modules/sites.js:191",
 				"www/js/modules/sites.js:770"
 			],
@@ -5851,7 +5850,7 @@
 		},
 		"Yes": {
 			"references": [
-				"www/js/modules/ui-dom.js:1886"
+				"www/js/modules/ui-dom.js:1894"
 			],
 			"notes": []
 		},
@@ -6028,7 +6027,7 @@
 		"h": {
 			"references": [
 				"www/js/modules/dates.js:287",
-				"www/js/modules/ui-dom.js:1779"
+				"www/js/modules/ui-dom.js:1787"
 			],
 			"notes": []
 		},
@@ -6138,7 +6137,7 @@
 		},
 		"operation?": {
 			"references": [
-				"www/js/modules/ui-dom.js:688"
+				"www/js/modules/ui-dom.js:696"
 			],
 			"notes": []
 		},
@@ -6752,25 +6751,19 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 295,
-			"key": "Back"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/network.js",
-			"line": 345,
+			"line": 366,
 			"key": "Synced with OpenSprinkler.com"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 743,
+			"line": 764,
 			"key": "Incorrect password for "
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/network.js",
-			"line": 744,
+			"line": 765,
 			"key": "Please re-enter password to try again."
 		},
 		{
@@ -7322,31 +7315,31 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 688,
+			"line": 696,
 			"key": "Are you sure you want to"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 688,
+			"line": 696,
 			"key": "operation?"
 		},
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 1746,
+			"line": 1754,
 			"expression": "OSApp.Language._( text[ i ] )"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 1779,
+			"line": 1787,
 			"key": "h"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/ui-dom.js",
-			"line": 2222,
+			"line": 2230,
 			"key": "Logout"
 		},
 		{
