@@ -455,6 +455,16 @@ OSApp.UIDom.getInAppBrowserOptions = function( noScale ) {
 		",closebuttoncaption=" + OSApp.Language._( "Done" );
 };
 
+// Desktop browsers turn any feature string into a bare popup window without a back button,
+// so the in-app browser options only go to the Cordova plugin; browsers get a normal tab
+OSApp.UIDom.openInAppBrowser = function( href, noScale ) {
+	if ( window.cordova && window.cordova.InAppBrowser ) {
+		window.open( href, OSApp.currentDevice.isOSXApp ? "_system" : "_blank", OSApp.UIDom.getInAppBrowserOptions( noScale ) );
+	} else {
+		window.open( href, "_blank" );
+	}
+};
+
 OSApp.UIDom.initAppData = function() {
 
 	//Update the language on the page using the browser's locale
@@ -492,10 +502,8 @@ OSApp.UIDom.initAppData = function() {
 
 	// Handle In-App browser requests (marked with iab class)
 	$.mobile.document.on( "click", ".iab", function() {
-		var target = OSApp.currentDevice.isOSXApp ? "_system" : "_blank";
-
 		var button = $( this );
-		window.open( this.href, target, OSApp.UIDom.getInAppBrowserOptions( button.hasClass( "iabNoScale" ) ) );
+		OSApp.UIDom.openInAppBrowser( this.href, button.hasClass( "iabNoScale" ) );
 
 		setTimeout( function() {
 			button.removeClass( "ui-btn-active" );

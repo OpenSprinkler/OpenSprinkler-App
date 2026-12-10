@@ -223,4 +223,16 @@ describe("UI DOM Checks", function () {
 			assert.include( options, "enableViewportScale=" + ( noScale ? "no" : "yes" ) );
 		} );
 	} );
+
+	it( "Opens in-app browser links as a normal tab in desktop browsers", function() {
+		var open = sinon.stub( window, "open" );
+
+		try {
+			OSApp.UIDom.openInAppBrowser( "https://example.com/", false );
+			assert.isTrue( open.calledOnce );
+			assert.deepEqual( open.firstCall.args, [ "https://example.com/", "_blank" ] );
+		} finally {
+			open.restore();
+		}
+	} );
 } );
