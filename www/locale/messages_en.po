@@ -480,7 +480,7 @@ msgstr ""
 msgid "Bundle member of"
 msgstr ""
 
-#: www/js/modules/weather.js:1088
+#: www/js/modules/weather.js:1091
 msgid "California Restriction"
 msgstr ""
 
@@ -515,7 +515,7 @@ msgstr ""
 msgid "Change Pause"
 msgstr ""
 
-#: www/js/modules/weather.js:951
+#: www/js/modules/weather.js:954
 msgid "Change Rain Delay"
 msgstr ""
 
@@ -986,7 +986,7 @@ msgstr ""
 
 #: www/js/modules/ui-dom.js:1480
 #: www/js/modules/ui-dom.js:1557
-#: www/js/modules/weather.js:953
+#: www/js/modules/weather.js:956
 msgid "Duration"
 msgstr ""
 
@@ -1080,7 +1080,7 @@ msgstr ""
 msgid "Enable Logging"
 msgstr ""
 
-#: www/js/modules/weather.js:961
+#: www/js/modules/weather.js:964
 msgid ""
 "Enable manual rain delay by entering a value into the input below. To turn "
 "off a currently enabled rain delay use a value of 0."
@@ -1121,7 +1121,7 @@ msgstr ""
 msgid "Enter a duration to manually run "
 msgstr ""
 
-#: www/js/modules/weather.js:1057
+#: www/js/modules/weather.js:1060
 msgid "Error"
 msgstr ""
 
@@ -2011,7 +2011,7 @@ msgstr ""
 #: www/js/modules/programs.js:2271
 #: www/js/modules/programs.js:2606
 #: www/js/modules/sensors.js:689
-#: www/js/modules/weather.js:1084
+#: www/js/modules/weather.js:1087
 msgid "None"
 msgstr ""
 
@@ -2104,7 +2104,7 @@ msgstr ""
 msgid "Off Command"
 msgstr ""
 
-#: www/js/modules/weather.js:1055
+#: www/js/modules/weather.js:1058
 msgid "Offline"
 msgstr ""
 
@@ -2128,7 +2128,7 @@ msgstr ""
 msgid "Onboard Analog"
 msgstr ""
 
-#: www/js/modules/weather.js:1059
+#: www/js/modules/weather.js:1062
 msgid "Online"
 msgstr ""
 
@@ -2357,6 +2357,10 @@ msgstr ""
 msgid "Powered by Dark Sky"
 msgstr ""
 
+#: www/js/modules/weather.js:918
+msgid "Powered by GeoSphere Austria"
+msgstr ""
+
 #: www/js/modules/weather.js:903
 msgid "Powered by Open Meteo"
 msgstr ""
@@ -2373,7 +2377,7 @@ msgstr ""
 msgid "Powered by Weather Underground"
 msgstr ""
 
-#: www/js/modules/weather.js:918
+#: www/js/modules/weather.js:921
 msgid "Powered by your Local PWS"
 msgstr ""
 
@@ -2524,7 +2528,7 @@ msgstr ""
 msgid "Rain Sensor"
 msgstr ""
 
-#: www/js/modules/weather.js:1114
+#: www/js/modules/weather.js:1117
 msgid "Rain delay has been successfully set"
 msgstr ""
 
@@ -3861,11 +3865,11 @@ msgid "Unknown"
 msgstr ""
 
 #: www/js/modules/firmware.js:776
-#: www/js/modules/weather.js:1050
+#: www/js/modules/weather.js:1053
 msgid "Unrecognised"
 msgstr ""
 
-#: www/js/modules/weather.js:924
+#: www/js/modules/weather.js:927
 msgid "Unrecognised weather provider"
 msgstr ""
 
@@ -3997,7 +4001,7 @@ msgstr ""
 msgid "Uses the provider configured on the custom weather server."
 msgstr ""
 
-#: www/js/modules/weather.js:921
+#: www/js/modules/weather.js:924
 msgid "Using manual weather adjustment"
 msgstr ""
 

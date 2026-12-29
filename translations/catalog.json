@@ -672,7 +672,7 @@
 		},
 		"California Restriction": {
 			"references": [
-				"www/js/modules/weather.js:1088"
+				"www/js/modules/weather.js:1091"
 			],
 			"notes": []
 		},
@@ -721,7 +721,7 @@
 		},
 		"Change Rain Delay": {
 			"references": [
-				"www/js/modules/weather.js:951"
+				"www/js/modules/weather.js:954"
 			],
 			"notes": []
 		},
@@ -1403,7 +1403,7 @@
 			"references": [
 				"www/js/modules/ui-dom.js:1480",
 				"www/js/modules/ui-dom.js:1557",
-				"www/js/modules/weather.js:953"
+				"www/js/modules/weather.js:956"
 			],
 			"notes": []
 		},
@@ -1539,7 +1539,7 @@
 		},
 		"Enable manual rain delay by entering a value into the input below. To turn off a currently enabled rain delay use a value of 0.": {
 			"references": [
-				"www/js/modules/weather.js:961"
+				"www/js/modules/weather.js:964"
 			],
 			"notes": []
 		},
@@ -1596,7 +1596,7 @@
 		},
 		"Error": {
 			"references": [
-				"www/js/modules/weather.js:1057"
+				"www/js/modules/weather.js:1060"
 			],
 			"notes": []
 		},
@@ -2869,7 +2869,7 @@
 				"www/js/modules/programs.js:2271",
 				"www/js/modules/programs.js:2606",
 				"www/js/modules/sensors.js:689",
-				"www/js/modules/weather.js:1084"
+				"www/js/modules/weather.js:1087"
 			],
 			"notes": []
 		},
@@ -3002,7 +3002,7 @@
 		},
 		"Offline": {
 			"references": [
-				"www/js/modules/weather.js:1055"
+				"www/js/modules/weather.js:1058"
 			],
 			"notes": []
 		},
@@ -3038,7 +3038,7 @@
 		},
 		"Online": {
 			"references": [
-				"www/js/modules/weather.js:1059"
+				"www/js/modules/weather.js:1062"
 			],
 			"notes": []
 		},
@@ -3352,6 +3352,12 @@
 			],
 			"notes": []
 		},
+		"Powered by GeoSphere Austria": {
+			"references": [
+				"www/js/modules/weather.js:918"
+			],
+			"notes": []
+		},
 		"Powered by Open Meteo": {
 			"references": [
 				"www/js/modules/weather.js:903"
@@ -3378,7 +3384,7 @@
 		},
 		"Powered by your Local PWS": {
 			"references": [
-				"www/js/modules/weather.js:918"
+				"www/js/modules/weather.js:921"
 			],
 			"notes": []
 		},
@@ -3589,7 +3595,7 @@
 		},
 		"Rain delay has been successfully set": {
 			"references": [
-				"www/js/modules/weather.js:1114"
+				"www/js/modules/weather.js:1117"
 			],
 			"notes": []
 		},
@@ -5401,13 +5407,13 @@
 		"Unrecognised": {
 			"references": [
 				"www/js/modules/firmware.js:776",
-				"www/js/modules/weather.js:1050"
+				"www/js/modules/weather.js:1053"
 			],
 			"notes": []
 		},
 		"Unrecognised weather provider": {
 			"references": [
-				"www/js/modules/weather.js:924"
+				"www/js/modules/weather.js:927"
 			],
 			"notes": []
 		},
@@ -5586,7 +5592,7 @@
 		},
 		"Using manual weather adjustment": {
 			"references": [
-				"www/js/modules/weather.js:921"
+				"www/js/modules/weather.js:924"
 			],
 			"notes": []
 		},
@@ -7399,13 +7405,13 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/weather.js",
-			"line": 1050,
+			"line": 1053,
 			"key": "Unrecognised"
 		},
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/weather.js",
-			"line": 1071,
+			"line": 1074,
 			"expression": "OSApp.Language._( OSApp.Weather.Constants.adjustmentMethods[ id & ~( 1 << 7 ) ] )"
 		}
 	]
