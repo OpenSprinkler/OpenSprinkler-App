@@ -19,6 +19,7 @@ describe("OpenSprinkler Firmware Version Functions", function () {
 			assert.strictEqual(true, OSApp.Firmware.isChangeRequest("/csn?pw=&uuid=-1"));
 			assert.strictEqual(true, OSApp.Firmware.isChangeRequest("/dsn?pw=&uuid=1"));
 			assert.strictEqual(true, OSApp.Firmware.isChangeRequest("/dsl?pw=&uuid=1"));
+			assert.strictEqual(true, OSApp.Firmware.isChangeRequest("/mp?pw=&pid=0&uwt=1&qo=2"));
 			assert.strictEqual(false, OSApp.Firmware.isChangeRequest("/jsn?pw="));
 			assert.strictEqual(false, OSApp.Firmware.isChangeRequest("/css?pw="));
 		} );

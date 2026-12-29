@@ -908,11 +908,11 @@ OSApp.Weather.makeAttribution = function( provider ) {
 			break;
 		case "PirateWeather":
 		case "PW":
-			attrib += "<a href='https://pirateweather.net/' target='_blank'>" + OSApp.Language._("Powered by PirateWeather" ) + "</a";
+			attrib += "<a href='https://pirateweather.net/' target='_blank'>" + OSApp.Language._("Powered by PirateWeather" ) + "</a>";
 			break;
 		case "AccuWeather":
 		case "AW":
-			attrib += "<a href='https://www.accuweather.com/' target='_blank'>" + OSApp.Language._("Powered by AccuWeather" ) + "</a";
+			attrib += "<a href='https://www.accuweather.com/' target='_blank'>" + OSApp.Language._("Powered by AccuWeather" ) + "</a>";
 			break;
 		case "GeoSphere":
 			attrib += "<a href='https://data.hub.geosphere.at/' target='_blank'>" + OSApp.Language._( "Powered by GeoSphere Austria" ) + "</a>";
@@ -955,6 +955,7 @@ OSApp.Weather.showRainDelay = function() {
 		callback: OSApp.Weather.setRainDelay,
 		label: OSApp.Language._( "Duration" ),
 		maximum: 31536000,
+		presets: [ 21600, 43200, 86400 ],
 		granularity: 2,
 		preventCompression: true,
 		incrementalUpdate: false,

@@ -39,7 +39,7 @@ OSApp.Firmware.Constants = {
 };
 
 OSApp.Firmware.isChangeRequest = function( dest ) {
-	return /\/(?:cv|cs|csn|cr|cp|uwa|dp|dsn|dsl|co|cl|cu|up|cm|sp|pq|dl|sa|sc|sb|sn)(?:\?|$)/.test( dest );
+	return /\/(?:cv|cs|csn|cr|mp|cp|uwa|dp|dsn|dsl|co|cl|cu|up|cm|sp|pq|dl|sa|sc|sb|sn)(?:\?|$)/.test( dest );
 };
 
 // Wrapper function to communicate with OpenSprinkler
@@ -63,7 +63,7 @@ OSApp.Firmware.sendToOS = function( dest, type, requestOptions ) {
 			data: usePOST ? OSApp.Firmware.getUrlVars( dest ) : null,
 			dataType: type,
 			shouldRetry: function( xhr, current ) {
-				if ( requestOptions.signal && requestOptions.signal.aborted ) {
+				if ( requestOptions.noRetry || ( requestOptions.signal && requestOptions.signal.aborted ) ) {
 					return false;
 				}
 				if ( xhr.status === 0 && xhr.statusText === "abort" || OSApp.Constants.http.RETRY_COUNT < current ) {
@@ -336,6 +336,22 @@ OSApp.Firmware.isOSPi = function() {
 		return true;
 	}
 	return false;
+};
+
+OSApp.Firmware.ospiFirmwareGuideUrl = "https://opensprinkler.github.io/OpenSprinkler-Firmware/ospi/firmware-installation/";
+
+// Pick the firmware update guide matching the controller's hardware version
+OSApp.Firmware.getUpdateGuideUrl = function( hwv ) {
+	hwv = Number( typeof hwv === "undefined" ? OSApp.currentSession.controller?.options?.hwv : hwv );
+
+	// OSPi, OSBo, simulator and demo report 64 or higher
+	if ( hwv >= 64 ) {
+		return OSApp.Firmware.ospiFirmwareGuideUrl + "#update-a-previously-installed-unified-firmware";
+	}
+
+	// OpenSprinkler v3 and v4; anything else gets the top of the page
+	return "https://opensprinkler.github.io/OpenSprinkler-Firmware/firmware-update/" +
+		( hwv >= 30 ? "#opensprinkler-v3-and-v4" : "" );
 };
 
 OSApp.Firmware.supportsBrowserFirmwareUpdate = function( hwv ) {
@@ -664,7 +680,7 @@ OSApp.Firmware.checkFirmwareUpdate = function() {
 										function() {
 											$.mobile.loading( "show", {
 												html: "<div class='center'>" + OSApp.Language._( "Update did not complete." ) + "<br>" +
-													"<a class='iab ui-btn' href='https://openthings.freshdesk.com/support/solutions/articles/5000631599-installing-and-updating-the-unified-firmware#upgrade'>" + OSApp.Language._( "Update Guide" ) + "</a></div>",
+													"<a class='iab ui-btn' href='" + OSApp.Firmware.getUpdateGuideUrl() + "'>" + OSApp.Language._( "Update Guide" ) + "</a></div>",
 												textVisible: true,
 												theme: "b"
 											} );
@@ -675,9 +691,7 @@ OSApp.Firmware.checkFirmwareUpdate = function() {
 
 								popup.find( ".guide" ).on( "click", function() {
 
-										var url = OSApp.currentSession.controller.options.hwv > 63 ?
-											"https://openthings.freshdesk.com/support/solutions/articles/5000631599-installing-and-updating-the-unified-firmware#upgrade"
-											: "https://openthings.freshdesk.com/support/solutions/articles/5000381694-opensprinkler-firmware-update-guide";
+										var url = OSApp.Firmware.getUpdateGuideUrl();
 
 										// Open the firmware upgrade guide in a child browser
 										$( "<a class='hidden iab' href='" + url + "'></a>" )
@@ -742,7 +756,7 @@ OSApp.Firmware.showUnifiedFirmwareNotification = function() {
 				title: OSApp.Language._( "Unified firmware is now available" ),
 				desc: OSApp.Language._( "Click here for more details" ),
 				on: function() {
-					window.open( "https://openthings.freshdesk.com/support/solutions/articles/5000631599",
+					window.open( OSApp.Firmware.ospiFirmwareGuideUrl,
 						"_blank", "location=" + ( OSApp.currentDevice.isAndroid ? "yes" : "no" ) +
 						",enableViewportScale=yes,toolbarposition=top,closebuttoncaption=" + OSApp.Language._( "Back" )
 					);

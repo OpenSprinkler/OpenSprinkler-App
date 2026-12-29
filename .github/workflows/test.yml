@@ -33,5 +33,5 @@ jobs:
           npm run test:translations
           npm run translations:check
           npm run translations:coverage
-          grunt
+          npx grunt
           npm run test

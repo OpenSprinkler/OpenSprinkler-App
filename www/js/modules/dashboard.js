@@ -1615,6 +1615,7 @@ OSApp.Dashboard.displayPage = function() {
 						title: name,
 						incrementalUpdate: false,
 						maximum: 64800,
+						presets: [ 60, 300, 900, 3600 ],
 						seconds: sites[ currentSite ].lastRunTime[ sid ] > 0 ? sites[ currentSite ].lastRunTime[ sid ] : 0,
 						helptext: OSApp.Language._( "Enter a duration to manually run " ) + name,
 						showQOCheckbox: OSApp.Groups.canPreempt( stationGID ) && OSApp.Stations.isSequential( sid ),
